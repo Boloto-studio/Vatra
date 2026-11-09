@@ -42,11 +42,11 @@
       "description" : "The speed a ship with no engines can move at"
     },
     "blockBlacklist" : {
-      "description" : "Blacklist of blocks that don't get assembled",
+      "description" : "Blacklist of blocks that don't get assembled (Use Block Tag instead)",
       "type" : "array",
       "items" : {
         "type" : "string",
-        "description" : "Blacklist of blocks that don't get assembled"
+        "description" : "Blacklist of blocks that don't get assembled (Use Block Tag instead)"
       }
     },
     "diagonals" : {
@@ -140,6 +140,11 @@
       "format" : "double",
       "description" : "Base mass for linear acceleration in Kg."
     },
+    "linearCasualSpeed" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "Max unscaled speed in m/s without engines."
+    },
     "linearMassScaling" : {
       "type" : "number",
       "format" : "double",
@@ -149,11 +154,6 @@
       "type" : "number",
       "format" : "double",
       "description" : "Max smoothing value, will smooth out before reaching max value."
-    },
-    "linearMaxSpeed" : {
-      "type" : "number",
-      "format" : "double",
-      "description" : "Max unscaled speed in m/s."
     },
     "linearStabilizeMaxAntiVelocity" : {
       "type" : "number",
@@ -165,15 +165,20 @@
       "format" : "double",
       "description" : "Amount of mass in kg a balloon can lift"
     },
-    "maxCasualSpeed" : {
-      "type" : "number",
-      "format" : "double",
-      "description" : "Max speed of a ship without boosting"
+    "maxBalloonsPerEngine" : {
+      "type" : "integer",
+      "format" : "int32",
+      "description" : "Number of Balloons a single engine can power. 0 disables the feature"
     },
     "maxFloaterBuoyantFactor" : {
       "type" : "number",
       "format" : "double",
       "description" : "The maximum amount extra each floater will multiply the buoyant force by, irrespective of mass"
+    },
+    "maxReverseSpeedFromEngines" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "Max reverse speed of a ship with engines"
     },
     "maxShipBlocks" : {
       "type" : "integer",
@@ -185,10 +190,20 @@
       "format" : "double",
       "description" : "The maximum distance from center of mass to one end of the ship considered by the turn speed. At it's default of 16, it ensures that really large ships will turn at the same speed as a ship with a center of mass only 16 blocks away from the farthest point in the ship. That way, large ships do not turn painfully slowly"
     },
+    "maxSpeedFromEngines" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "Max speed of a ship with engines (actual max speed varies with engines and mass.)"
+    },
     "popSideBalloonChance" : {
       "type" : "number",
       "format" : "double",
       "description" : "Chance for popped balloons to pop adjacent balloons, per side"
+    },
+    "scaledInstability" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "Stronger stabilization with higher mass, less at higher speeds."
     },
     "speedMassScale" : {
       "type" : "number",
@@ -214,6 +229,11 @@
       "type" : "number",
       "format" : "double",
       "description" : "The maximum linear velocity at any point on the ship caused by helm torque"
+    },
+    "unscaledInstability" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "Less stabilization at higher speed."
     },
     "$schema" : {
       "type" : "string"

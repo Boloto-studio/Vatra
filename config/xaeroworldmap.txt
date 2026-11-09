@@ -1,5 +1,5 @@
-ignoreUpdate:0
-updateNotification:true
+ignoreUpdate:180
+updateNotification:false
 allowInternetAccess:true
 differentiateByServerAddress:true
 caveMapsAllowed:true
@@ -25,7 +25,7 @@ reloadEverything:false
 zoomButtons:true
 waypointBackgrounds:true
 detectAmbiguousY:true
-showDisabledWaypoints:false
+showDisabledWaypoints:true
 closeWaypointsWhenHopping:true
 adjustHeightForCarpetLikeBlocks:true
 onlyCurrentMapWaypoints:false
@@ -37,7 +37,7 @@ partialYTeleportation:true
 displayStainedGlass:true
 caveModeDepth:64
 caveModeStart:2147483647
-autoCaveMode:2
+autoCaveMode:3
 legibleCaveMaps:true
 displayCaveModeStart:false
 caveModeToggleTimer:1000

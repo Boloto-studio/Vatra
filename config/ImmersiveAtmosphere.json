@@ -1,5 +1,6 @@
 {
-  "chunksToProcessPerTick": 2,
+  "minChunksToProcessPerTick": 1,
+  "maxChunksToProcessPerTick": 10,
   "memoryDuration": 600,
   "enableHourglassChangingDayNightCycle": true,
   "hourglassDaySpeed": 1.0,

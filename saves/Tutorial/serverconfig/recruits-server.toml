@@ -27,9 +27,9 @@
 	#Range: 10 ~ 1453
 	RecruitsMaxXpLevel = 20
 	#
-	#Max amount a player can recruit
+	#Max amount a normal player can recruit (Faction Leaders are limited to a different setting)
 	#	(takes effect after restart)
-	#	default: 64
+	#	default: 100
 	#Range: 1 ~ 1453
 	MaxRecruitsForPlayer = 64
 	#
@@ -105,6 +105,37 @@
 	#Should recruit-companions load chunks? Disabling would make patrolling in to unloaded chunk impossible.
 	#default: true
 	RecruitsChunkLoading = true
+	#
+	#RecruitsPayment
+	#	(takes effect after restart)
+	#	
+	#Should recruits need to be payed in intervals?
+	#default: false
+	RecruitsPayment = false
+	#
+	#RecruitsPaymentInterval
+	#	(takes effect after restart)
+	#	
+	#The interval in minutes recruits need to be payed?
+	#default: 15
+	#Range: 1 ~ 1453
+	RecruitsPaymentInterval = 15
+	#
+	#RecruitsPaymentAmount
+	#	(takes effect after restart)
+	#	
+	#The amount of currency recruits need to be payed?
+	#default: 1
+	#Range: 1 ~ 1453
+	RecruitsPaymentAmount = 1
+	#
+	#RecruitsNoPaymentAction
+	#	(takes effect after restart)
+	#	
+	#The action the recruits will do when they don't get payed.
+	#default: MORALE_LOSS
+	#Allowed Values: MORALE_LOSS, DISBAND, DISBAND_KEEP_TEAM, DESPAWN
+	RecruitsNoPaymentAction = "MORALE_LOSS"
 
 #Recruit Village Config:
 [Villages]
@@ -126,6 +157,21 @@
 	#	default: 1
 	#Range: 1 ~ 1453
 	MaxSpawnRecruitsInVillage = 1
+	#
+	#Does a Villager decide to become noble? Condition: 7 Villagers and no Noble Villager nearby
+	#	(takes effect after restart)
+	#	default: true
+	NobleVillagerSpawns = true
+	#
+	#Does the Noble Villager need Villagers in the area to spawn a Recruit?
+	#	(takes effect after restart)
+	#	default: true
+	NobleVillagerNeedsVillagers = true
+	#
+	#Should Recruits Profession Blocks be traded by Villagers?
+	#	(takes effect after restart)
+	#	default: false
+	ShouldProfessionBlocksTrade = false
 
 #Recruits Equipment Config:
 [Equipments]
@@ -215,29 +261,11 @@
 	#	(takes effect after restart)
 	#	default: true
 	PillagerSpawnItems = false
-
-#Block Event Config:
-[BlockEvents]
 	#
-	#Should Aggressive Recruits attack enemy players that are placing or breaking blocks immediately?
+	#Should the player that burns a ominous banner item get the "Bad Omen" effect?
 	#	(takes effect after restart)
 	#	default: true
-	AggroRecruitsBlockPlaceBreakEvents = true
-	#
-	#Should Neutral Recruits attack enemy players that are placing or breaking blocks immediately?
-	#	(takes effect after restart)
-	#	default: true
-	NeutralRecruitsBlockPlaceBreakEvents = true
-	#
-	#Should Aggressive Recruits attack enemy players that are interacting with blocks immediately?
-	#	(takes effect after restart)
-	#	default: true
-	AggroRecruitsBlockInteractingEvents = true
-	#
-	#Should Neutral Recruits attack enemy players that are interacting with blocks immediately?
-	#	(takes effect after restart)
-	#	default: true
-	NeutralRecruitsBlockInteractingEvents = true
+	QuickStartPillagerRaid = true
 
 #Recruit Patrols Config:
 [Patrols]
@@ -294,36 +322,137 @@
 	#	Damagesource in this list will apply a immunity of 0.5s to the entity like normal.
 	AcceptedDamagesourceImmunity = ["inFire", "lava", "sweetBerryBush", "cactus", "lightningBolt", "inWall", "hotFloor", "outOfWorld", "drown"]
 
-#Recruit Teams Config:
-[Teams]
+#Recruit Faction Config:
+[Factions]
 	#
-	#The amount of currency needed to create a team. Set 0 to disable.
+	#The amount of currency needed to create a faction. Set 0 to disable.
 	#	(takes effect after restart)
 	#	default: 10
 	#Range: 0 ~ 1453
-	TeamCreationCost = 10
+	FactionCreationCost = 10
+	#
+	#The amount of players allowed in a faction. Set 0 for infinite.
+	#	(takes effect after restart)
+	#	default: 5
+	#Range: 0 ~ 1453
+	MaxPlayersInFaction = 5
+	#
+	#The amount of recruits allowed in a faction. Set 0 for infinite.
+	#	(takes effect after restart)
+	#	default: 500
+	#Range: 0 ~ 1453
+	MaxNPCsInFaction = 500
+	#
+	#Should editing the faction be allowed by their leaders. (Editing Faction Colors, Name ,...)
+	#	(takes effect after restart)
+	#	default: true
+	ShouldFactionEditingBeAllowed = true
+	#
+	#Should managing the faction be allowed by their leaders. (Add/Remove Players...)
+	#	(takes effect after restart)
+	#	default: true
+	ShouldFactionManagingBeAllowed = true
 
-	#Global Team Settings
-	[Teams."Global Team Settings"]
+	#Global Faction/Team Settings
+	[Factions."Global Faction/Team Settings"]
 		#
-		#Should Recruits override following team settings on world start for all teams?
+		#Should Recruits override following team settings on world start for all factions?
 		#	(takes effect after restart)
 		#	default: true
 		GlobalTeamSetting = true
-		#Override Friendly fire true/false for all teams on world start
+		#Override Friendly fire true/false for all factions on world start
 		#	(takes effect after restart)
 		#	default: false
 		GlobalTeamFriendlyFireSetting = false
-		#Override SeeFriendlyInvisible true/false for all teams on world start.
+		#Override SeeFriendlyInvisible true/false for all factions on world start.
 		#	(takes effect after restart)
 		#	default: true
 		GlobalTeamSeeFriendlyInvisibleSetting = true
 
-	#Recruit Mod compatibility Config:
-	[Teams.Compat]
-		#This feature is only possible when corpse mod is installed.
-		#Should recruits spawn corpse of corpse mod when dead?.
+#Recruit Mod compatibility Config:
+[Compat]
+	#This feature is only possible when corpse-mod is installed. Not possible when rpgz-mod is loaded.
+	#Should recruits spawn corpse of corpse-mod when dead?.
+	#	(takes effect after restart)
+	#	default: true
+	CompatCorpseMod = true
+
+#Recruit Mod performance Config:
+[Performance]
+	#This feature is cleans up unnecessary Arrows from ground that are eating client and server performance.
+	#	(takes effect after restart)
+	#	default: true
+	AllowArrowCleaning = true
+
+	#Async Settings
+	[Performance.Async]
+		#Use asynchronous pathfinding run on multithread executor.
+		#Improves TPS on huge numbers of recruits (and somehow FPS) a lot,
+		#    but useless if machine has only one physical core available.
+		#Can lead to some small delays in path finding.
 		#	(takes effect after restart)
 		#	default: true
-		CompatCorpseMod = true
+		UsePathfindingAsync = true
+		#How much threads to use for pathfinding.
+		#Needs to be calibrated manually.
+		#Usually good value is n/4, where n is amount of logical cores (threads) you have on CPU.
+		#	(takes effect after restart)
+		#	default: 1
+		#Range: 1 ~ 12
+		AsyncPathfindingThreads = 1
+		#Use asynchronous target finding run on multithread executor.
+		#Improves TPS on huge numbers of recruits (and somehow FPS) a lot,
+		#    but useless if machine has only one physical core available.
+		#Can lead to some small delays in target finding (recruits finding who to attack),
+		#    but I have seen none of case when I was testing so should work fine.
+		#	(takes effect after restart)
+		#	default: true
+		UseTargetFindingAsync = true
+		#How much threads to use for target finding.
+		#Needs to be calibrated manually.
+		#Usually good value is n/6, where n is amount of logical cores (threads) you have on CPU.
+		#	(takes effect after restart)
+		#	default: 1
+		#Range: 1 ~ 12
+		AsyncTargetFindingThreads = 1
+
+#Claiming Config:
+[Claiming]
+	#Should the claiming feature be allowed?
+	#	(takes effect after restart)
+	#	default: true
+	AllowClaiming = true
+	#The amount of currency that claiming a 5x5 area of chunk should cost.
+	#	(takes effect after restart)
+	#	default: 64
+	#Range: 0 ~ 1453
+	ClaimingCost = 64
+	#The amount of currency that increasing the claim by a chunk should cost.
+	#	(takes effect after restart)
+	#	default: 20
+	#Range: 0 ~ 1453
+	ChunkCost = 15
+	#Should the price of claiming an area increase by the specified amount?
+	#Example: 1 Faction has already one Claim, the second would cost 2 x 64 = 128.
+	#	(takes effect after restart)
+	#	default: false
+	CascadeThePriceOfClaims = false
+	#Should block breaking and placing for players only be possible when the chunk is claimed by the faction.
+	#	(takes effect after restart)
+	#	default: false
+	BlockPlacingBreakingOnlyWhenClaimed = false
+	#Should claims be protected from explosions.
+	#	(takes effect after restart)
+	#	default: false
+	ExplosionBreaksBlocksInClaims = false
+	#The amount of man power that is required to start a siege on a Claim.
+	#	(takes effect after restart)
+	#	default: 10
+	#Range: 0 ~ 1453
+	SiegeClaimsRecruitsAmount = 10
+	#The time in minutes that is required to conquer a Claim.
+	#	(takes effect after restart)
+	#	default: 10
+	#Range: 0 ~ 1453
+	SiegeClaimsConquerTime = 10
 

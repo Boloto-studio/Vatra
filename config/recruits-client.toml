@@ -23,5 +23,11 @@
 	#Should the client side update checker be active?""
 	#It is recommended to keep it enabled to receive information about new bug fixes and features.""
 	#default: true
-	UpdateCheckerClientside = true
+	UpdateCheckerClientside = false
+	#----DisableClaimGUIOverlay----
+	#	(takes effect after restart)
+	#	
+	#Should the GUI overlay with claim informations be disabled?""
+	#default: false
+	DisableClaimGUIOverlay = true
 

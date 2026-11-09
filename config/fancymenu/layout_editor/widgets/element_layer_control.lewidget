@@ -1,8 +1,8 @@
 type = layout_editor_widget_settings
 
 settings {
-  offset_x = -1766.0
-  offset_y = 714.0
+  offset_x = -266.79996
+  offset_y = 138.0
   inner_width = 200.0
   inner_height = 300.0
   snapping_side = top-right

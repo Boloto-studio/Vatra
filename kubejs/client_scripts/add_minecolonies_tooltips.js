@@ -1,0 +1,18 @@
+ItemEvents.tooltip(event => {
+    event.add('minecolonies:rice', [
+        Text.red('Sterile - Not suitable for farming'),
+        Text.gray('Still edible and usable in recipes')
+    ]);
+    event.add('minecolonies:onion', [
+        Text.red('Infertile - Cannot be planted'),
+        Text.gray('Can still be used in cooking')
+    ]);
+    event.add('minecolonies:cabbage', [
+        Text.red('Does not grow in soil'),
+        Text.gray('Better suited for eating')
+    ]);
+    event.add('minecolonies:tomato', [
+        Text.red('Lacks viable seeds'),
+        Text.gray('Only useful for food')
+    ]);
+});

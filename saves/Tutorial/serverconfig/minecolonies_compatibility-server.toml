@@ -2,11 +2,7 @@
 [jobs]
 
 	[jobs.ranger]
-		canUseCrossbow = true
 		canShootFireworkRocket = true
-
-	[jobs.knight]
-		canUseAxe = true
 
 	[jobs.gunner]
 		#DONT_USE: don't use bullet, only shot default bullet
@@ -72,10 +68,13 @@
 		#Range: 0.0 ~ 2.147483647E9
 		pickupDelayReducePerSkillLevel = 0.5
 
-	[jobs.farmersCook]
-		#Reduce cooking ticsk by (int)(skillevel *  acceleratePerSkillLevel)
+	[jobs.butcher]
+		#Range: > 0
+		searchDelayAfterNotFound = 400
+		#Range: > 0
+		harvestDelay = 80
 		#Range: 0.0 ~ 2.147483647E9
-		acceleratePerSkillLevel = 0.2
+		workDelayReducePerSkillLevel = 0.5
 
 [modules]
 
@@ -147,4 +146,47 @@
 		[modules.refinedstorage.citizenGrid]
 			#Range: > 0
 			energyUsage = 1
+
+	#ewewukek's Musket Mod
+	[modules.ewewukeks_musketmod]
+
+		[modules.ewewukeks_musketmod.job]
+
+			[modules.ewewukeks_musketmod.job.gunner_pistol]
+
+				[modules.ewewukeks_musketmod.job.gunner_pistol.attackDelay]
+					#will reload before every shot and reload duration is '40' ticks
+					#Range: 10 ~ 200
+					base = 28
+					#Range: 0.0 ~ 200.0
+					decreasePerSkillLevel = 1.0
+					#Range: 0.0 ~ 200.0
+					decreasePerBuildingLevel = 0.0
+
+				[modules.ewewukeks_musketmod.job.gunner_pistol.defaultBulletDamage]
+					#Range: 0.0 ~ 2.147483647E9
+					base = 2.0
+					#Range: 0.0 ~ 2.147483647E9
+					increasePerSkillLevel = 0.2
+					#Range: 0.0 ~ 2.147483647E9
+					increasePerBuildingLevel = 0.0
+
+			[modules.ewewukeks_musketmod.job.gunner_musket]
+
+				[modules.ewewukeks_musketmod.job.gunner_musket.attackDelay]
+					#will reload before every shot and reload duration is '40' ticks
+					#Range: 10 ~ 200
+					base = 28
+					#Range: 0.0 ~ 200.0
+					decreasePerSkillLevel = 1.0
+					#Range: 0.0 ~ 200.0
+					decreasePerBuildingLevel = 0.0
+
+				[modules.ewewukeks_musketmod.job.gunner_musket.defaultBulletDamage]
+					#Range: 0.0 ~ 2.147483647E9
+					base = 2.0
+					#Range: 0.0 ~ 2.147483647E9
+					increasePerSkillLevel = 0.2
+					#Range: 0.0 ~ 2.147483647E9
+					increasePerBuildingLevel = 0.0
 

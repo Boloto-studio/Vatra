@@ -58,6 +58,8 @@
 	damageRestriction = "ALL_DAMAGE"
 	#.
 	projectilesChangeSurroundings = true
+	#.
+	munitionBlocksCanExplode = true
 
 	#.
 	#Chunkloading
@@ -100,6 +102,23 @@
 		#After the fuze has been in the air for the specified arming time, it will detonate when it gets close enough to a block or entity.
 		#Range: > 0
 		proximityFuzeArmingTime = 20
+		#.
+		#Chance that the Inertia Fuze/Delayed Inertia Fuze will detonate on hitting something. 0 is 0% (never), 1 is 100% (always).
+		#Range: 0.0 ~ 1.0
+		inertiaFuzeDetonationChance = 0.8999999761581421
+		#.
+		#How many blocks the Inertia Fuze/Delayed Inertia Fuze can hit before breaking. Set to -1 to never break.
+		#Range: > -1
+		inertiaFuzeDurability = 3
+		#.
+		#Scale of the area covered by the Proximity Fuze. Larger number means wider area covered
+		#Range: 1 ~ 10
+		proximityFuzeScale = 5
+		#.
+		#[in Blocks]
+		#Spacing of the detection points of the Proximity Fuze.
+		#Range: 0.5 ~ 2.0
+		proximityFuzeSpacing = 1.5
 
 	#.
 	#Grouped Munitions
@@ -126,6 +145,14 @@
 		#How many machine gun rounds the Autocannon Ammo Container can store.
 		#Range: 1 ~ 128
 		autocannonAmmoContainerMachineGunRoundCapacity = 64
+
+	#.
+	#Damp Big Cannon Propellant
+	[munitions.dampBigCannonPropellant]
+		#.
+		dampPropellantBlocksStartingIgnition = true
+		#.
+		dampPropellantWeakensPropellant = true
 
 #.
 #These values affect the characteristics of cannon materials and cannon structures
@@ -237,7 +264,7 @@
 		[kinetics.stressValues.v2]
 
 			#.
-			#
+			#.
 			#[in Stress Units]
 			#Configure the individual stress impact of mechanical blocks. Note that this cost is doubled for every speed increase it receives.
 			[kinetics.stressValues.v2.impact]

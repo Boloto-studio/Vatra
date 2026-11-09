@@ -51,6 +51,28 @@
 		#whether plant seed after harvest crop
 		plantAfterHarvest = true
 
+	[jobs.structure]
+		#If this is off, Builders will requests 'Leaves' on needed it when build.
+		leavesFree = true
+
+	[jobs.warehouse]
+		#Range: 1 ~ 20
+		couriersPerLevel = 2
+
 [citizens]
 	disableMourn = false
+
+[monsters]
+
+	[monsters.raider]
+		disableImmunity = false
+
+[blocks]
+
+	[blocks.crop]
+		#Caution: if change this, all planted MineColonies crops when before are will break into item.
+		vanillaFarmland = false
+		ignoreBiome = false
+		canPlayerPlant = false
+		canPerformBonemeal = true
 

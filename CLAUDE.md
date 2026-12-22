@@ -29,9 +29,15 @@ explain Java-specific things briefly.
 ## Known state
 - `factionterritoryconnector` has no `pack.mcmeta`, so Forge shows a warning screen that needs a click.
   `showLoadWarnings = false` in `config/forge-client.toml` skips it here. Loading errors still show.
-- DebugBridge (in-game bridge, third-party Forge port) is installed but disabled as `mods/*.jar.disabled`:
-  it and ProbeJS both contain the Java-WebSocket library, and Java refuses to start with two copies.
-  Until that's resolved, mcdev-mcp's in-game tools can't connect.
+- DebugBridge (in-game bridge, third-party Forge port) runs here, and mcdev-mcp from `.mcp.json` connects to it.
+  ProbeJS is disabled as `mods/probejs-*.jar.disabled`, because both contain the Java-WebSocket library and Java
+  refuses two copies. Don't move the commit that removes ProbeJS to `release`: it's a dev-only change.
+  - Works: `mc_snapshot`, `mc_screenshot`, `mc_nearby_entities`, `mc_nearby_blocks`, `mc_screen_inspect`, `mc_execute`.
+  - `mc_execute` has no `player`/`level` shortcuts and needs Forge's coded (SRG) names, for example
+    `def M = java.type("net.minecraft.client.Minecraft"); return M.m_91087_().f_91074_.m_21223_()` for player health.
+  - Broken in this port: `mc_chat_history` (read chat from `latest.log`), `mc_get_item_texture`, `mc_record_video`.
+  - Join, leave and quit aren't implemented: use `dev/launch.sh` and `dev/stop.sh`.
+  - "joined the game" is logged before the loading screen clears: wait about 10 s before reading state or a screenshot.
 - DebugBridge doesn't check who connects: don't browse unfamiliar sites while the game runs with it enabled.
   Never ship it to players.
 

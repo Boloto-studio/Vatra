@@ -30,12 +30,20 @@ explain Java-specific things briefly.
 - `dev/build-server.sh OUT.zip` packs the server files for a Crafty import, leaving out the client-only mods in
   `dev/server-exclude.txt`. Forge's server files are in `~/Games/vatra-dev/server` (outside the repo).
 
+## Local server
+`~/Games/vatra-dev/server` runs the same server on this PC (faster processor than the Crafty machine). Copy changed mods and
+configs into it first. Bind it to `127.0.0.1` on a spare port in `server.properties`, start it with
+`/usr/lib/jvm/java-17-openjdk-amd64/bin/java @user_jvm_args.txt @libraries/net/minecraftforge/forge/1.20.1-47.3.0/unix_args.txt nogui`,
+wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is disposable. Put `server.properties` back afterwards
+(port 25565, empty `server-ip`): `dev/build-server.sh` packs it.
+
 ## Test server
 "Vatra Test" in Crafty (https://crafty.boloto.studio), address `192.168.1.74`. For multiplayer tests only; its world is disposable.
 - Join with `dev/launch.sh 192.168.1.74`, once the server log shows `Done (`.
 - After a stop the world is saved, but CustomNPCs and Recruits leave threads running if a player joined, so Crafty force-closes
   the process after its 60 s timeout. This is expected.
-- Pack changes don't reach the server by themselves.
+- Pack changes don't reach the server by themselves. Client and server need the same Distant Horizons major version.
+- It's a throwaway: the owner allows any change to it without asking. That doesn't extend to anything else on the homelab.
 
 ## Logs
 - `logs/latest.log` main log; `logs/debug.log` more detail; `logs/kubejs/*.log` script errors.
@@ -62,12 +70,25 @@ explain Java-specific things briefly.
 - DebugBridge doesn't check who connects: don't browse unfamiliar sites while the game runs with it enabled.
   Never ship it to players.
 
+- Visual mods were updated together in December 2026. Held back on purpose: Xaero's Minimap 25.3.13 and World Map 1.40.16 are the
+  last that accept Open Parties and Claims 0.25.10; newer ones need 0.27 or later. Oculus 1.8.0 and Embeddium 0.3.31 are the newest
+  for 1.20.1. Immersive UI 0.3.0 needs OctoLib. Check version ranges in each jar's `META-INF/mods.toml` before updating: Forge
+  enforces the range of an optional dependency too, if that mod is installed.
+- Distant Horizons shares distant terrain: the server generates and stores it (`world/data/DistantHorizons.sqlite`) and sends it to
+  players, up to 500 KB/s each. Without help, players often join without getting the server's settings (the reply
+  arrives while the client is still loading) and then receive nothing;
+  `kubejs/server_scripts/distant_horizons_resync.js` works around it. A client that logged "Set world gen queue for level" is receiving.
+- Rarely, the game stops at a loading error naming Bosses of Mass Destruction with `ConcurrentModificationException`. It's a random
+  clash while mods load side by side, not a pack change: launch again.
+- `grep` in this shell may skip binary files. Use `LC_ALL=C command grep -a` to search jars and class files.
+- KubeJS: `server.scheduleInTicks` can fire immediately when nothing was scheduled before. Count ticks in `ServerEvents.tick` instead.
+
 ## Rules
 - Never modify or delete the original instance in `/home/collert/Documents/curseforge/minecraft/Instances`, or any world save.
   Treat `/home/collert/Games/vatra-new` as read-only too.
 - Ask before installing system packages or downloading any jar; name the source and file first.
 - Commit before and after each change to the pack. Commit files by name: each launch rewrites timestamps in a few
-  configs (`indigo-renderer`, `oculus`, `packetfixer`, `fml.toml`, `xaerominimap_entities`, shader `.txt`); leave those out.
+  configs (`indigo-renderer`, `oculus`, `packetfixer`, `fml.toml`, shader `.txt`); leave those out.
 - Keep pack fixes in separate commits from `dev/` tooling, so they can be moved to `release` on their own.
 - Don't push unless asked. Never put tokens or passwords in a tracked file.
 - If a step fails twice, stop and say what was tried.

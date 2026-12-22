@@ -1,0 +1,17 @@
+# Client-only mods left out of the server (file name prefixes, one per line).
+debugbridge
+probejs
+[1.20.1][Forge] RPG-HUD
+AmbientSounds
+betterfoliage
+embeddium
+oculus
+fancymenu
+konkrete
+melody
+loadingbackgrounds
+immersiveui
+jeiintegration
+reactivemusic
+rtscamera
+WorldEditCUI

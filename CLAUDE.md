@@ -27,6 +27,16 @@ explain Java-specific things briefly.
 - Dokploy (the homelab's container host) has its MCP config in `~/Games/vatra-dev/.mcp.json`, outside this repo. Its key has
   owner rights over everything hosted there: read only, and ask before any call that changes something.
 
+- `dev/build-server.sh OUT.zip` packs the server files for a Crafty import, leaving out the client-only mods in
+  `dev/server-exclude.txt`. Forge's server files are in `~/Games/vatra-dev/server` (outside the repo).
+
+## Test server
+"Vatra Test" in Crafty (https://crafty.boloto.studio), address `192.168.1.74`. For multiplayer tests only; its world is disposable.
+- Join with `dev/launch.sh 192.168.1.74`, once the server log shows `Done (`.
+- After a stop the world is saved, but CustomNPCs and Recruits leave threads running if a player joined, so Crafty force-closes
+  the process after its 60 s timeout. This is expected.
+- Pack changes don't reach the server by themselves.
+
 ## Logs
 - `logs/latest.log` main log; `logs/debug.log` more detail; `logs/kubejs/*.log` script errors.
 - `logs/console.log` everything printed, including crashes too early for `latest.log`. Check it if the game dies at once.

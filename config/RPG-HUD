@@ -1,6 +1,7 @@
 Version=1.0
 H:hud_type=modern
 B:enable_button_tooltip=true
+B:enable_config_button=false
 B:reduce_size=false
 B:show_armor=false
 B:show_arrow_count=true

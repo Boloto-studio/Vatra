@@ -8,6 +8,7 @@ explain Java-specific things briefly.
 ## Layout
 - `mods/`, `config/`, `kubejs/`, `customnpcs/`, `resourcepacks/`, `shaderpacks/`: the pack. Jars and zips use Git LFS.
 - `kubejs/server_scripts`, `client_scripts`, `startup_scripts`: recipe and gameplay scripts.
+- `global_packs/required_data/`: datapacks loaded into every world by the Global Packs mod.
 - `dev/`: the scripts below. `../instance.cfg`, `../mmc-pack.json`: Prism's instance settings.
 - `saves/dev-test`: disposable copy of the Tutorial world for testing. Untracked.
 - `.gitignore` is an allow-list: a new top-level file or folder is ignored until it's added there.
@@ -23,6 +24,8 @@ explain Java-specific things briefly.
 
 - `dev/with-secrets.sh VARS command` runs a command with tokens from `~/.config/vatra/secrets.env` (outside the repo).
   crafty-mcp in `.mcp.json` uses it. Never print or copy that file. Ask before any Crafty call that changes the server.
+- Dokploy (the homelab's container host) has its MCP config in `~/Games/vatra-dev/.mcp.json`, outside this repo. Its key has
+  owner rights over everything hosted there: read only, and ask before any call that changes something.
 
 ## Logs
 - `logs/latest.log` main log; `logs/debug.log` more detail; `logs/kubejs/*.log` script errors.
@@ -33,8 +36,8 @@ explain Java-specific things briefly.
 - `factionterritoryconnector` has no `pack.mcmeta`, so Forge shows a warning screen that needs a click.
   `showLoadWarnings = false` in `config/forge-client.toml` skips it here. Loading errors still show.
 - Worlds from before March 2025 use `biomesoplenty:clover_patch`, which Biomes O' Plenty 19 removed (also `lavender_forest`,
-  `seasonal_orchard`). Each load logs thousands of "Unknown registry key" errors. A datapack defining them stops this
-  (tested in `saves/dev-biome`), but it isn't in the pack yet.
+  `seasonal_orchard`). The datapack `global_packs/required_data/vatra_old_biomes` defines them again, so old chunks keep
+  their biome; new terrain never uses them. The server needs the same folder and the Global Packs mod.
 - DebugBridge (in-game bridge, third-party Forge port) runs here, and mcdev-mcp from `.mcp.json` connects to it.
   ProbeJS is disabled as `mods/probejs-*.jar.disabled`, because both contain the Java-WebSocket library and Java
   refuses two copies. Don't move the commit that removes ProbeJS to `release`: it's a dev-only change.

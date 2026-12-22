@@ -1,0 +1,4 @@
+# Recruits looks for old arrows across the whole world, which Valkyrien Skies blocks: it never
+# removes any and logs "Collision box is too big!" every few seconds.
+[Performance]
+	AllowArrowCleaning = false

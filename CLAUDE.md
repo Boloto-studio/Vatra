@@ -48,6 +48,8 @@ explain Java-specific things briefly.
 - Worlds from before March 2025 use `biomesoplenty:clover_patch`, which Biomes O' Plenty 19 removed (also `lavender_forest`,
   `seasonal_orchard`). The datapack `global_packs/required_data/vatra_old_biomes` defines them again, so old chunks keep
   their biome; new terrain never uses them. The server needs the same folder and the Global Packs mod.
+- "Collision box is too big!" spam comes from Recruits' arrow cleaner, which Valkyrien Skies blocks. `defaultconfigs/recruits-server.toml`
+  turns the cleaner off in new worlds; older worlds need `AllowArrowCleaning = false` in their own `serverconfig/recruits-server.toml`.
 - DebugBridge (in-game bridge, third-party Forge port) runs here, and mcdev-mcp from `.mcp.json` connects to it.
   ProbeJS is disabled as `mods/probejs-*.jar.disabled`, because both contain the Java-WebSocket library and Java
   refuses two copies. Don't move the commit that removes ProbeJS to `release`: it's a dev-only change.

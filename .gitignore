@@ -26,6 +26,7 @@
 !/resourcepacks/
 !/shaderpacks/
 !/datapacks/
+!/global_packs/
 !/saves/
 
 # Dev tooling (dev-instance branch)

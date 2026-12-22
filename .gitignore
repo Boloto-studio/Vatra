@@ -28,6 +28,11 @@
 !/datapacks/
 !/saves/
 
+# Dev tooling (dev-instance branch)
+!/dev/
+!/CLAUDE.md
+!/.mcp.json
+
 # First-install defaults. The launcher copies these to options.txt /
 # servers.dat only if the player doesn't have them yet, so updates never
 # reset someone's keybinds, video settings or server list.
@@ -74,3 +79,12 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Dev-only bridge mod: must never ship to players
+/mods/debugbridge*.jar
+/config/debugbridge.json
+
+# Secrets
+.env
+.env.*
+*.token

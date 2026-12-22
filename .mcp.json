@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcdev-mcp": {
+      "command": "npx",
+      "args": ["-y", "mcdev-mcp@2.2.1", "serve"]
+    }
+  }
+}

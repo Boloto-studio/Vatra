@@ -42,7 +42,8 @@ took=$(( $(date +%s) - start ))
 
 case "$state" in
   timeout)   fail "Not ready after ${TIMEOUT}s" ;;
-  exited)    fail "The game exited while loading" ;;
+  exited)    fail "The game exited while loading. From logs/console.log:
+$(grep -E '^(Caused by|java\.|.*(Exception|Error):)' "$GAME_DIR/logs/console.log" 2>/dev/null | cut -c1-300 | tail -5)" ;;
   loaderror) fail "Forge is showing its mod-loading error/warning screen" ;;
 esac
 [ "$(newest_crash)" != "$old_crash" ] && fail "New crash report: $(newest_crash)"

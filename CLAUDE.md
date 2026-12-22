@@ -21,6 +21,9 @@ explain Java-specific things briefly.
   `dev/known-errors.txt`; review them first).
 - Screenshot of the game window: `import -window "$(wmctrl -lp | awk -v p=PID '$3==p{print $1;exit}')" out.png`
 
+- `dev/with-secrets.sh VARS command` runs a command with tokens from `~/.config/vatra/secrets.env` (outside the repo).
+  crafty-mcp in `.mcp.json` uses it. Never print or copy that file. Ask before any Crafty call that changes the server.
+
 ## Logs
 - `logs/latest.log` main log; `logs/debug.log` more detail; `logs/kubejs/*.log` script errors.
 - `logs/console.log` everything printed, including crashes too early for `latest.log`. Check it if the game dies at once.
@@ -29,6 +32,9 @@ explain Java-specific things briefly.
 ## Known state
 - `factionterritoryconnector` has no `pack.mcmeta`, so Forge shows a warning screen that needs a click.
   `showLoadWarnings = false` in `config/forge-client.toml` skips it here. Loading errors still show.
+- Worlds from before March 2025 use `biomesoplenty:clover_patch`, which Biomes O' Plenty 19 removed (also `lavender_forest`,
+  `seasonal_orchard`). Each load logs thousands of "Unknown registry key" errors. A datapack defining them stops this
+  (tested in `saves/dev-biome`), but it isn't in the pack yet.
 - DebugBridge (in-game bridge, third-party Forge port) runs here, and mcdev-mcp from `.mcp.json` connects to it.
   ProbeJS is disabled as `mods/probejs-*.jar.disabled`, because both contain the Java-WebSocket library and Java
   refuses two copies. Don't move the commit that removes ProbeJS to `release`: it's a dev-only change.

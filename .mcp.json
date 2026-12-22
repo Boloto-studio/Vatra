@@ -2,7 +2,18 @@
   "mcpServers": {
     "mcdev-mcp": {
       "command": "npx",
-      "args": ["-y", "mcdev-mcp@2.2.1", "serve"]
+      "args": [
+        "-y",
+        "mcdev-mcp@2.2.1",
+        "serve"
+      ]
+    },
+    "crafty": {
+      "command": "bash",
+      "args": [
+        "-c",
+        "exec \"$HOME/Games/vatra-dev/vatra/minecraft/dev/with-secrets.sh\" CRAFTY_URL,CRAFTY_API_TOKEN npx -y crafty-mcp@0.2.0"
+      ]
     }
   }
 }

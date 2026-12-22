@@ -19,7 +19,7 @@ esac; shift; done
 
 fails=(); fail() { fails+=("$1"); }
 # Drop times, thread names, numbers and object ids so the same error always looks the same.
-normalise() { sed -E 's/^\[[^]]*\] \[[^]]*\/(ERROR|FATAL)\]:? ?/\1 /; s/@[0-9a-f]{4,}/@ID/g; s/[0-9]+/N/g' | cut -c1-220; }
+normalise() { sed -E 's/^\[[^]]*\] \[[^]]*\/(ERROR|FATAL|WARN)\]:? ?/\1 /; s/@[0-9a-f]{4,}/@ID/g; s/[0-9]+/N/g' | cut -c1-220; }
 
 old_head=$(head -1 "$LOG" 2>/dev/null); old_crash=$(newest_crash); start=$(date +%s)
 if [ -n "$world" ]; then
@@ -51,7 +51,9 @@ errors=0; new=""
 if [ -f "$LOG" ] && [ "$(head -1 "$LOG")" != "$old_head" ]; then
   fatal=$(grep -c '/FATAL\]' "$LOG"); errors=$(grep -c '/ERROR\]' "$LOG")
   [ "$fatal" -gt 0 ] && fail "$fatal FATAL line(s)"
-  modfail=$(grep -E 'ModLoadingException|LoadingFailedException|Missing or unsupported mandatory|Failed to create mod instance|has failed to load correctly|(MixinApply|InvalidMixin|InvalidInjection|InjectionError)[A-Za-z]*(Exception|Error)' "$LOG" | sort -u | head -10)
+  modfail=$(grep -E 'ModLoadingException|LoadingFailedException|Missing or unsupported mandatory|Failed to create mod instance|has failed to load correctly|(MixinApply|InvalidMixin|InvalidInjection|InjectionError)[A-Za-z]*(Exception|Error)' "$LOG" | normalise | sort -u)
+  if [ "$accept" = 1 ] && [ -n "$modfail" ]; then echo "$modfail" >> "$KNOWN"; fi
+  modfail=$(grep -vxFf <(cat "$KNOWN" 2>/dev/null) <<<"$modfail" | sed '/^$/d' | head -10)
   [ -n "$modfail" ] && fail "Mod-loading failure:
 $modfail"
   kjs=$(grep -hE 'KubeJS .*scripts.* with [1-9][0-9]* errors' "$LOG" "$GAME_DIR"/logs/kubejs/*.log 2>/dev/null | sort -u)

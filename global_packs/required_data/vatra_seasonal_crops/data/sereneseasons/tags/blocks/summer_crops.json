@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecolonies:bell_pepper",
+    "minecolonies:eggplant",
+    "minecolonies:corn",
+    "minecolonies:durum",
+    "minecolonies:soybean",
+    "minecolonies:nether_pepper"
+  ]
+}

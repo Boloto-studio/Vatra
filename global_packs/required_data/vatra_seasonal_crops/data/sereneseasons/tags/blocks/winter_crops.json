@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecolonies:butternut_squash",
+    "minecolonies:mint",
+    "createbb:ephedra_crop_block",
+    "minecolonies:durum"
+  ]
+}

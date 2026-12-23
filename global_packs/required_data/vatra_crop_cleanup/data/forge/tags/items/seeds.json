@@ -1,0 +1,21 @@
+{
+    "replace": true,
+    "values": [
+        "minecolonies:mint",
+        "farmersdelight:rice",
+        "farmersdelight:onion",
+        "minecolonies:garlic",
+        "minecraft:carrot",
+        "minecraft:potato",
+        "minecolonies:eggplant",
+        "minecolonies:durum",
+        "minecraft:wheat_seeds",
+        "minecraft:melon_seeds",
+        "farmersdelight:tomato_seeds",
+        "createbb:ephedra_seeds",
+        "farmersdelight:cabbage_seeds",
+        "minecraft:pumpkin_seeds",
+        "minecraft:beetroot_seeds",
+        "minecraft:torchflower_seeds"
+    ]
+}

@@ -8,7 +8,7 @@ explain Java-specific things briefly.
 ## Layout
 - `mods/`, `config/`, `kubejs/`, `customnpcs/`, `resourcepacks/`, `shaderpacks/`: the pack. Jars and zips use Git LFS.
 - `kubejs/server_scripts`, `client_scripts`, `startup_scripts`: recipe and gameplay scripts.
-- `global_packs/required_data/`: datapacks loaded into every world by the Global Packs mod.
+- `global_packs/required_data/`: datapacks loaded into every world by the Global Packs mod. Put new datapacks here, never in a world's own `datapacks/` folder. KubeJS scripts in `kubejs/` already apply to every world.
 - `dev/`: the scripts below. `../instance.cfg`, `../mmc-pack.json`: Prism's instance settings.
 - `saves/dev-test`: disposable copy of the Tutorial world for testing. Untracked.
 - `.gitignore` is an allow-list: a new top-level file or folder is ignored until it's added there.

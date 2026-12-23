@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Field GUI override for minecolonies to remove duplicate crops."
+  }
+}

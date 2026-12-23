@@ -1,5 +1,0 @@
-# Recruits decides who may build and fight in claimed land. The map mod's own protection locked faction members
-# out of their own territory and stopped soldiers from being hurt during sieges.
-[playerConfig]
-	[playerConfig.claims]
-		protectClaimedChunks = false

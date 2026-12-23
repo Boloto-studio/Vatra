@@ -53,11 +53,14 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 ## Known state
 - `factionterritoryconnector` is the owner's own mod. Source: `~/Games/vatra-dev/faction-territory-connector`, cloned from
   `/home/collert/Documents/FactionTerritoryConnector` (GitHub `Collert/FactionTerritoryConnector`, `main`; push over SSH)
-  (build: `JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 ./gradlew --offline build`). It keeps Open Parties and Claims (map) and Recruits
-  claims in sync; Recruits wins. `defaultconfigs/openpartiesandclaims-*.toml` turns off the map mod's own land protection, which
-  locked faction members out and made soldiers unhurtable in their own land; Recruits protects the land instead.
-  The connector adds: explosions and cannon shots only damage claimed land during a siege, and outsiders can't use buckets there.
-  Older worlds need `protectClaimedChunks = false` in `serverconfig/openpartiesandclaims-default-player-config.toml`.
+  (build: `JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 ./gradlew --offline build`). Since 2.0.0 it draws land straight onto Xaero's
+  maps, and Open Parties and Claims is gone from the pack:
+  - Cities (MineColonies colonies) show their real border, colour and name; claims live in Recruits and show the faction.
+  - Only faction leaders can claim, by dragging with right-click on the world map, within `maxClaimDistance` chunks (default 5,
+    per world in `serverconfig/factionterritoryconnector-server.toml`), never over a city. Recruits' own map can't claim any more.
+  - Explosions and cannon shots only damage claimed land during a siege, and outsiders can't use buckets there.
+  - It hooks into Xaero's internals, so after updating either map, test the overlay, hover box and claim menu in game.
+  Plans for city raids and shared colonies: `~/Games/vatra-dev/drafts/city-raids.md`.
 - `showLoadWarnings = false` in `config/forge-client.toml` skips Forge's warning screen here. Loading errors still show.
 - Worlds from before March 2025 use `biomesoplenty:clover_patch`, which Biomes O' Plenty 19 removed (also `lavender_forest`,
   `seasonal_orchard`). The datapack `global_packs/required_data/vatra_old_biomes` defines them again, so old chunks keep
@@ -76,8 +79,8 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - DebugBridge doesn't check who connects: don't browse unfamiliar sites while the game runs with it enabled.
   Never ship it to players.
 
-- Visual mods were updated together in December 2026. Held back on purpose: Xaero's Minimap 25.3.13 and World Map 1.40.16 are the
-  last that accept Open Parties and Claims 0.25.10; newer ones need 0.27 or later. Oculus 1.8.0 and Embeddium 0.3.31 are the newest
+- Visual mods were updated together in December 2026. Xaero's Minimap 26.6.0 and
+  World Map 1.47.0 followed once Open Parties and Claims was removed. Oculus 1.8.0 and Embeddium 0.3.31 are the newest
   for 1.20.1. Immersive UI 0.3.0 needs OctoLib. Check version ranges in each jar's `META-INF/mods.toml` before updating: Forge
   enforces the range of an optional dependency too, if that mod is installed.
 - Distant Horizons shares distant terrain: the server generates and stores it (`world/data/DistantHorizons.sqlite`) and sends it to

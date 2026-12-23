@@ -51,10 +51,12 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - `crash-reports/` crash reports; `logs/prism-launch.log` launcher output.
 
 ## Known state
-- `factionterritoryconnector` is the owner's own mod. Source: `~/Games/vatra-dev/faction-territory-connector`, branch `claim-fixes`
+- `factionterritoryconnector` is the owner's own mod. Source: `~/Games/vatra-dev/faction-territory-connector`, cloned from
+  `/home/collert/Documents/FactionTerritoryConnector` (GitHub `Collert/FactionTerritoryConnector`, `main`; push over SSH)
   (build: `JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 ./gradlew --offline build`). It keeps Open Parties and Claims (map) and Recruits
   claims in sync; Recruits wins. `defaultconfigs/openpartiesandclaims-*.toml` turns off the map mod's own land protection, which
   locked faction members out and made soldiers unhurtable in their own land; Recruits protects the land instead.
+  The connector adds: explosions and cannon shots only damage claimed land during a siege, and outsiders can't use buckets there.
   Older worlds need `protectClaimedChunks = false` in `serverconfig/openpartiesandclaims-default-player-config.toml`.
 - `showLoadWarnings = false` in `config/forge-client.toml` skips Forge's warning screen here. Loading errors still show.
 - Worlds from before March 2025 use `biomesoplenty:clover_patch`, which Biomes O' Plenty 19 removed (also `lavender_forest`,

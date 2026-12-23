@@ -83,6 +83,11 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - `grep` in this shell may skip binary files. Use `LC_ALL=C command grep -a` to search jars and class files.
 - KubeJS: `server.scheduleInTicks` can fire immediately when nothing was scheduled before. Count ticks in `ServerEvents.tick` instead.
 
+- **Crops** (issue 56): seasons are tags in `global_packs/required_data/vatra_seasonal_crops`. MineColonies crops use normal farmland
+  (`defaultconfigs/minecolonies_tweaks-server.toml`) and grow through `kubejs/startup_scripts/seasonal_colony_crops.js`; without that
+  script they don't grow. Worlds made before this keep their own `serverconfig`. Farmer citizens aren't tested on it yet.
+- **Testing crop growth:** nothing grows around a player in spectator mode; use creative.
+
 ## Rules
 - Never modify or delete the original instance in `/home/collert/Documents/curseforge/minecraft/Instances`, or any world save.
   Treat `/home/collert/Games/vatra-new` as read-only too.

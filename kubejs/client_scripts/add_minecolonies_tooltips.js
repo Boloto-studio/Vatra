@@ -16,3 +16,8 @@ ItemEvents.tooltip(event => {
         Text.gray('Only useful for food')
     ]);
 });
+
+// These are duplicates of Farmer's Delight crops and can't be obtained in Vatra.
+JEIEvents.hideItems(event => {
+    event.hide(['minecolonies:rice', 'minecolonies:onion', 'minecolonies:cabbage', 'minecolonies:tomato'])
+})

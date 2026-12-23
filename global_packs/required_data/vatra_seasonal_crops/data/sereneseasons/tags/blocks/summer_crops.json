@@ -6,6 +6,9 @@
     "minecolonies:corn",
     "minecolonies:durum",
     "minecolonies:soybean",
-    "minecolonies:nether_pepper"
+    "minecolonies:nether_pepper",
+    "minecolonies:chickpea",
+    "minecraft:potatoes",
+    "minecraft:beetroots"
   ]
 }

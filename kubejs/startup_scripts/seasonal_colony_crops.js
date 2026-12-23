@@ -15,6 +15,10 @@ BlockEvents.modification(event => {
     COLONY_CROPS.forEach(crop => {
         event.modify(`minecolonies:${crop}`, block => {
             block.randomTickCallback = tick => {
+                if (global.isWrongCropRegion(`minecolonies:${crop}`, tick.level, tick.block.pos)) {
+                    global.wiltCrop(tick.level, tick.block.pos)
+                    return
+                }
                 // Older worlds may still use MineColonies farmland, which grows crops by itself.
                 const soil = tick.block.down
                 if (soil.id != 'minecraft:farmland' || soil.properties.moisture != '7') return

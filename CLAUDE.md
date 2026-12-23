@@ -87,6 +87,11 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   (`defaultconfigs/minecolonies_tweaks-server.toml`) and grow through `kubejs/startup_scripts/seasonal_colony_crops.js`; without that
   script they don't grow. Worlds made before this keep their own `serverconfig`. A farmer citizen hoes, plants,
   harvests and replants them there (tested with corn and bell pepper). Farmers revisit a field at most once a minute.
+- **Regional crops:** 11 crops only grow in one of four biome regions (hot_dry, warm_wet, mild, cold). The biome lists are tags in
+  `global_packs/required_data/vatra_crop_regions`. Rules: `startup_scripts/crop_regions.js` (growth, bone meal, wilting),
+  `server_scripts/crop_regions_harvest.js` (wrong region only gives the seed back), `client_scripts/crop_region_tooltips.js`. Change all
+  three when moving a crop. Rivers, beaches, oceans and caves have no region. The farmer's seed menu still offers crops that can't grow there.
+- **KubeJS can crash the game:** in a random-tick callback any script error does. Don't call overloaded Java methods such as `biome.is(tag)`.
 - **Testing crop growth:** nothing grows around a player in spectator mode; use creative. A test colony needs a town hall before citizens spawn.
 
 ## Rules

@@ -7,8 +7,9 @@ const COLONY_CROPS = [
     'bell_pepper', 'butternut_squash', 'chickpea', 'corn', 'durum', 'eggplant',
     'garlic', 'mint', 'nether_pepper', 'peas', 'soybean'
 ]
-// 1 in 25, the same chance MineColonies uses. Lower is faster.
-const GROW_CHANCE = 25
+// 1 in 6, so they ripen about as fast as potatoes and onions. Lower is faster.
+// MineColonies itself uses 1 in 25.
+const GROW_CHANCE = 6
 
 BlockEvents.modification(event => {
     COLONY_CROPS.forEach(crop => {

@@ -24,6 +24,8 @@ explain Java-specific things briefly.
   `dev/known-errors.txt`; review them first).
 - Screenshot of the game window: `import -window "$(wmctrl -lp | awk -v p=PID '$3==p{print $1;exit}')" out.png`
 
+- [vatra-dev-kit](https://github.com/Boloto-studio/vatra-dev-kit) (`~/Games/vatra-dev/vatra-dev-kit`): one tool to open screens, click, press keys, run code,
+  take screenshots and record GIFs in a running dev game. Set `VATRA_PACK` to this folder.
 - `dev/with-secrets.sh VARS command` runs a command with tokens from `~/.config/vatra/secrets.env` (outside the repo).
   crafty-mcp in `.mcp.json` uses it. Never print or copy that file. Ask before any Crafty call that changes the server.
 - Dokploy (the homelab's container host) has its MCP config in `~/Games/vatra-dev/.mcp.json`, outside this repo. Its key has
@@ -44,6 +46,8 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - Join with `dev/launch.sh 192.168.1.74`, once the server log shows `Done (`.
 - After a stop the world is saved, but CustomNPCs and Recruits leave threads running if a player joined, so Crafty force-closes
   the process after its 60 s timeout. This is expected.
+- `dev/update-server.sh` brings it up to the pushed `dev` branch: sends only changed files, restarts, waits until it can be joined.
+  `--new-world` starts a fresh world. It refuses while someone is playing. Client-only mods come from `dev/server-exclude.txt`.
 - Pack changes don't reach the server by themselves. Client and server need the same Distant Horizons major version.
 - It's a throwaway: the owner allows any change to it without asking. That doesn't extend to anything else on the homelab.
 
@@ -71,7 +75,7 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   turns the cleaner off in new worlds; older worlds need `AllowArrowCleaning = false` in their own `serverconfig/recruits-server.toml`.
 - DebugBridge (in-game bridge, third-party Forge port) runs here, and mcdev-mcp from `.mcp.json` connects to it.
   ProbeJS is disabled as `mods/probejs-*.jar.disabled`, because both contain the Java-WebSocket library and Java
-  refuses two copies. Before a release, take DebugBridge out.
+  refuses two copies. Git ignores the DebugBridge jar, so a fresh copy doesn't have it: `vatra-dev-kit` explains how to add it.
   - Works: `mc_snapshot`, `mc_screenshot`, `mc_nearby_entities`, `mc_nearby_blocks`, `mc_screen_inspect`, `mc_execute`.
   - `mc_execute` has no `player`/`level` shortcuts and needs Forge's coded (SRG) names, for example
     `def M = java.type("net.minecraft.client.Minecraft"); return M.m_91087_().f_91074_.m_21223_()` for player health.

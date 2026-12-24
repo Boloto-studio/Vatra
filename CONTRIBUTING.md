@@ -85,10 +85,14 @@ Jars are tracked by Git LFS automatically (see `.gitattributes`).
 2. Tag it with the same number: `git tag v1.2.3 && git push origin v1.2.3`. GitHub builds the jar and attaches it to a release.
 3. Download that jar into `mods/` here, delete the old one, test and commit.
 
-## 5. Shipping a version
+## 5. The dev server
+
+"Vatra dev (home network)" in the server list runs the `dev` branch. It only answers on the studio's home network or VPN. The owner updates it with `dev/update-server.sh`; join with the same version of `dev`.
+
+## 6. Shipping a version
 
 1. Make sure `dev` launches cleanly and the milestone's issues are closed.
-2. Take out the developer-only mods: DebugBridge must never reach players, because it lets other programs run code in the game.
+2. Take the home-network server out of `servers.default.dat`.
 3. Open a pull request `dev` → `release`, merge it.
 4. Tag it: `git tag v0.1.0 && git push --tags`.
 

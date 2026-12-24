@@ -1,0 +1,7 @@
+{
+  "screen": "irons_spellbooks:scroll_forge_menu",
+  "texture": "irons_spellbooks:textures/gui/scroll_forge.png",
+  "picture": "vatra:textures/gui/scroll_forge.png",
+  "at": [-19, -45],
+  "sprites": "vatra:textures/gui/scroll_forge_parts.png"
+}

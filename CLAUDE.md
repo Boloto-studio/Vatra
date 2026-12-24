@@ -120,9 +120,10 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **Testing crop growth:** nothing grows around a player in spectator mode; use creative. A test colony needs a town hall before citizens spawn.
   Stock a test hut before hiring: items added by script after a citizen asks for them don't fulfil the request. Level 1 huts only use wooden tools.
 
-- **Our interface art** lives in `global_packs/required_resources/vatra_ui` (always on). First screen: Iron's Scroll Forge, built by
-  `~/Games/vatra-dev/ui-kit/generated/scroll_forge_v3_build.py`. It is drawn larger than its panel, which needs the shader inside the
-  Immersive Interfaces resource pack: with that pack off, the screen draws wrong. We need a shader of our own before release.
+- **Our interface art** lives in `global_packs/required_resources/vatra_ui` (always on). Pictures larger than the screen's panel are drawn by
+  `vatracolonies` 1.3.0 (package `screenart`): one file per screen in `vatra_ui/assets/vatra/ui_screens/`. The mod's own texture stays
+  untouched, so JEI recipe pages keep working, and it doesn't need the Immersive Interfaces shader. First screen: Iron's Scroll Forge,
+  built by `~/Games/vatra-dev/ui-kit/generated/scroll_forge_v3_build.py`.
 - **First-time hints** (`vatracolonies` 1.2.0, package `hints`): one file per screen in `vatra_ui/assets/vatra/ui_hints/`. Each step points at a
   `slot` (number in the menu) or an `area` [x, y, width, height], with a `text` and a `label` position, all counted from the panel's corner.
   `screen` is the menu's registered name, which can differ from the block's (`irons_spellbooks:scroll_forge_menu`). F3+T reloads the files.

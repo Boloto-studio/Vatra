@@ -104,7 +104,7 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   `startup_scripts/crop_crates.js`, `server_scripts/crop_crates.js`, `kubejs/assets/vatra`. In `global_packs/required_data/vatra_crop_crates`,
   farmers pack from hut level 3 and bakers unpack from level 1. Don't give farmers the unpack recipe: huts keep some food for their worker,
   so the courier waits forever for a full 9. Only bakeries and restaurants don't keep food. A bakery needs a furnace and a chosen fuel.
-- **Seasonal planting** (issue 58): `vatracolonies` is our own mod, source in `~/Games/vatra-dev/vatra-colonies` (build with `./gradlew build`,
+- **Seasonal planting** (issue 58): `vatracolonies` is our own mod, source in `~/Games/vatra-dev/vatra-colonies`, GitHub `Boloto-studio/vatra-colonies` (build with `./gradlew build`,
   Java 17; see its README). From farm level 2 a field has a seed per season and a "Clear old crops" toggle, off by default. It swaps the
   field's normal seed when the season changes and pulls old plants during the farmer's harvest round. An empty season means the field rests.
 - **Warehouse manager** (issue 59): also in `vatracolonies`. From warehouse level 3 one citizen packs loose items inside the racks

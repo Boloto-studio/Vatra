@@ -1,0 +1,55 @@
+# Tests the setup scripts from tools/ on clean Windows and Linux machines.
+# They have no git.boloto.studio login, so the mods can't download here: the test
+# passes if everything else is in place and the script explains the missing login.
+name: Setup scripts
+on:
+  push:
+    branches: [dev]
+    paths: ["tools/setup-dev.*", "prism/**", ".github/workflows/setup-scripts.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  GIT_TERMINAL_PROMPT: "0"
+  GCM_INTERACTIVE: never
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        folder: [default, custom]
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools, lfs: false }
+      - shell: powershell
+        run: |
+          $prism = Join-Path $env:APPDATA "PrismLauncher"
+          $instances = Join-Path $prism "instances"
+          $value = "instances"
+          if ("${{ matrix.folder }}" -eq "custom") { $instances = "D:\My Games\Prism"; $value = "D:/My Games/Prism" }
+          New-Item -ItemType Directory -Force $prism, $instances | Out-Null
+          Set-Content (Join-Path $prism "prismlauncher.cfg") "[General]`nInstanceDir=$value"
+          $out = (powershell -ExecutionPolicy Bypass -File tools/setup-dev.ps1 2>&1 | Out-String)
+          $code = $LASTEXITCODE
+          Write-Host $out
+          $mc = Join-Path $instances "Vatra-dev\minecraft"
+          foreach ($f in "..\instance.cfg", "..\mmc-pack.json", "options.txt", "servers.dat", "mods", "kubejs\server_scripts") {
+            if (-not (Test-Path (Join-Path $mc $f))) { throw "Missing $f" }
+          }
+          if ($code -ne 1 -or $out -notmatch "finish with:") { throw "Expected the message about the missing login, got exit code $code" }
+          $left = git -C $mc status --porcelain
+          if ($left) { throw "The fresh copy shows changes: $left" }
+          exit 0
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools, lfs: false }
+      - run: |
+          mkdir -p ~/.local/share/PrismLauncher; echo "InstanceDir=instances" > ~/.local/share/PrismLauncher/prismlauncher.cfg
+          code=0; bash tools/setup-dev.sh > out.txt 2>&1 || code=$?; cat out.txt
+          cd ~/.local/share/PrismLauncher/instances/Vatra-dev
+          ls instance.cfg mmc-pack.json minecraft/options.txt minecraft/servers.dat minecraft/mods > /dev/null
+          [ "$code" = 1 ] && grep -q "finish with:" "$GITHUB_WORKSPACE/out.txt"

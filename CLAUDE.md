@@ -112,6 +112,10 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   loose stacks to keep (default 2, 0 packs everything) and switch items off. Minimum stock and courier orders are left alone.
   Two MineColonies traps when adding jobs: building modules must be created in the registry event, or client and server number them
   differently and menus come up empty on servers; and a job needs an entry in `ModSoundEvents.CITIZEN_SOUND_EVENTS`.
+- **City and citizens** (issue 22): the game says "city" and "citizen" where MineColonies says "colony" and "colonist". The texts are
+  in `global_packs/required_resources/vatra_names`, always on for every player. `dev/rename-colony.py` writes them; run it again
+  after updating MineColonies, its add-ons or RTS Camera. `/mc colony` commands and the mod's name stay as they are. English only.
+  To change other mods' texts, use a pack there too: `kubejs/assets/<mod>/lang` loses to the mods' own files.
 - **KubeJS can crash the game:** in a random-tick callback any script error does. Don't call overloaded Java methods such as `biome.is(tag)`.
 - **Testing crop growth:** nothing grows around a player in spectator mode; use creative. A test colony needs a town hall before citizens spawn.
   Stock a test hut before hiring: items added by script after a citizen asks for them don't fulfil the request. Level 1 huts only use wooden tools.

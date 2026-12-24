@@ -1,0 +1,5 @@
+{
+  "rtscamera.error.not_in_colony": "You must be standing inside your city to use the RTS view.",
+  "rtscamera.error.not_your_colony": "You don't have permission to place buildings in this city.",
+  "rtscamera.error.raid": "The RTS view is unavailable while your city is being raided!"
+}

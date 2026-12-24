@@ -1,0 +1,8 @@
+{
+  "com.minecolonies.coremod.jei.farmers_cook": "Cooks using Farmer's Delight mod's Cooking Pot and hands out food to citizens.",
+  "block.minecolonies_compatibility.citizen_grid": "Grid for Citizen",
+  "block.minecolonies_compatibility.citizen_inventory": "Storage Inventory for Citizen",
+  "block.minecolonies_compatibility.citizen_slave": "Controller Slave for Citizen",
+  "block.minecolonies_compatibility.citizen_extension": "Controller Access Point for Citizen",
+  "item.minecolonies_compatibility.citizen_terminal": "ME Terminal for Citizen"
+}

@@ -1,0 +1,12 @@
+{
+  "screen": "farmersdelight:cooking_pot",
+  "button": [189, 0],
+  "steps": [
+    { "area": [29, 16, 54, 36], "text": "Drop up to six ingredients in the cauldron", "label": [-112, 12] },
+    { "area": [42, 57, 27, 17], "text": "It only cooks with heat under it, like a campfire or a stove", "label": [-112, 52] },
+    { "slot": 6, "text": "The finished meal waits in the clay pot", "label": [96, -24] },
+    { "slot": 7, "text": "Most meals are served in a bowl. Put bowls here", "label": [44, 92] },
+    { "slot": 8, "text": "Take your food", "label": [128, 92] },
+    { "area": [4, 34, 22, 20], "text": "The book lists the recipes you know", "label": [-124, 36] }
+  ]
+}

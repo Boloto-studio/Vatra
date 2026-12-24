@@ -126,6 +126,8 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   built by `scroll_forge_v3_build.py` and `cooking_pot_v1_build.py` in `~/Games/vatra-dev/ui-kit/generated/`.
 - **Reusable menu parts** for FancyMenu: `vatra_ui/assets/vatra/textures/gui/kit/` (buttons, icon buttons, panels, divider, slots, tooltip, bar),
   drawn by `kit_v1_build.py`. Stretch as nine-slice: panels border 12, tooltip 6, buttons 20 wide and 4 high.
+- **Stock buttons, sliders, checkboxes, tabs and menu backdrop** are replaced in `vatra_ui/assets/minecraft/textures/gui/`, also by
+  `kit_v1_build.py`. JEI and some mods bring their own buttons and are not covered.
 - **First-time hints** (`vatracolonies` 1.2.0, package `hints`): one file per screen in `vatra_ui/assets/vatra/ui_hints/`. Each step points at a
   `slot` (number in the menu) or an `area` [x, y, width, height], with a `text` and a `label` position, all counted from the panel's corner.
   `screen` is the menu's registered name, which can differ from the block's (`irons_spellbooks:scroll_forge_menu`). F3+T reloads the files.

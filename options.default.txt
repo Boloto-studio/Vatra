@@ -42,7 +42,7 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
 renderClouds:"true"
-resourcePacks:["vanilla","mod_resources","builtin/towntalk","fabric","file/Immersive§0_§fInterfaces§0.zip","file/[1.4.1] Enhanced Boss Bars.zip","file/EFMCompat Textures.zip","file/Sparkles_1.21.x_v1.0.8.zip","black_icons","file/EFMxIronsV2.0.zip","file/epicrecruits_rewritten.zip","file/loadingbackgrounds-echoes-untamed.zip","file/CustomModStrings.zip"]
+resourcePacks:["vanilla","mod_resources","builtin/towntalk","fabric","file/Immersive§0_§fInterfaces§0.zip","file/[1.4.1] Enhanced Boss Bars.zip","file/EFMCompat Textures.zip","file/Sparkles_1.21.x_v1.0.8.zip","black_icons","file/EFMxIronsV2.0.zip","file/epicrecruits_rewritten.zip","file/vatra-loading-screens.zip","file/CustomModStrings.zip"]
 incompatibleResourcePacks:["builtin/towntalk","file/EFMxIronsV2.0.zip","file/epicrecruits_rewritten.zip"]
 lastServer:192.168.1.74
 lang:en_us

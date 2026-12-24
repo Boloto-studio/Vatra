@@ -89,3 +89,4 @@ desktop.ini
 .env
 .env.*
 *.token
+vatra_hints_seen.txt

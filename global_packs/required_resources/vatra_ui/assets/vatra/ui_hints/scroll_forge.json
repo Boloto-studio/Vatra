@@ -1,0 +1,11 @@
+{
+  "screen": "irons_spellbooks:scroll_forge_menu",
+  "button": [221, -23],
+  "steps": [
+    { "slot": 36, "text": "Put ink in the cup", "label": [-100, 2] },
+    { "slot": 37, "text": "Lay paper on\nthe tray", "label": [-90, 51] },
+    { "slot": 38, "text": "A focus picks the school of magic", "label": [105, -41] },
+    { "area": [89, 15, 108, 57], "text": "Choose a spell", "label": [106, -24] },
+    { "slot": 39, "text": "Take your scroll", "label": [-90, 87] }
+  ]
+}

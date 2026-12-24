@@ -1,3 +1,4 @@
+ERROR [com.ferreusveritas.dynamictrees.api.resource.loading.preparation.JsonRegistryResourceLoader/]: Error whilst loading type "Species" with name "dtbop:aspen": [primitive_sapling] Json element was not a json object.
 ERROR [com.mojang.blazeNd.platform.Window/]: ########## GL ERROR ##########
 ERROR [com.mojang.blazeNd.platform.Window/]: N: XN: Standard cursor shape unavailable
 ERROR [com.mojang.blazeNd.platform.Window/]: @ Post startup
@@ -49,11 +50,15 @@ ERROR [de.keksuccino.fancymenu.util.resource.ClientResourceIndexBuilder/]: [FANC
 ERROR [de.keksuccino.fancymenu.util.resource.ClientResourceIndexBuilder/]: [FANCYMENU] Failed to enumerate client resources in namespace 'ponder' from pack 'mod_resources'; keeping the valid entries reported before the f
 ERROR [DistantHorizons-DistantHorizons-com.seibel.distanthorizons.core.config.file.ConfigFileHandler/]: Unable to convert config value [{}] from [class java.lang.String] to [class java.util.HashMap] for config [mapTest],
 ERROR [Embeddium-MixinTaintDetector/]: Mod mixin into Embeddium internals detected. This instance is now tainted. The Embeddium team does not provide any guarantee of support for issues encountered while such mods are in
-ERROR [epicfight/]: Couldn't read layer file minecraft:animated_layers/player/travelersbackpack.json for entity.minecraft.player: com.tiviacz.travelersbackpack.client.renderer.TravelersBackpackLayer
-ERROR [epicfight/]: Couldn't read layer file minecraft:animated_layers/player/waveycapes.json for entity.minecraft.player: dev.trNzw.waveycapes.renderlayers.CustomCapeRenderLayer
-ERROR [net.minecraft.server.packs.FilePackResources/]: Failed to open pack /home/collert/Games/vatra-dev/vatra/minecraft/resourcepacks/DynamicSurroundings RN.zip
+ERROR [mezz.jei.gui.ingredients.IngredientFilter/]: Could not find a matching ingredient to remove: N bundled_stripped_lapidified_jungle_posts valhelsia_structures:bundled_stripped_lapidified_jungle_posts
+ERROR [mezz.jei.gui.ingredients.IngredientFilter/]: Could not find a matching ingredient to remove: N cut_stripped_lapidified_jungle_post valhelsia_structures:cut_stripped_lapidified_jungle_post
+ERROR [mezz.jei.gui.ingredients.IngredientFilter/]: Could not find a matching ingredient to remove: N giant_fern valhelsia_structures:giant_fern
+ERROR [mezz.jei.gui.ingredients.IngredientFilter/]: Could not find a matching ingredient to remove: N hibiscus valhelsia_structures:hibiscus
+ERROR [mezz.jei.gui.ingredients.IngredientFilter/]: Could not find a matching ingredient to remove: N stripped_lapidified_jungle_post valhelsia_structures:stripped_lapidified_jungle_post
 ERROR [net.minecraft.server.packs.PathPackResources/]: Invalid path minecraft:: Invalid path ''
-ERROR [reactive_music/]: Failed while loading potential packs zip END header not found
+ERROR [voicechat/]: [voicechat] Voicechat sound manager ALC error: de.maxhenkel.voicechat.voice.client.SoundManager.canEnumerate[N] Invalid value
 ERROR [xaero.map.WorldMap/]: io exception while checking versions: Online mod data expired! Date: Sun Dec N N:N:N PST N
 org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException: @Shadow field citizen was not located in the target class com.minecolonies.core.compatibility.jei.JobBasedRecipeCategory. Using refmap alltheleaks
+org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException: @Shadow field requiredEntity was not located in the target class com.minecolonies.api.crafting.GenericRecipe. Using refmap alltheleaks.refmap.json
+WARN [mixin/]: Mixin apply for mod alltheleaks failed alltheleaks.mixins.json:main.GenericRecipeMixin from mod alltheleaks -> com.minecolonies.api.crafting.GenericRecipe: org.spongepowered.asm.mixin.transformer.throwable
 WARN [mixin/]: Mixin apply for mod alltheleaks failed alltheleaks.mixins.json:main.JobBasedRecipeCategoryMixin from mod alltheleaks -> com.minecolonies.core.compatibility.jei.JobBasedRecipeCategory: org.spongepowered.asm

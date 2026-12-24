@@ -1,0 +1,38 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Vatra: skips mod data for items that aren't in the pack"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^l2weaponry$",
+        "path": "^capabilities/weapons/cloggrum_[a-z_]+\\.json$"
+      },
+      {
+        "namespace": "^rpgsmw$",
+        "path": "^capabilities/weapons/(copper|iron|steel|diamond|netherite|miphril|nephris)_sickle\\.json$"
+      },
+      {
+        "namespace": "^minecolonies_compatibility$",
+        "path": "^loot_tables/blocks/citizen_(slave|inventory|grid|extension)\\.json$"
+      },
+      {
+        "namespace": "^dtbop$",
+        "path": "^loot_tables/trees/voluntary/(toadstool|glowshroom)\\.json$"
+      },
+      {
+        "namespace": "^slavicarmory$",
+        "path": "^recipes/(lamellar_mail_breastplate|gilded_lamellar_breastplate_gilding)\\.json$"
+      },
+      {
+        "namespace": "^createbb$",
+        "path": "^recipes/misc/smelt_(zinc|copper)_dust\\.json$"
+      },
+      {
+        "namespace": "^alexsdelight$",
+        "path": "^recipes/barbecue_on_a_stick\\.json$"
+      }
+    ]
+  }
+}

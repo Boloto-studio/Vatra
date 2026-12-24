@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Vatra: fills gaps in other mods' models"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^minecraft$",
+        "path": "^animated_layers/player/(waveycapes|travelersbackpack)\\.json$"
+      }
+    ]
+  }
+}

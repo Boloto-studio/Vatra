@@ -126,6 +126,10 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **Testing crop growth:** nothing grows around a player in spectator mode; use creative. A test colony needs a town hall before citizens spawn.
   Stock a test hut before hiring: items added by script after a citizen asks for them don't fulfil the request. Level 1 huts only use wooden tools.
 
+- **`vatra_fixes`** (issue 23), one data pack and one resource pack in `global_packs/`: the `filter` in each `pack.mcmeta` makes the game skip
+  other mods' files for items the pack doesn't have, which only filled the log with errors. When adding a mod such as The Undergarden,
+  Travelers Backpack or Wavey Capes, check whether its files are filtered there. They also add missing pine branch models and repair Cold Sweat's hearth advancement.
+  Errors still in `dev/known-errors.txt` are harmless or come from this PC.
 - **Our interface art** lives in `global_packs/required_resources/vatra_ui` (always on). Pictures larger than the screen's panel are drawn by
   `vatracolonies` 1.3.0 (package `screenart`): one file per screen in `vatra_ui/assets/vatra/ui_screens/`. The mod's own texture stays
   untouched, so JEI recipe pages keep working, and it doesn't need the Immersive Interfaces shader. Screens so far: Iron's Scroll Forge and the Cooking Pot,

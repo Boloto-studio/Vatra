@@ -19,7 +19,7 @@ esac
 
 if pid=$(game_pid); then echo "Already running (PID $pid)." >&2; exit 1; fi
 mkdir -p "$GAME_DIR/logs"
-setsid nohup "$PRISM" "${args[@]}" >"$LAUNCH_LOG" 2>&1 </dev/null &
+setsid nohup "${PRISM_CMD[@]}" "${args[@]}" >"$LAUNCH_LOG" 2>&1 </dev/null &
 
 for _ in $(seq 120); do
   if pid=$(game_pid); then echo "Started $INSTANCE_ID (PID $pid)."; exit 0; fi

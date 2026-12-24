@@ -3,7 +3,10 @@ GAME_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
 INSTANCE_ID="$(basename "$(dirname "$GAME_DIR")")"
 LOG="$GAME_DIR/logs/latest.log"
 LAUNCH_LOG="$GAME_DIR/logs/prism-launch.log"
-PRISM="${PRISM:-$HOME/.local/bin/prismlauncher}"
+if [ -n "${PRISM:-}" ]; then PRISM_CMD=("$PRISM")
+elif [ -x "$HOME/.local/bin/prismlauncher" ]; then PRISM_CMD=("$HOME/.local/bin/prismlauncher")
+elif command -v prismlauncher >/dev/null; then PRISM_CMD=(prismlauncher)
+else PRISM_CMD=(flatpak run org.prismlauncher.PrismLauncher); fi
 export DISPLAY="${DISPLAY:-:0}"
 
 # PID of this instance's game (a Java process running in this game folder),

@@ -1,15 +1,17 @@
 # Vatra dev instance
 
 Vatra is a Minecraft **1.20.1** modpack on **Forge 47.3.0** (Java 17). "Echoes Untamed" is its old name.
-This folder is both the game folder of the Prism instance `vatra` and a clone of `Boloto-studio/Vatra`,
-on the local branch `dev-instance`. The owner configures mods (KubeJS, configs) and doesn't write Java:
+This folder is both the game folder of a Prism instance and a clone of `Boloto-studio/Vatra`, on the branch `dev`.
+Human setup guide: `CONTRIBUTING.md`. `release` is what players get: never commit to it directly.
+Notes about the homelab, Crafty and `~/Games/vatra-dev` only apply on the owner's PC. The owner configures mods (KubeJS, configs) and doesn't write Java:
 explain Java-specific things briefly.
 
 ## Layout
 - `mods/`, `config/`, `kubejs/`, `customnpcs/`, `resourcepacks/`, `shaderpacks/`: the pack. Jars and zips use Git LFS.
 - `kubejs/server_scripts`, `client_scripts`, `startup_scripts`: recipe and gameplay scripts.
 - `global_packs/required_data/`: datapacks loaded into every world by the Global Packs mod. Put new datapacks here, never in a world's own `datapacks/` folder. KubeJS scripts in `kubejs/` already apply to every world.
-- `dev/`: the scripts below. `../instance.cfg`, `../mmc-pack.json`: Prism's instance settings.
+- `tools/setup-dev.sh`, `.ps1` and `prism/`: set up a fresh copy in Prism.
+- `dev/`: the scripts below (Linux only). `../instance.cfg`, `../mmc-pack.json`: Prism's instance settings.
 - `saves/dev-test`: disposable copy of the Tutorial world for testing. Untracked.
 - `.gitignore` is an allow-list: a new top-level file or folder is ignored until it's added there.
 
@@ -69,7 +71,7 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   turns the cleaner off in new worlds; older worlds need `AllowArrowCleaning = false` in their own `serverconfig/recruits-server.toml`.
 - DebugBridge (in-game bridge, third-party Forge port) runs here, and mcdev-mcp from `.mcp.json` connects to it.
   ProbeJS is disabled as `mods/probejs-*.jar.disabled`, because both contain the Java-WebSocket library and Java
-  refuses two copies. Don't move the commit that removes ProbeJS to `release`: it's a dev-only change.
+  refuses two copies. Before a release, take DebugBridge out.
   - Works: `mc_snapshot`, `mc_screenshot`, `mc_nearby_entities`, `mc_nearby_blocks`, `mc_screen_inspect`, `mc_execute`.
   - `mc_execute` has no `player`/`level` shortcuts and needs Forge's coded (SRG) names, for example
     `def M = java.type("net.minecraft.client.Minecraft"); return M.m_91087_().f_91074_.m_21223_()` for player health.
@@ -141,5 +143,5 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - Commit before and after each change to the pack. Commit files by name: each launch rewrites timestamps in a few
   configs (`indigo-renderer`, `oculus`, `packetfixer`, `fml.toml`, shader `.txt`); leave those out.
 - Keep pack fixes in separate commits from `dev/` tooling, so they can be moved to `release` on their own.
-- Don't push unless asked. Never put tokens or passwords in a tracked file.
+- Pull before starting and push finished work to `dev`. Never put tokens or passwords in a tracked file.
 - If a step fails twice, stop and say what was tried.

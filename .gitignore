@@ -15,8 +15,10 @@
 !/.gitattributes
 !/.lfsconfig
 !/README.md
-!/README.MD
 !/CONTRIBUTING.md
+!/CLAUDE.md
+!/prism/
+!/tools/
 
 !/mods/
 !/config/
@@ -29,9 +31,8 @@
 !/global_packs/
 !/saves/
 
-# Dev tooling (dev-instance branch)
+# Dev tooling
 !/dev/
-!/CLAUDE.md
 !/.mcp.json
 
 # First-install defaults. The launcher copies these to options.txt /
@@ -59,7 +60,6 @@
 /config/voicechat/username-cache.json
 /config/fancymenu/*_cache*/
 /kubejs/config/
-/kubejs/data/
 /kubejs/exported/
 /kubejs/probe/
 /kubejs/assets/kubejs/textures/item/example_item.png

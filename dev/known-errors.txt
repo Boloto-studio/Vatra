@@ -52,6 +52,7 @@ ERROR [Embeddium-MixinTaintDetector/]: Mod mixin into Embeddium internals detect
 ERROR [epicfight/]: Couldn't read layer file minecraft:animated_layers/player/travelersbackpack.json for entity.minecraft.player: com.tiviacz.travelersbackpack.client.renderer.TravelersBackpackLayer
 ERROR [epicfight/]: Couldn't read layer file minecraft:animated_layers/player/waveycapes.json for entity.minecraft.player: dev.trNzw.waveycapes.renderlayers.CustomCapeRenderLayer
 ERROR [net.minecraft.server.packs.FilePackResources/]: Failed to open pack /home/collert/Games/vatra-dev/vatra/minecraft/resourcepacks/DynamicSurroundings RN.zip
+ERROR [net.minecraft.server.packs.PathPackResources/]: Invalid path minecraft:: Invalid path ''
 ERROR [reactive_music/]: Failed while loading potential packs zip END header not found
 ERROR [xaero.map.WorldMap/]: io exception while checking versions: Online mod data expired! Date: Sun Dec N N:N:N PST N
 org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException: @Shadow field citizen was not located in the target class com.minecolonies.core.compatibility.jei.JobBasedRecipeCategory. Using refmap alltheleaks

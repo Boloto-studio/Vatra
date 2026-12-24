@@ -1,5 +1,5 @@
 """Does the work for update-server.sh. Run that instead."""
-import hashlib, html, io, json, os, re, subprocess, sys, tarfile, time, urllib.error, urllib.request
+import functools, hashlib, io, json, os, re, subprocess, sys, tarfile, time, urllib.error, urllib.request
 
 HOST = os.environ.get("VATRA_SERVER_HOST", "192.168.1.74")
 NAME = "Vatra Test"
@@ -8,6 +8,7 @@ SKIP = ("config/fancymenu/", "config/debugbridge.json")
 REF = "origin/dev"
 DEV = os.path.dirname(os.path.abspath(__file__))
 GAME = os.path.dirname(DEV)
+print = functools.partial(print, flush=True)
 args = set(sys.argv[1:])
 if args - {"--new-world", "--force"}: sys.exit("Unknown option. See the top of update-server.sh")
 
@@ -90,10 +91,10 @@ if "--new-world" in args: ssh(f"cd '{root}' && rm -rf -- world")
 print(f"Sending {buf.tell() >> 20} MB ...")
 ssh(f"tar -x -C '{root}' --no-same-owner -f -", buf.getvalue())
 
-log = lambda: html.unescape(re.sub("<[^>]*>", "", "\n".join(api("GET", f"/{sid}/logs?file=true").get("data", []))))
-mark = ssh(f"stat -c %i '{root}/logs/latest.log' 2>/dev/null || echo none")
+first = lambda: ssh(f"head -1 '{root}/logs/latest.log' 2>/dev/null || true")
+mark = first()
 print("Starting ...")
 api("POST", f"/{sid}/action/start_server")
-fresh = lambda: ssh(f"stat -c %i '{root}/logs/latest.log' 2>/dev/null || echo none") != mark
-if wait(lambda: fresh() and "Done (" in log(), 420): print(f"Ready. Join at {HOST}, running {commit}.")
+ready = lambda: first() != mark and ssh(f"grep -c 'Done (' '{root}/logs/latest.log' || true").strip() not in (b"", b"0")
+if wait(ready, 420): print(f"Ready. Join at {HOST}, running {commit}.")
 else: sys.exit("It didn't finish starting within 7 minutes. Check its log in Crafty.")

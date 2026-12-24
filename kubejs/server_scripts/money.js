@@ -62,6 +62,15 @@ ServerEvents.recipes(event => {
         B:"minecraft:clay_ball",
         C:"create:sturdy_sheet"
     }).keepIngredient('#forge:coins');
+    // Casting by hand: one bucket of molten metal in the mould makes 10 coins (100 mB each, like the
+    // machine line below). The mould has 15 durability and loses 5 per bucket, so it lasts 3 buckets.
+    ;['copper', 'silver', 'gold'].forEach(metal => {
+        event.shapeless(`10x kubejs:${metal}_coin`, ['kubejs:coin_mold', `kubejs:molten_${metal}_bucket`])
+            .damageIngredient('kubejs:coin_mold', 5)
+            .replaceIngredient(`kubejs:molten_${metal}_bucket`, 'minecraft:bucket')
+            .id(`vatra:cast_${metal}_coins`)
+    })
+
     event.recipes.createSequencedAssembly([
         Item.of('kubejs:copper_coin').withChance(90.0)
       ],

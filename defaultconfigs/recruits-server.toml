@@ -1,3 +1,7 @@
+# Soldiers, factions and claimed land are paid for in gold coins instead of emeralds.
+[Recruits]
+	RecruitCurrency = "kubejs:gold_coin"
+
 # Recruits looks for old arrows across the whole world, which Valkyrien Skies blocks: it never
 # removes any and logs "Collision box is too big!" every few seconds.
 [Performance]

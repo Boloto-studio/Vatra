@@ -104,8 +104,12 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   `startup_scripts/crop_crates.js`, `server_scripts/crop_crates.js`, `kubejs/assets/vatra`. In `global_packs/required_data/vatra_crop_crates`,
   farmers pack from hut level 3 and bakers unpack from level 1. Don't give farmers the unpack recipe: huts keep some food for their worker,
   so the courier waits forever for a full 9. Only bakeries and restaurants don't keep food. A bakery needs a furnace and a chosen fuel.
+- **Seasonal planting** (issue 58): `vatracolonies` is our own mod, source in `~/Games/vatra-dev/vatra-colonies` (build with `./gradlew build`,
+  Java 17; see its README). From farm level 2 a field has a seed per season and a "Clear old crops" toggle, off by default. It swaps the
+  field's normal seed when the season changes and pulls old plants during the farmer's harvest round. An empty season means the field rests.
 - **KubeJS can crash the game:** in a random-tick callback any script error does. Don't call overloaded Java methods such as `biome.is(tag)`.
 - **Testing crop growth:** nothing grows around a player in spectator mode; use creative. A test colony needs a town hall before citizens spawn.
+  Stock a test hut before hiring: items added by script after a citizen asks for them don't fulfil the request. Level 1 huts only use wooden tools.
 
 ## Rules
 - Never modify or delete the original instance in `/home/collert/Documents/curseforge/minecraft/Instances`, or any world save.

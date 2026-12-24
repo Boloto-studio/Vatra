@@ -30,8 +30,9 @@ jobs:
           if ("${{ matrix.folder }}" -eq "custom") { $instances = "D:\My Games\Prism"; $value = "D:/My Games/Prism" }
           New-Item -ItemType Directory -Force $prism, $instances | Out-Null
           Set-Content (Join-Path $prism "prismlauncher.cfg") "[General]`nInstanceDir=$value"
-          $out = (powershell -ExecutionPolicy Bypass -File tools/setup-dev.ps1 2>&1 | Out-String)
+          cmd /c "powershell -ExecutionPolicy Bypass -File tools\setup-dev.ps1 > out.txt 2>&1"
           $code = $LASTEXITCODE
+          $out = Get-Content out.txt -Raw
           Write-Host $out
           $mc = Join-Path $instances "Vatra-dev\minecraft"
           foreach ($f in "..\instance.cfg", "..\mmc-pack.json", "options.txt", "servers.dat", "mods", "kubejs\server_scripts") {

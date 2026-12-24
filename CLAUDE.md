@@ -107,6 +107,11 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **Seasonal planting** (issue 58): `vatracolonies` is our own mod, source in `~/Games/vatra-dev/vatra-colonies` (build with `./gradlew build`,
   Java 17; see its README). From farm level 2 a field has a seed per season and a "Clear old crops" toggle, off by default. It swaps the
   field's normal seed when the season changes and pulls old plants during the farmer's harvest round. An empty season means the field rests.
+- **Warehouse manager** (issue 59): also in `vatracolonies`. From warehouse level 3 one citizen packs loose items inside the racks
+  (any crafting recipe that packs 9 or 4 of an item and can be undone) and unpacks for requests nobody can fill. Players set the
+  loose stacks to keep (default 2, 0 packs everything) and switch items off. Minimum stock and courier orders are left alone.
+  Two MineColonies traps when adding jobs: building modules must be created in the registry event, or client and server number them
+  differently and menus come up empty on servers; and a job needs an entry in `ModSoundEvents.CITIZEN_SOUND_EVENTS`.
 - **KubeJS can crash the game:** in a random-tick callback any script error does. Don't call overloaded Java methods such as `biome.is(tag)`.
 - **Testing crop growth:** nothing grows around a player in spectator mode; use creative. A test colony needs a town hall before citizens spawn.
   Stock a test hut before hiring: items added by script after a citizen asks for them don't fulfil the request. Level 1 huts only use wooden tools.

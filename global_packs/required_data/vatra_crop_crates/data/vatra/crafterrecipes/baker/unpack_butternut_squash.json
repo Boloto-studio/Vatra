@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "vatra:butternut_squash_crate"
+    }
+  ],
+  "result": "minecolonies:butternut_squash",
+  "count": 9
+}

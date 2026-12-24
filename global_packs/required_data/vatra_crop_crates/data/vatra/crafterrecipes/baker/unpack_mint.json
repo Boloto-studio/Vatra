@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "vatra:mint_crate"
+    }
+  ],
+  "result": "minecolonies:mint",
+  "count": 9
+}

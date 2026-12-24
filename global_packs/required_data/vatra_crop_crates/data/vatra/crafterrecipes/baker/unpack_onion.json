@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "farmersdelight:onion_crate"
+    }
+  ],
+  "result": "farmersdelight:onion",
+  "count": 9
+}

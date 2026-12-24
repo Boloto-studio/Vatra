@@ -1,0 +1,13 @@
+{
+  "type": "recipe",
+  "crafter": "farmer_crafting",
+  "inputs": [
+    {
+      "item": "minecolonies:corn",
+      "count": 9
+    }
+  ],
+  "result": "vatra:corn_crate",
+  "min-building-level": 3,
+  "show-tooltip": true
+}

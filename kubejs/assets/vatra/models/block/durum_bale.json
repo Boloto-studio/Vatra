@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "vatra:block/durum_bale_top",
+    "side": "vatra:block/durum_bale_side"
+  }
+}

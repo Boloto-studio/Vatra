@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "farmersdelight:potato_crate"
+    }
+  ],
+  "result": "minecraft:potato",
+  "count": 9
+}

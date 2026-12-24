@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "vatra:chickpea_crate"
+    }
+  ],
+  "result": "minecolonies:chickpea",
+  "count": 9
+}

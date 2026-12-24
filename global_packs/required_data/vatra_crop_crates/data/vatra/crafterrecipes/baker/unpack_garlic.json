@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "vatra:garlic_crate"
+    }
+  ],
+  "result": "minecolonies:garlic",
+  "count": 9
+}

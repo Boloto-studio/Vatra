@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "vatra:nether_pepper_crate"
+    }
+  ],
+  "result": "minecolonies:nether_pepper",
+  "count": 9
+}

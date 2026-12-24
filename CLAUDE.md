@@ -100,6 +100,10 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   `global_packs/required_data/vatra_crop_regions`. Rules: `startup_scripts/crop_regions.js` (growth, bone meal, wilting),
   `server_scripts/crop_regions_harvest.js` (wrong region only gives the seed back), `client_scripts/crop_region_tooltips.js`. Change all
   three when moving a crop. Rivers, beaches, oceans and caves have no region. The farmer's seed menu still offers crops that can't grow there.
+- **Crop crates** (issue 57): `vatra:<crop>_crate` and `vatra:durum_bale` cover the crops Farmer's Delight doesn't pack. Blocks and recipes:
+  `startup_scripts/crop_crates.js`, `server_scripts/crop_crates.js`, `kubejs/assets/vatra`. In `global_packs/required_data/vatra_crop_crates`,
+  farmers pack from hut level 3 and bakers unpack from level 1. Don't give farmers the unpack recipe: huts keep some food for their worker,
+  so the courier waits forever for a full 9. Only bakeries and restaurants don't keep food. A bakery needs a furnace and a chosen fuel.
 - **KubeJS can crash the game:** in a random-tick callback any script error does. Don't call overloaded Java methods such as `biome.is(tag)`.
 - **Testing crop growth:** nothing grows around a player in spectator mode; use creative. A test colony needs a town hall before citizens spawn.
 

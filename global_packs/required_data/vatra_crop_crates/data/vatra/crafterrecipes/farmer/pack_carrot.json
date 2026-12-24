@@ -1,0 +1,13 @@
+{
+  "type": "recipe",
+  "crafter": "farmer_crafting",
+  "inputs": [
+    {
+      "item": "minecraft:carrot",
+      "count": 9
+    }
+  ],
+  "result": "farmersdelight:carrot_crate",
+  "min-building-level": 3,
+  "show-tooltip": true
+}

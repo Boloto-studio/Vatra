@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "farmersdelight:cabbage_crate"
+    }
+  ],
+  "result": "farmersdelight:cabbage",
+  "count": 9
+}

@@ -1,0 +1,13 @@
+{
+  "type": "recipe",
+  "crafter": "farmer_crafting",
+  "inputs": [
+    {
+      "item": "minecraft:potato",
+      "count": 9
+    }
+  ],
+  "result": "farmersdelight:potato_crate",
+  "min-building-level": 3,
+  "show-tooltip": true
+}

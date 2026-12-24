@@ -1,0 +1,13 @@
+{
+  "type": "recipe",
+  "crafter": "farmer_crafting",
+  "inputs": [
+    {
+      "item": "minecolonies:durum",
+      "count": 9
+    }
+  ],
+  "result": "vatra:durum_bale",
+  "min-building-level": 3,
+  "show-tooltip": true
+}

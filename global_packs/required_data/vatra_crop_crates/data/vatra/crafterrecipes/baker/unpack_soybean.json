@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "vatra:soybean_crate"
+    }
+  ],
+  "result": "minecolonies:soybean",
+  "count": 9
+}

@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "farmersdelight:rice_bag"
+    }
+  ],
+  "result": "farmersdelight:rice",
+  "count": 9
+}

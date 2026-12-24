@@ -1,0 +1,13 @@
+{
+  "type": "recipe",
+  "crafter": "farmer_crafting",
+  "inputs": [
+    {
+      "item": "minecolonies:nether_pepper",
+      "count": 9
+    }
+  ],
+  "result": "vatra:nether_pepper_crate",
+  "min-building-level": 3,
+  "show-tooltip": true
+}

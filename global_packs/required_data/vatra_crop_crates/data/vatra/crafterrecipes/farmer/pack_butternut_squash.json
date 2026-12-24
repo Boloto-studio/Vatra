@@ -1,0 +1,13 @@
+{
+  "type": "recipe",
+  "crafter": "farmer_crafting",
+  "inputs": [
+    {
+      "item": "minecolonies:butternut_squash",
+      "count": 9
+    }
+  ],
+  "result": "vatra:butternut_squash_crate",
+  "min-building-level": 3,
+  "show-tooltip": true
+}

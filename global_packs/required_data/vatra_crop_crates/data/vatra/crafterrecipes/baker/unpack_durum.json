@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "vatra:durum_bale"
+    }
+  ],
+  "result": "minecolonies:durum",
+  "count": 9
+}

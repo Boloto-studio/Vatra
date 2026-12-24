@@ -1,0 +1,11 @@
+{
+  "type": "recipe",
+  "crafter": "baker_crafting",
+  "inputs": [
+    {
+      "item": "minecraft:hay_block"
+    }
+  ],
+  "result": "minecraft:wheat",
+  "count": 9
+}

@@ -1,0 +1,10 @@
+{
+  "screen": "farmersdelight:cooking_pot",
+  "texture": "farmersdelight:textures/gui/cooking_pot.png",
+  "picture": "vatra:textures/gui/cooking_pot.png",
+  "at": [-40, -45],
+  "sprites": "vatra:textures/gui/cooking_pot_parts.png",
+  "moves": [
+    { "sprite": [176, 0, 17, 15], "by": [0, 5] }
+  ]
+}

@@ -122,8 +122,8 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 
 - **Our interface art** lives in `global_packs/required_resources/vatra_ui` (always on). Pictures larger than the screen's panel are drawn by
   `vatracolonies` 1.3.0 (package `screenart`): one file per screen in `vatra_ui/assets/vatra/ui_screens/`. The mod's own texture stays
-  untouched, so JEI recipe pages keep working, and it doesn't need the Immersive Interfaces shader. First screen: Iron's Scroll Forge,
-  built by `~/Games/vatra-dev/ui-kit/generated/scroll_forge_v3_build.py`.
+  untouched, so JEI recipe pages keep working, and it doesn't need the Immersive Interfaces shader. Screens so far: Iron's Scroll Forge and the Cooking Pot,
+  built by `scroll_forge_v3_build.py` and `cooking_pot_v1_build.py` in `~/Games/vatra-dev/ui-kit/generated/`.
 - **First-time hints** (`vatracolonies` 1.2.0, package `hints`): one file per screen in `vatra_ui/assets/vatra/ui_hints/`. Each step points at a
   `slot` (number in the menu) or an `area` [x, y, width, height], with a `text` and a `label` position, all counted from the panel's corner.
   `screen` is the menu's registered name, which can differ from the block's (`irons_spellbooks:scroll_forge_menu`). F3+T reloads the files.

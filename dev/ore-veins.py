@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Giant ore veins (Large Ore Deposits mod). Change the table below, then run: python3 dev/ore-veins.py
+"""Giant ore veins (Large Ore Deposits mod) and how common normal ores are.
+Change the numbers below, then run: python3 dev/ore-veins.py
 
-Writes the vein settings in config/adlods/Deposits and the surface boulders in
+Writes the vein settings in config/adlods/Deposits, and the surface boulders and normal ore amounts in
 global_packs/required_data/vatra_ore_veins. Only land that hasn't been generated yet is affected.
+It reads the original ore amounts from the Minecraft jar in Prism's folder and from the mods.
 """
-import json, re, shutil
+import json, re, shutil, zipfile
 from pathlib import Path
 
 PACK = Path(__file__).resolve().parent.parent
@@ -14,24 +16,54 @@ DATA = PACK / 'global_packs/required_data/vatra_ore_veins'
 # How deep the middle of the vein is, in blocks below the ground.
 SHALLOW, DEEP = (25, 60), (50, 100)
 
+# All kinds together: one vein per about 1,000 chunks, so roughly every 500 blocks.
 # name: (one vein per this many chunks, smallest, largest, depth, stone ore, deepslate ore)
 VEINS = {
-    'coal':     (3000, 2500, 4500, SHALLOW, 'minecraft:coal_ore', 'minecraft:deepslate_coal_ore'),
-    'iron':     (3000, 2500, 4500, SHALLOW, 'minecraft:iron_ore', 'minecraft:deepslate_iron_ore'),
-    'copper':   (3500, 2500, 4500, SHALLOW, 'minecraft:copper_ore', 'minecraft:deepslate_copper_ore'),
-    'zinc':     (3500, 2000, 4000, SHALLOW, 'create:zinc_ore', 'create:deepslate_zinc_ore'),
-    'silver':   (6000, 1000, 2000, SHALLOW, 'iceandfire:silver_ore', 'iceandfire:deepslate_silver_ore'),
-    'gold':     (6000, 1000, 2000, DEEP, 'minecraft:gold_ore', 'minecraft:deepslate_gold_ore'),
-    'redstone': (6000, 1000, 2000, DEEP, 'minecraft:redstone_ore', 'minecraft:deepslate_redstone_ore'),
-    'lapis':    (8000, 600, 1200, DEEP, 'minecraft:lapis_ore', 'minecraft:deepslate_lapis_ore'),
-    'sapphire': (10000, 200, 400, SHALLOW, 'iceandfire:sapphire_ore', None),
-    'emerald':  (12000, 200, 400, DEEP, 'minecraft:emerald_ore', 'minecraft:deepslate_emerald_ore'),
-    'diamond':  (12000, 200, 400, DEEP, 'minecraft:diamond_ore', 'minecraft:deepslate_diamond_ore'),
+    'coal':     (6200, 2500, 4500, SHALLOW, 'minecraft:coal_ore', 'minecraft:deepslate_coal_ore'),
+    'iron':     (6200, 2500, 4500, SHALLOW, 'minecraft:iron_ore', 'minecraft:deepslate_iron_ore'),
+    'copper':   (7200, 2500, 4500, SHALLOW, 'minecraft:copper_ore', 'minecraft:deepslate_copper_ore'),
+    'zinc':     (7200, 2000, 4000, SHALLOW, 'create:zinc_ore', 'create:deepslate_zinc_ore'),
+    'silver':   (12500, 1000, 2000, SHALLOW, 'iceandfire:silver_ore', 'iceandfire:deepslate_silver_ore'),
+    'gold':     (12500, 1000, 2000, DEEP, 'minecraft:gold_ore', 'minecraft:deepslate_gold_ore'),
+    'redstone': (12500, 1000, 2000, DEEP, 'minecraft:redstone_ore', 'minecraft:deepslate_redstone_ore'),
+    'lapis':    (16500, 600, 1200, DEEP, 'minecraft:lapis_ore', 'minecraft:deepslate_lapis_ore'),
+    'sapphire': (20000, 200, 400, SHALLOW, 'iceandfire:sapphire_ore', None),
+    'emerald':  (25000, 200, 400, DEEP, 'minecraft:emerald_ore', 'minecraft:deepslate_emerald_ore'),
+    'diamond':  (25000, 200, 400, DEEP, 'minecraft:diamond_ore', 'minecraft:deepslate_diamond_ore'),
 }
 
 # What the boulders are made of: block and weight. The ore is added to this.
 ROCK = {'minecraft:stone': 7, 'minecraft:andesite': 4, 'minecraft:cobblestone': 3, 'minecraft:mossy_cobblestone': 2}
 ORE_WEIGHT = 5
+
+# Normal ores: how much is left, compared to Minecraft and the mods. Coal and the Nether are left alone.
+NORMAL_SHARE = 0.5
+MINECRAFT = Path.home() / '.local/share/PrismLauncher/libraries/com/mojang/minecraft/1.20.1/minecraft-1.20.1-client.jar'
+NORMAL = [  # (jar, placements); a later line wins, like in the game
+    (MINECRAFT, ['minecraft:ore_' + n for n in (
+        'iron_upper iron_middle iron_small copper copper_large gold gold_lower gold_extra redstone redstone_lower '
+        'lapis lapis_buried diamond diamond_large diamond_buried emerald').split()]),
+    ('Terralith_*.jar', ['minecraft:ore_diamond_medium']),
+    ('create-1.20.1-*.jar', ['create:zinc_ore']),
+    ('iceandfire-*.jar', ['iceandfire:silver_ore', 'iceandfire:sapphire_ore']),
+]
+
+
+def scarcer(placement):
+    """The same ore placement, but making NORMAL_SHARE as many veins."""
+    for step in placement:
+        if step['type'] == 'minecraft:count' and isinstance(step['count'], int) and step['count'] > 1:
+            amount = step['count'] * NORMAL_SHARE
+            low = int(amount)
+            step['count'] = low if low == amount else {
+                'type': 'minecraft:weighted_list', 'distribution': [
+                    {'data': low, 'weight': round((low + 1 - amount) * 100)},
+                    {'data': low + 1, 'weight': round((amount - low) * 100)}]}
+            return placement
+        if step['type'] == 'minecraft:rarity_filter':
+            step['chance'] = round(step['chance'] / NORMAL_SHARE)
+            return placement
+    return [{'type': 'minecraft:rarity_filter', 'chance': round(1 / NORMAL_SHARE)}] + placement
 
 
 def put(text, pattern, value):
@@ -80,4 +112,12 @@ for name, (_, _, _, _, ore, _) in VEINS.items():
                         {'type': 'minecraft:has_sturdy_face', 'offset': [0, -1, 0], 'direction': 'up'}]}}]}}})
     write_json(DATA / f'data/vatra/worldgen/placed_feature/ore_boulder/{name}.json',
                {'feature': f'vatra:ore_boulder/{name}', 'placement': []})
+for jar, names in NORMAL:
+    jar = jar if isinstance(jar, Path) else next((PACK / 'mods').glob(jar))
+    with zipfile.ZipFile(jar) as z:
+        for name in names:
+            space, path = name.split(':')
+            feature = json.loads(z.read(f'data/{space}/worldgen/placed_feature/{path}.json'))
+            feature['placement'] = scarcer(feature['placement'])
+            write_json(DATA / f'data/{space}/worldgen/placed_feature/{path}.json', feature)
 print(f'{len(VEINS)} kinds of vein written.')

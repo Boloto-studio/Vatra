@@ -145,7 +145,8 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   Works on item screens only, not on MineColonies windows.
 - **Giant ore veins** (Large Ore Deposits, `adlods`): sizes, rarity, depth and the surface boulders all come from the table
   in `dev/ore-veins.py`; edit it and run it instead of editing `config/adlods/Deposits` or
-  `global_packs/required_data/vatra_ore_veins`. Only new land gets them. Normal ores are untouched, Nether veins are off.
+  `global_packs/required_data/vatra_ore_veins`. Only new land gets them. Normal ores are halved there too, except
+  coal and the Nether (`NORMAL_SHARE`). About one vein of any kind every 500 blocks. Nether veins are off.
   To look at one: `/lods spawn_deposit_underground iron`. To test many, set `globalSpawnRateMultiplier` to 8 in a copy.
 - **Loading screens:** 90 pictures with an English and Ukrainian tip in `resourcepacks/vatra-loading-screens.zip`. Don't edit
   the zip: change the tips or pictures in `../../drafts/loading-screens/` (`make_tips.py`, `uk.txt`, `build.py`) and rebuild.

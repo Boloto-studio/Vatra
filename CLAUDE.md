@@ -143,6 +143,10 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   `screen` is the menu's registered name, which can differ from the block's (`irons_spellbooks:scroll_forge_menu`). F3+T reloads the files.
   Off switch: `config/vatracolonies-client.toml`. Seen screens: `vatra_hints_seen.txt` (delete it to see hints again; not in Git).
   Works on item screens only, not on MineColonies windows.
+- **Giant ore veins** (Large Ore Deposits, `adlods`): sizes, rarity, depth and the surface boulders all come from the table
+  in `dev/ore-veins.py`; edit it and run it instead of editing `config/adlods/Deposits` or
+  `global_packs/required_data/vatra_ore_veins`. Only new land gets them. Normal ores are untouched, Nether veins are off.
+  To look at one: `/lods spawn_deposit_underground iron`. To test many, set `globalSpawnRateMultiplier` to 8 in a copy.
 
 ## Rules
 - Never modify or delete the original instance in `/home/collert/Documents/curseforge/minecraft/Instances`, or any world save.

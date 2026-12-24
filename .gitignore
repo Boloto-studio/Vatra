@@ -91,3 +91,6 @@ desktop.ini
 .env.*
 *.token
 vatra_hints_seen.txt
+
+# Files the ForgeEndertech library writes by itself
+/config/forgeendertech/

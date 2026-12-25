@@ -160,3 +160,6 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - Keep pack fixes in separate commits from `dev/` tooling, so they can be moved to `release` on their own.
 - Pull before starting and push finished work to `dev`. Never put tokens or passwords in a tracked file.
 - If a step fails twice, stop and say what was tried.
+- **RTS camera** (issue 18): `rtscamera`, our own client-only mod, source in `~/Games/vatra-dev/RTSCamera`. It closes and refuses to open during
+  raids. For that it needs `vatracolonies` 1.3.1 on the server: MineColonies itself doesn't tell players when a raid becomes active.
+  Testing: a raid takes up to about 30 s to start after it is added, and removing one by force breaks that city's ticking (use a new world).

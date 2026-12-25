@@ -26,3 +26,9 @@ JEIEvents.hideItems(event => {
 JEIEvents.hideItems(event => {
     event.hide(['recruits:recruit_block', 'recruits:bowman_block', 'recruits:recruit_shield_block', 'recruits:crossbowman_block', 'recruits:horseman_block', 'recruits:nomad_block'])
 })
+
+
+// Not part of Vatra: ship engines, and the brass chunk loader (the andesite one stays).
+JEIEvents.hideItems(event => {
+    event.hide(['vs_eureka:engine', 'create_power_loader:empty_brass_chunk_loader', 'create_power_loader:brass_chunk_loader'])
+})

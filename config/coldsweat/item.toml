@@ -67,7 +67,7 @@
 	#Negative values are cold foods, positive values are hot foods
 	#nbt: Optional. If set, the item will only affect the player's temperature if it has the specified NBT tag.
 	#duration: Optional. If set, the player's temperature will remain increased/decreased for this amount of time (in ticks).
-	"Temperature-Affecting Foods" = [["cold_sweat:soul_sprout", -20, "{}", 1200]]
+	"Temperature-Affecting Foods" = [["cold_sweat:soul_sprout", -20, "{}", 1200], ["minecolonies:mint_tea", -20, "{}", 3600], ["minecolonies:spicy_grilled_chicken", 20, "{}", 3600]]
 	#Defines how much a waterskin will change the player's body temperature by when used
 	#Range: > 0
 	"Waterskin Strength" = 50

@@ -1,0 +1,19 @@
+{
+  "type": "recipe",
+  "crafter": "blacksmith_crafting",
+  "inputs": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 2
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 1
+    }
+  ],
+  "result": "magistuarmory:steel_ingot",
+  "count": 2,
+  "min-building-level": 3,
+  "intermediate": "minecraft:air",
+  "show-tooltip": true
+}

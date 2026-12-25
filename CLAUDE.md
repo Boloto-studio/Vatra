@@ -163,3 +163,7 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **RTS camera** (issue 18): `rtscamera`, our own client-only mod, source in `~/Games/vatra-dev/RTSCamera`. It closes and refuses to open during
   raids. For that it needs `vatracolonies` 1.3.1 on the server: MineColonies itself doesn't tell players when a raid becomes active.
   Testing: a raid takes up to about 30 s to start after it is added, and removing one by force breaks that city's ticking (use a new world).
+- **Linked recipes** (issue 20): recipes that tie the mods together, approved one by one by the owner. Source: `~/Games/vatra-dev/drafts/recipes/recipes.py`;
+  `build.py ID...` there writes `kubejs/*/linked_recipes.js`, the `vatra_citizen_recipes` data pack and the food temperatures in
+  `config/coldsweat/item.toml`. It rewrites all of them, so always pass every approved id, never edit the results by hand.
+  Not in Vatra: ship engines, the brass chunk loader (the andesite one stays), Recruits' job blocks, balloons.

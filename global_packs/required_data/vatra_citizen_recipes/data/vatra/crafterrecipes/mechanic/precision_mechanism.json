@@ -1,0 +1,27 @@
+{
+  "type": "recipe",
+  "crafter": "mechanic_crafting",
+  "inputs": [
+    {
+      "item": "create:golden_sheet",
+      "count": 1
+    },
+    {
+      "item": "create:cogwheel",
+      "count": 5
+    },
+    {
+      "item": "create:large_cogwheel",
+      "count": 5
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "count": 5
+    }
+  ],
+  "result": "create:precision_mechanism",
+  "count": 1,
+  "min-building-level": 3,
+  "intermediate": "minecraft:air",
+  "show-tooltip": true
+}

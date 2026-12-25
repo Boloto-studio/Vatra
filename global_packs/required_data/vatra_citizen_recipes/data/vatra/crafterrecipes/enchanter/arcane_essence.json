@@ -1,0 +1,19 @@
+{
+  "type": "recipe",
+  "crafter": "enchanter_custom",
+  "inputs": [
+    {
+      "item": "minecraft:amethyst_shard",
+      "count": 4
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "count": 4
+    }
+  ],
+  "result": "irons_spellbooks:arcane_essence",
+  "count": 2,
+  "min-building-level": 2,
+  "intermediate": "minecraft:air",
+  "show-tooltip": true
+}

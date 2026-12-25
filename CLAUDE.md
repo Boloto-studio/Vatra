@@ -170,6 +170,8 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **Faster early city** (issue 20): `global_packs/required_data/vatra_city_progress`. Its research files take the sawmill's lock off and lower the
   stonemason and blacksmith to miner level 2. `data/vatra/supply_crates.json` sets what the first supply camp's crate holds per building style
   (given by `vatracolonies` 1.5.0). Harvesting machines and the saw are Mechanical Crafter recipes on purpose: that puts brass in their path.
+- **Building style notes** (issue 24): `vatra_names/assets/vatra/lang/en_us.json`, `vatra.style_note.<style name>` (needs `vatracolonies` 1.5.1).
+  Temporary: the owner will reshuffle and rename the styles.
 - **Memory climbing on Linux** (issue 23): glibc keeps memory the game has freed outside the Java heap, about 1.3 GB per long trip. `vatracolonies`
   1.4.0 calls `malloc_trim` every 30 s. To check a running game: `jcmd PID System.trim_native_heap` should return little. A real leak stays after that.
   `JDK_JAVA_OPTIONS` reaches the game through Prism (`JAVA_TOOL_OPTIONS` doesn't), e.g. for `-XX:NativeMemoryTracking=summary`.

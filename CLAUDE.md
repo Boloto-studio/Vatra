@@ -170,3 +170,6 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **Memory climbing on Linux** (issue 23): glibc keeps memory the game has freed outside the Java heap, about 1.3 GB per long trip. `vatracolonies`
   1.4.0 calls `malloc_trim` every 30 s. To check a running game: `jcmd PID System.trim_native_heap` should return little. A real leak stays after that.
   `JDK_JAVA_OPTIONS` reaches the game through Prism (`JAVA_TOOL_OPTIONS` doesn't), e.g. for `-XX:NativeMemoryTracking=summary`.
+- **ModernFix:** `mixin.perf.dynamic_dfu` must stay off (Structurize warns that buildings might paste wrong) and `dynamic_resources`
+  must stay off (crashes with Better Foliage). The dev game's Java limit is 5 GB, set in Prism's `instance.cfg`, which isn't in Git;
+  edit it only while Prism is closed.

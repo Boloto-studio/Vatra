@@ -9,6 +9,8 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'magistuarmory:steel_ingot_blasting' })
     event.remove({ id: 'create:crafting/kinetics/mechanical_harvester' })
     event.remove({ id: 'create:crafting/kinetics/mechanical_plough' })
+    event.remove({ id: 'create:crafting/kinetics/mechanical_drill' })
+    event.remove({ id: 'smallships:cannon' })
     event.remove({ id: 'smallships:bamboo_galley' })
     event.remove({ id: 'waystones:warp_stone' })
     event.remove({ id: 'iceandfire:dragonforge/dragonsteel_fire_ingot' })
@@ -74,8 +76,12 @@ ServerEvents.recipes(event => {
     event.custom({"type": "minecraft:crafting_shaped", "pattern": ["ASA", "STS", " B "], "key": {"A": {"item": "create:andesite_alloy"}, "S": {"tag": "forge:ingots/steel"}, "T": {"item": "create:electron_tube"}, "B": {"item": "create:brass_casing"}}, "result": {"item": "create:mechanical_harvester", "count": 1}}).id('vatra:linked/mechanical_harvester')
     // Mechanical Plough
     event.custom({"type": "minecraft:crafting_shaped", "pattern": ["SSS", "ATA", " B "], "key": {"A": {"item": "create:andesite_alloy"}, "S": {"tag": "forge:ingots/steel"}, "T": {"item": "create:electron_tube"}, "B": {"item": "create:brass_casing"}}, "result": {"item": "create:mechanical_plough", "count": 1}}).id('vatra:linked/mechanical_plough')
+    // Mechanical Drill
+    event.custom({"type": "minecraft:crafting_shaped", "pattern": [" S ", "SPS", " B "], "key": {"S": {"tag": "forge:ingots/steel"}, "P": {"item": "create:precision_mechanism"}, "B": {"item": "create:brass_casing"}}, "result": {"item": "create:mechanical_drill", "count": 1}}).id('vatra:linked/mechanical_drill')
     // Crush rusted armour
     event.custom({"type": "create:crushing", "ingredients": [{"tag": "vatra:rusted_armor"}], "processingTime": 250, "results": [{"item": "magistuarmory:steel_nugget", "count": 9}, {"item": "magistuarmory:steel_nugget", "count": 9, "chance": 0.5}]}).id('vatra:linked/crush_rusted_armor')
+    // Ship cannon
+    event.custom({"type": "create:mechanical_crafting", "pattern": ["   S ", "CCCCC", "PLLLP", "A   A"], "key": {"S": {"item": "minecraft:string"}, "C": {"item": "createbigcannons:cast_iron_block"}, "P": {"tag": "forge:plates/iron"}, "L": {"tag": "minecraft:logs"}, "A": {"item": "create:shaft"}}, "result": {"item": "smallships:cannon", "count": 1}, "acceptMirrored": true}).id('vatra:linked/ship_cannon')
     // Bamboo Galley (a fix)
     event.custom({"type": "minecraft:crafting_shaped", "pattern": ["LLL", "CSC", "BBB"], "key": {"L": {"item": "minecraft:lead"}, "C": {"item": "minecraft:chest"}, "S": {"item": "smallships:sail"}, "B": {"item": "minecraft:bamboo_raft"}}, "result": {"item": "smallships:bamboo_galley", "count": 1}}).id('vatra:linked/bamboo_galley')
     // Warp Stone

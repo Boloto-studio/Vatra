@@ -21,3 +21,8 @@ ItemEvents.tooltip(event => {
 JEIEvents.hideItems(event => {
     event.hide(['minecolonies:rice', 'minecolonies:onion', 'minecolonies:cabbage', 'minecolonies:tomato'])
 })
+
+// Soldiers will come from citizens, not from job blocks placed next to villagers.
+JEIEvents.hideItems(event => {
+    event.hide(['recruits:recruit_block', 'recruits:bowman_block', 'recruits:recruit_shield_block', 'recruits:crossbowman_block', 'recruits:horseman_block', 'recruits:nomad_block'])
+})

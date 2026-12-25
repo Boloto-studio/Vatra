@@ -1,0 +1,24 @@
+{
+  "branch": "minecolonies:technology",
+  "effects": [
+    {
+      "minecolonies:effects/blockhutblacksmith": 1
+    }
+  ],
+  "icon": "minecolonies:blockhutblacksmith",
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "miner",
+      "level": 2
+    },
+    {
+      "type": "minecolonies:item_simple",
+      "item": "minecraft:anvil",
+      "quantity": 1
+    }
+  ],
+  "researchLevel": 1,
+  "sortOrder": 7,
+  "subtitle": "com.minecolonies.research.technology.hittingiron.subtitle"
+}

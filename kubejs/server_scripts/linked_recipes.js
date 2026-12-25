@@ -10,6 +10,7 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'create:crafting/kinetics/mechanical_harvester' })
     event.remove({ id: 'create:crafting/kinetics/mechanical_plough' })
     event.remove({ id: 'create:crafting/kinetics/mechanical_drill' })
+    event.remove({ id: 'create:crafting/kinetics/mechanical_saw' })
     event.remove({ id: 'smallships:cannon' })
     event.remove({ id: 'smallships:bamboo_galley' })
     event.remove({ id: 'waystones:warp_stone' })
@@ -73,11 +74,13 @@ ServerEvents.recipes(event => {
     // Bokken
     event.custom({"type": "minecraft:crafting_shaped", "pattern": [" P", "P ", "S "], "key": {"P": {"tag": "minecraft:planks"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "epicfight:bokken", "count": 1}}).id('vatra:linked/bokken')
     // Mechanical Harvester
-    event.custom({"type": "minecraft:crafting_shaped", "pattern": ["ASA", "STS", " B "], "key": {"A": {"item": "create:andesite_alloy"}, "S": {"tag": "forge:ingots/steel"}, "T": {"item": "create:electron_tube"}, "B": {"item": "create:brass_casing"}}, "result": {"item": "create:mechanical_harvester", "count": 1}}).id('vatra:linked/mechanical_harvester')
+    event.custom({"type": "create:mechanical_crafting", "pattern": ["ASA", "STS", " B "], "key": {"A": {"item": "create:andesite_alloy"}, "S": {"tag": "forge:ingots/steel"}, "T": {"item": "create:electron_tube"}, "B": {"item": "create:andesite_casing"}}, "result": {"item": "create:mechanical_harvester", "count": 1}, "acceptMirrored": true}).id('vatra:linked/mechanical_harvester')
     // Mechanical Plough
-    event.custom({"type": "minecraft:crafting_shaped", "pattern": ["SSS", "ATA", " B "], "key": {"A": {"item": "create:andesite_alloy"}, "S": {"tag": "forge:ingots/steel"}, "T": {"item": "create:electron_tube"}, "B": {"item": "create:brass_casing"}}, "result": {"item": "create:mechanical_plough", "count": 1}}).id('vatra:linked/mechanical_plough')
+    event.custom({"type": "create:mechanical_crafting", "pattern": ["SSS", "ATA", " B "], "key": {"A": {"item": "create:andesite_alloy"}, "S": {"tag": "forge:ingots/steel"}, "T": {"item": "create:electron_tube"}, "B": {"item": "create:andesite_casing"}}, "result": {"item": "create:mechanical_plough", "count": 1}, "acceptMirrored": true}).id('vatra:linked/mechanical_plough')
     // Mechanical Drill
-    event.custom({"type": "minecraft:crafting_shaped", "pattern": [" S ", "SPS", " B "], "key": {"S": {"tag": "forge:ingots/steel"}, "P": {"item": "create:precision_mechanism"}, "B": {"item": "create:brass_casing"}}, "result": {"item": "create:mechanical_drill", "count": 1}}).id('vatra:linked/mechanical_drill')
+    event.custom({"type": "create:mechanical_crafting", "pattern": [" S ", "SPS", " B "], "key": {"S": {"tag": "forge:ingots/steel"}, "P": {"item": "create:precision_mechanism"}, "B": {"item": "create:andesite_casing"}}, "result": {"item": "create:mechanical_drill", "count": 1}, "acceptMirrored": true}).id('vatra:linked/mechanical_drill')
+    // Mechanical Saw
+    event.custom({"type": "create:mechanical_crafting", "pattern": [" A ", "AIA", " C "], "key": {"A": {"tag": "forge:plates/iron"}, "I": {"tag": "forge:ingots/iron"}, "C": {"item": "create:andesite_casing"}}, "result": {"item": "create:mechanical_saw", "count": 1}, "acceptMirrored": true}).id('vatra:linked/mechanical_saw')
     // Crush rusted armour
     event.custom({"type": "create:crushing", "ingredients": [{"tag": "vatra:rusted_armor"}], "processingTime": 250, "results": [{"item": "magistuarmory:steel_nugget", "count": 9}, {"item": "magistuarmory:steel_nugget", "count": 9, "chance": 0.5}]}).id('vatra:linked/crush_rusted_armor')
     // Ship cannon

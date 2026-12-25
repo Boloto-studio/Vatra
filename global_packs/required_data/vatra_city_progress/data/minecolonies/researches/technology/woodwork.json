@@ -1,0 +1,22 @@
+{
+  "branch": "minecolonies:technology",
+  "effects": [],
+  "icon": "minecolonies:blockhutfletcher",
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "lumberjack",
+      "level": 3
+    },
+    {
+      "type": "minecolonies:item_tag",
+      "item": {
+        "tag": "minecraft:planks"
+      },
+      "quantity": 64
+    }
+  ],
+  "researchLevel": 1,
+  "sortOrder": 5,
+  "subtitle": "com.minecolonies.research.technology.woodwork.subtitle"
+}

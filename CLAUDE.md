@@ -167,6 +167,9 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   `build.py ID...` there writes `kubejs/*/linked_recipes.js`, the `vatra_citizen_recipes` data pack and the food temperatures in
   `config/coldsweat/item.toml`. It rewrites all of them, so always pass every approved id, never edit the results by hand.
   Not in Vatra: ship engines, the brass chunk loader (the andesite one stays), Recruits' job blocks, balloons.
+- **Faster early city** (issue 20): `global_packs/required_data/vatra_city_progress`. Its research files take the sawmill's lock off and lower the
+  stonemason and blacksmith to miner level 2. `data/vatra/supply_crates.json` sets what the first supply camp's crate holds per building style
+  (given by `vatracolonies` 1.5.0). Harvesting machines and the saw are Mechanical Crafter recipes on purpose: that puts brass in their path.
 - **Memory climbing on Linux** (issue 23): glibc keeps memory the game has freed outside the Java heap, about 1.3 GB per long trip. `vatracolonies`
   1.4.0 calls `malloc_trim` every 30 s. To check a running game: `jcmd PID System.trim_native_heap` should return little. A real leak stays after that.
   `JDK_JAVA_OPTIONS` reaches the game through Prism (`JAVA_TOOL_OPTIONS` doesn't), e.g. for `-XX:NativeMemoryTracking=summary`.

@@ -1,0 +1,24 @@
+{
+  "branch": "minecolonies:technology",
+  "effects": [
+    {
+      "minecolonies:effects/blockhutstonemason": 1
+    }
+  ],
+  "icon": "minecolonies:blockhutstonemason",
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "miner",
+      "level": 2
+    },
+    {
+      "type": "minecolonies:item_simple",
+      "item": "minecraft:chiseled_stone_bricks",
+      "quantity": 64
+    }
+  ],
+  "researchLevel": 1,
+  "sortOrder": 4,
+  "subtitle": "com.minecolonies.research.technology.stonecake.subtitle"
+}

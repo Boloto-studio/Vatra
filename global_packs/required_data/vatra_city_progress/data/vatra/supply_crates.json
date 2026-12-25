@@ -1,0 +1,28 @@
+{
+  "default": {"minecraft:oak_log": 320, "minecraft:cobblestone": 64},
+  "styles": {
+    "Ancient Athens": {"minecraft:oak_log": 192, "minecraft:stone_bricks": 128, "minecraft:cobblestone": 64},
+    "Caledonia": {"minecraft:spruce_log": 192, "minecraft:oak_log": 64, "minecraft:cobblestone": 128},
+    "Cavern": {"minecraft:oak_log": 64, "minecraft:stone": 256, "minecraft:cobblestone": 64},
+    "Colonial": {"minecraft:oak_log": 256, "minecraft:spruce_log": 64, "minecraft:cobblestone": 64},
+    "Dark Oak Treehouse": {"minecraft:dark_oak_log": 320, "minecraft:cobblestone": 64},
+    "Desert Oasis": {"minecraft:oak_log": 64, "minecraft:sandstone": 256, "minecraft:cobblestone": 64},
+    "Fortress": {"minecraft:dark_oak_log": 256, "minecraft:oak_log": 64, "minecraft:cobblestone": 64},
+    "Incan": {"minecraft:spruce_log": 128, "minecraft:stone": 64, "minecraft:cobblestone": 192},
+    "Jungle Treehouse": {"minecraft:jungle_log": 320, "minecraft:cobblestone": 64},
+    "Lost Mesa City": {"minecraft:oak_log": 128, "minecraft:acacia_log": 64, "minecraft:terracotta": 128, "minecraft:cobblestone": 64},
+    "Medieval Birch": {"minecraft:birch_log": 320, "minecraft:cobblestone": 64},
+    "Medieval Dark Oak": {"minecraft:dark_oak_log": 320, "minecraft:cobblestone": 64},
+    "Medieval Oak": {"minecraft:oak_log": 320, "minecraft:cobblestone": 64},
+    "Medieval Spruce": {"minecraft:spruce_log": 320, "minecraft:cobblestone": 64},
+    "Minecolonies Original": {"minecraft:oak_log": 256, "minecraft:cobblestone": 128},
+    "Nordic Spruce": {"minecraft:spruce_log": 320, "minecraft:cobblestone": 64},
+    "Pagoda": {"minecraft:oak_log": 320, "minecraft:cobblestone": 64},
+    "Shire": {"minecraft:oak_log": 320, "minecraft:cobblestone": 64},
+    "Space Wars": {"minecraft:birch_log": 64, "minecraft:sandstone": 256, "minecraft:cobblestone": 64},
+    "Stalactite Caves": {"minecraft:oak_log": 256, "minecraft:cobblestone": 128},
+    "Urban Birch": {"minecraft:birch_log": 256, "minecraft:oak_log": 64, "minecraft:cobblestone": 64},
+    "Urban Savanna": {"minecraft:acacia_log": 320, "minecraft:cobblestone": 64},
+    "Warped Netherlands": {"minecraft:warped_stem": 64, "minecraft:netherrack": 256, "minecraft:cobblestone": 64}
+  }
+}

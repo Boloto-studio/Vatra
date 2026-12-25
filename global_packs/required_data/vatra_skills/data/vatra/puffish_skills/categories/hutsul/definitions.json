@@ -1,0 +1,1226 @@
+{
+ "root": {
+  "title": {
+   "translate": "vatra.skill.hutsul.root"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.root.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.root.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:compass"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "axe": {
+  "title": {
+   "translate": "vatra.skill.hutsul.axe"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.axe.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.axe.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_speed",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "swing": {
+  "title": {
+   "translate": "vatra.skill.hutsul.swing"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.swing.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.swing.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stone_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "seeds": {
+  "title": {
+   "translate": "vatra.skill.hutsul.seeds"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.seeds.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.seeds.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat_seeds"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.seed_pouch"
+    }
+   }
+  ]
+ },
+ "wood": {
+  "title": {
+   "translate": "vatra.skill.hutsul.wood"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.wood.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.wood.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_log"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.double_wood"
+    }
+   }
+  ]
+ },
+ "dig": {
+  "title": {
+   "translate": "vatra.skill.hutsul.dig"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.dig.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.dig.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:shovel_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "thumb": {
+  "title": {
+   "translate": "vatra.skill.hutsul.thumb"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.thumb.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.thumb.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone_meal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.green_thumb"
+    }
+   }
+  ]
+ },
+ "harvest": {
+  "title": {
+   "translate": "vatra.skill.hutsul.harvest"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.harvest.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.harvest.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.good_harvest"
+    }
+   }
+  ]
+ },
+ "arms": {
+  "title": {
+   "translate": "vatra.skill.hutsul.arms"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.arms.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.arms.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:pickaxe_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "stone": {
+  "title": {
+   "translate": "vatra.skill.hutsul.stone"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.stone.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.stone.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stone_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:pickaxe_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "coal": {
+  "title": {
+   "translate": "vatra.skill.hutsul.coal"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.coal.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.coal.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:coal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.coal_sack"
+    }
+   }
+  ]
+ },
+ "eye": {
+  "title": {
+   "translate": "vatra.skill.hutsul.eye"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.eye.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.eye.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:raw_gold"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fortune",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "reach": {
+  "title": {
+   "translate": "vatra.skill.hutsul.reach"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.reach.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.reach.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stick"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "forge:block_reach",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "angler": {
+  "title": {
+   "translate": "vatra.skill.hutsul.angler"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.angler.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.angler.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.patient_angler"
+    }
+   }
+  ]
+ },
+ "fish": {
+  "title": {
+   "translate": "vatra.skill.hutsul.fish"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.fish.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.fish.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fishing_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "tools": {
+  "title": {
+   "translate": "vatra.skill.hutsul.tools"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.tools.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.tools.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 6,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.tools_for_life"
+    }
+   }
+  ]
+ },
+ "foot": {
+  "title": {
+   "translate": "vatra.skill.hutsul.foot"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.foot.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.foot.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "breath": {
+  "title": {
+   "translate": "vatra.skill.hutsul.breath"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.breath.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.breath.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "epicfight:staminar",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "swim": {
+  "title": {
+   "translate": "vatra.skill.hutsul.swim"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.swim.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.swim.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:water_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "forge:swim_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "land": {
+  "title": {
+   "translate": "vatra.skill.hutsul.land"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.land.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.land.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fall_reduction",
+     "value": 0.4,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "jump": {
+  "title": {
+   "translate": "vatra.skill.hutsul.jump"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.jump.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.jump.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:slime_ball"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:jump",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "road": {
+  "title": {
+   "translate": "vatra.skill.hutsul.road"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.road.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.road.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "stride": {
+  "title": {
+   "translate": "vatra.skill.hutsul.stride"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.stride.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.stride.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "forge:step_height_addition",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "coat": {
+  "title": {
+   "translate": "vatra.skill.hutsul.coat"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.coat.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.coat.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:snowball"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "cold_sweat:cold_dampening",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "socks": {
+  "title": {
+   "translate": "vatra.skill.hutsul.socks"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.socks.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.socks.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "cold_sweat:cold_dampening",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "hat": {
+  "title": {
+   "translate": "vatra.skill.hutsul.hat"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.hat.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.hat.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_helmet"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "cold_sweat:heat_dampening",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "summer": {
+  "title": {
+   "translate": "vatra.skill.hutsul.summer"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.summer.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.summer.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:campfire"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "cold_sweat:heat_dampening",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "air": {
+  "title": {
+   "translate": "vatra.skill.hutsul.air"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.air.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.air.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "stream": {
+  "title": {
+   "translate": "vatra.skill.hutsul.stream"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.stream.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.stream.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ice"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "cold_sweat:heat_dampening",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "bread": {
+  "title": {
+   "translate": "vatra.skill.hutsul.bread"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.bread.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.bread.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:natural_regeneration",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "child": {
+  "title": {
+   "translate": "vatra.skill.hutsul.child"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.hutsul.child.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.hutsul.child.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spruce_sapling"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 6,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.child_of_the_carpathians"
+    }
+   }
+  ]
+ }
+}

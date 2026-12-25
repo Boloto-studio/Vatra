@@ -1,0 +1,158 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": -112,
+  "root": true
+ },
+ "axe": {
+  "definition": "axe",
+  "x": -150,
+  "y": -70
+ },
+ "swing": {
+  "definition": "swing",
+  "x": -172,
+  "y": -28
+ },
+ "seeds": {
+  "definition": "seeds",
+  "x": -128,
+  "y": -28
+ },
+ "wood": {
+  "definition": "wood",
+  "x": -150,
+  "y": 14
+ },
+ "dig": {
+  "definition": "dig",
+  "x": -172,
+  "y": 56
+ },
+ "thumb": {
+  "definition": "thumb",
+  "x": -128,
+  "y": 56
+ },
+ "harvest": {
+  "definition": "harvest",
+  "x": -150,
+  "y": 98
+ },
+ "arms": {
+  "definition": "arms",
+  "x": -62,
+  "y": -70
+ },
+ "stone": {
+  "definition": "stone",
+  "x": -84,
+  "y": -28
+ },
+ "coal": {
+  "definition": "coal",
+  "x": -40,
+  "y": -28
+ },
+ "eye": {
+  "definition": "eye",
+  "x": -62,
+  "y": 14
+ },
+ "reach": {
+  "definition": "reach",
+  "x": -84,
+  "y": 56
+ },
+ "angler": {
+  "definition": "angler",
+  "x": -40,
+  "y": 56
+ },
+ "fish": {
+  "definition": "fish",
+  "x": -62,
+  "y": 98
+ },
+ "tools": {
+  "definition": "tools",
+  "x": -106,
+  "y": 140
+ },
+ "foot": {
+  "definition": "foot",
+  "x": 62,
+  "y": -70
+ },
+ "breath": {
+  "definition": "breath",
+  "x": 40,
+  "y": -28
+ },
+ "swim": {
+  "definition": "swim",
+  "x": 84,
+  "y": -28
+ },
+ "land": {
+  "definition": "land",
+  "x": 62,
+  "y": 14
+ },
+ "jump": {
+  "definition": "jump",
+  "x": 40,
+  "y": 56
+ },
+ "road": {
+  "definition": "road",
+  "x": 84,
+  "y": 56
+ },
+ "stride": {
+  "definition": "stride",
+  "x": 62,
+  "y": 98
+ },
+ "coat": {
+  "definition": "coat",
+  "x": 150,
+  "y": -70
+ },
+ "socks": {
+  "definition": "socks",
+  "x": 128,
+  "y": -28
+ },
+ "hat": {
+  "definition": "hat",
+  "x": 172,
+  "y": -28
+ },
+ "summer": {
+  "definition": "summer",
+  "x": 150,
+  "y": 14
+ },
+ "air": {
+  "definition": "air",
+  "x": 128,
+  "y": 56
+ },
+ "stream": {
+  "definition": "stream",
+  "x": 172,
+  "y": 56
+ },
+ "bread": {
+  "definition": "bread",
+  "x": 150,
+  "y": 98
+ },
+ "child": {
+  "definition": "child",
+  "x": 106,
+  "y": 140
+ }
+}

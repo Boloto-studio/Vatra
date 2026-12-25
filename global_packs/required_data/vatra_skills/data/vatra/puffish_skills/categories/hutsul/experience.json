@@ -1,0 +1,141 @@
+{
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    21600,
+    22122,
+    22644,
+    23166,
+    23688,
+    24210,
+    24732,
+    25254,
+    25776,
+    26298,
+    26820,
+    27342,
+    27864,
+    28386,
+    28908,
+    29430,
+    29952,
+    30474,
+    30996,
+    31518,
+    32040,
+    32562,
+    33084,
+    33606,
+    34128,
+    34650,
+    35172,
+    35694,
+    36216,
+    36738,
+    37260,
+    37782,
+    38304,
+    38826,
+    39348,
+    39870,
+    40392,
+    40914,
+    41436,
+    41958,
+    42480,
+    43002,
+    43524,
+    44046,
+    44568,
+    45090,
+    45612,
+    46134,
+    46656,
+    47178,
+    47700,
+    48222,
+    48744,
+    49266,
+    49788,
+    50310,
+    50832,
+    51354,
+    51876,
+    52398,
+    52920,
+    53442,
+    53964,
+    54486,
+    55008,
+    55530,
+    56052,
+    56574,
+    57096,
+    100000000
+   ]
+  }
+ },
+ "sources": [
+  {
+   "type": "puffish_skills:increase_stat",
+   "data": {
+    "variables": {
+     "s": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.walk_one_cm"
+        }
+       }
+      ],
+      "fallback": 0
+     }
+    },
+    "experience": [
+     {
+      "condition": "s",
+      "expression": "1"
+     },
+     {
+      "expression": "0"
+     }
+    ]
+   }
+  },
+  {
+   "type": "puffish_skills:increase_stat",
+   "data": {
+    "variables": {
+     "s": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.sprint_one_cm"
+        }
+       }
+      ],
+      "fallback": 0
+     }
+    },
+    "experience": [
+     {
+      "condition": "s",
+      "expression": "1"
+     },
+     {
+      "expression": "0"
+     }
+    ]
+   }
+  }
+ ]
+}

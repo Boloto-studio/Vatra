@@ -211,6 +211,11 @@ arrives with the player riding it. O hitches a cart to the ridden horse, or the 
 `options.default.txt`. The "wagon" in the cart settings doesn't exist as an item. Kindred's licence is unclear (jar: All Rights Reserved, page: open).
 The cart mod's plough, seed drill and reaper have no recipe (`server_scripts/carts.js`): farming by machine must wait until mid game.
 
+## Villagers trade in coins
+- 8 copper = 1 silver = 1 old emerald, 8 silver = 1 gold. Copper and silver swap by crafting; gold doesn't, or minting it would be endless money.
+- Vatra Colonies (`money/CoinTrades.java`) rewrites a trader's offers when a player opens it, so every mod's traders and villagers from old worlds are covered. Prices are in `Price.java`.
+- Not changed yet: emeralds in chests and raid drops. `drafts/coins/` has the loot script, the money loop check and all prices. MoreJS isn't needed.
+
 ## Butchering
 Butchercraft: a normal kill gives scraps, its butcher's knife gives a carcass to cut up on a meat hook or butcher block. A fully butchered cow gives about 20 pieces of meat, pig 14,
 sheep and goat 10, chicken 6, rabbit 4. The amounts are the data pack `global_packs/required_data/vatra_butchering`, written by `drafts/butchering.py` in the workspace: change them there and run it again.

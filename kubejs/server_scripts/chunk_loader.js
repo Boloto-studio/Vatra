@@ -6,8 +6,10 @@ ServerEvents.recipes(event => {
         'ACCCA',
         'ACBCA',
         'DEEED',
-        'DDFDD'
+        'DDFDD',
+        '  P  '
       ], {
+        P: 'vatra:plan_chunk_loader',
         A: "valhelsia_structures:metal_framed_glass",
         B: 'minecraft:respawn_anchor',
         C: 'create:sturdy_sheet',

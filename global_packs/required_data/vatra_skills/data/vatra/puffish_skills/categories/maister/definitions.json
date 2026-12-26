@@ -1,0 +1,1202 @@
+{
+ "apprentice": {
+  "title": {
+   "translate": "vatra.skill.maister.apprentice"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.apprentice.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.apprentice.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_ingot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:repair_cost",
+     "value": -0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "field_machines": {
+  "title": {
+   "translate": "vatra.skill.maister.field_machines"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.field_machines.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.field_machines.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_hoe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.field_machines"
+    }
+   }
+  ]
+ },
+ "trained_eye": {
+  "title": {
+   "translate": "vatra.skill.maister.trained_eye"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.trained_eye.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.trained_eye.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spyglass"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:trained_eye",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "scaffold_legs": {
+  "title": {
+   "translate": "vatra.skill.maister.scaffold_legs"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.scaffold_legs.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.scaffold_legs.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ladder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fall_reduction",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "heavy_machinery": {
+  "title": {
+   "translate": "vatra.skill.maister.heavy_machinery"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.heavy_machinery.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.heavy_machinery.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.heavy_machinery"
+    }
+   }
+  ]
+ },
+ "night_shift": {
+  "title": {
+   "translate": "vatra.skill.maister.night_shift"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.night_shift.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.night_shift.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_pearl"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.night_shift"
+    }
+   }
+  ]
+ },
+ "long_arms": {
+  "title": {
+   "translate": "vatra.skill.maister.long_arms"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.long_arms.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.long_arms.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stick"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "forge:block_reach",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "railway": {
+  "title": {
+   "translate": "vatra.skill.maister.railway"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.railway.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.railway.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:minecart"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.railway"
+    }
+   }
+  ]
+ },
+ "moulds": {
+  "title": {
+   "translate": "vatra.skill.maister.moulds"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.moulds.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.moulds.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:brick"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.moulds"
+    }
+   }
+  ]
+ },
+ "dry_powder": {
+  "title": {
+   "translate": "vatra.skill.maister.dry_powder"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.dry_powder.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.dry_powder.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:gunpowder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.dry_powder"
+    }
+   }
+  ]
+ },
+ "ear_plugs": {
+  "title": {
+   "translate": "vatra.skill.maister.ear_plugs"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.ear_plugs.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.ear_plugs.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.ear_plugs"
+    }
+   }
+  ]
+ },
+ "gun_mounts": {
+  "title": {
+   "translate": "vatra.skill.maister.gun_mounts"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.gun_mounts.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.gun_mounts.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:chest_minecart"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.gun_mounts"
+    }
+   }
+  ]
+ },
+ "shot_maker": {
+  "title": {
+   "translate": "vatra.skill.maister.shot_maker"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.shot_maker.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.shot_maker.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fire_charge"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.shot_maker"
+    }
+   }
+  ]
+ },
+ "leather_apron": {
+  "title": {
+   "translate": "vatra.skill.maister.leather_apron"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.leather_apron.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.leather_apron.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ship_cannon": {
+  "title": {
+   "translate": "vatra.skill.maister.ship_cannon"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.ship_cannon.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.ship_cannon.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_boat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.ship_cannon"
+    }
+   }
+  ]
+ },
+ "good_hammer": {
+  "title": {
+   "translate": "vatra.skill.maister.good_hammer"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.good_hammer.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.good_hammer.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:repair_cost",
+     "value": -0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "old_anvil": {
+  "title": {
+   "translate": "vatra.skill.maister.old_anvil"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.old_anvil.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.old_anvil.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:flint"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.old_anvil"
+    }
+   }
+  ]
+ },
+ "steady_hammer": {
+  "title": {
+   "translate": "vatra.skill.maister.steady_hammer"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.steady_hammer.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.steady_hammer.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_nugget"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:repair_cost",
+     "value": -0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "fine_steel": {
+  "title": {
+   "translate": "vatra.skill.maister.fine_steel"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.fine_steel.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.fine_steel.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.fine_steel"
+    }
+   }
+  ]
+ },
+ "saved_scrap": {
+  "title": {
+   "translate": "vatra.skill.maister.saved_scrap"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.saved_scrap.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.saved_scrap.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:gold_nugget"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.saved_scrap"
+    }
+   }
+  ]
+ },
+ "strong_back": {
+  "title": {
+   "translate": "vatra.skill.maister.strong_back"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.strong_back.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.strong_back.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "masterwork": {
+  "title": {
+   "translate": "vatra.skill.maister.masterwork"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.masterwork.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.masterwork.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.masterwork"
+    }
+   }
+  ]
+ },
+ "stoker": {
+  "title": {
+   "translate": "vatra.skill.maister.stoker"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.stoker.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.stoker.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:coal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.stoker"
+    }
+   }
+  ]
+ },
+ "used_to_the_heat": {
+  "title": {
+   "translate": "vatra.skill.maister.used_to_the_heat"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.used_to_the_heat.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.used_to_the_heat.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "cold_sweat:heat_dampening",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "charcoal_burner": {
+  "title": {
+   "translate": "vatra.skill.maister.charcoal_burner"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.charcoal_burner.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.charcoal_burner.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:charcoal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.charcoal_burner"
+    }
+   }
+  ]
+ },
+ "mason": {
+  "title": {
+   "translate": "vatra.skill.maister.mason"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.mason.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.mason.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bricks"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.mason"
+    }
+   }
+  ]
+ },
+ "quick_hands": {
+  "title": {
+   "translate": "vatra.skill.maister.quick_hands"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.quick_hands.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.quick_hands.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:mining_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "hard_worker": {
+  "title": {
+   "translate": "vatra.skill.maister.hard_worker"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.hard_worker.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.hard_worker.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "epicfight:staminar",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "nothing_wasted": {
+  "title": {
+   "translate": "vatra.skill.maister.nothing_wasted"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.nothing_wasted.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.nothing_wasted.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hopper"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.2,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.nothing_wasted"
+    }
+   }
+  ]
+ },
+ "master_plans": {
+  "title": {
+   "translate": "vatra.skill.maister.master_plans"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.master_plans.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.master_plans.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:map"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 6,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.master_plans"
+    }
+   }
+  ]
+ },
+ "golden_hands": {
+  "title": {
+   "translate": "vatra.skill.maister.golden_hands"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.maister.golden_hands.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.maister.golden_hands.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 6,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.maister.golden_hands"
+    }
+   }
+  ]
+ }
+}

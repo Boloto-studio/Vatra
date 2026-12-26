@@ -1,0 +1,158 @@
+{
+ "apprentice": {
+  "definition": "apprentice",
+  "x": 0,
+  "y": -112,
+  "root": true
+ },
+ "field_machines": {
+  "definition": "field_machines",
+  "x": -150,
+  "y": -70
+ },
+ "trained_eye": {
+  "definition": "trained_eye",
+  "x": -172,
+  "y": -28
+ },
+ "scaffold_legs": {
+  "definition": "scaffold_legs",
+  "x": -128,
+  "y": -28
+ },
+ "heavy_machinery": {
+  "definition": "heavy_machinery",
+  "x": -150,
+  "y": 14
+ },
+ "night_shift": {
+  "definition": "night_shift",
+  "x": -172,
+  "y": 56
+ },
+ "long_arms": {
+  "definition": "long_arms",
+  "x": -128,
+  "y": 56
+ },
+ "railway": {
+  "definition": "railway",
+  "x": -150,
+  "y": 98
+ },
+ "moulds": {
+  "definition": "moulds",
+  "x": -62,
+  "y": -70
+ },
+ "dry_powder": {
+  "definition": "dry_powder",
+  "x": -84,
+  "y": -28
+ },
+ "ear_plugs": {
+  "definition": "ear_plugs",
+  "x": -40,
+  "y": -28
+ },
+ "gun_mounts": {
+  "definition": "gun_mounts",
+  "x": -62,
+  "y": 14
+ },
+ "shot_maker": {
+  "definition": "shot_maker",
+  "x": -84,
+  "y": 56
+ },
+ "leather_apron": {
+  "definition": "leather_apron",
+  "x": -40,
+  "y": 56
+ },
+ "ship_cannon": {
+  "definition": "ship_cannon",
+  "x": -62,
+  "y": 98
+ },
+ "good_hammer": {
+  "definition": "good_hammer",
+  "x": 62,
+  "y": -70
+ },
+ "old_anvil": {
+  "definition": "old_anvil",
+  "x": 40,
+  "y": -28
+ },
+ "steady_hammer": {
+  "definition": "steady_hammer",
+  "x": 84,
+  "y": -28
+ },
+ "fine_steel": {
+  "definition": "fine_steel",
+  "x": 62,
+  "y": 14
+ },
+ "saved_scrap": {
+  "definition": "saved_scrap",
+  "x": 40,
+  "y": 56
+ },
+ "strong_back": {
+  "definition": "strong_back",
+  "x": 84,
+  "y": 56
+ },
+ "masterwork": {
+  "definition": "masterwork",
+  "x": 62,
+  "y": 98
+ },
+ "stoker": {
+  "definition": "stoker",
+  "x": 150,
+  "y": -70
+ },
+ "used_to_the_heat": {
+  "definition": "used_to_the_heat",
+  "x": 128,
+  "y": -28
+ },
+ "charcoal_burner": {
+  "definition": "charcoal_burner",
+  "x": 172,
+  "y": -28
+ },
+ "mason": {
+  "definition": "mason",
+  "x": 150,
+  "y": 14
+ },
+ "quick_hands": {
+  "definition": "quick_hands",
+  "x": 128,
+  "y": 56
+ },
+ "hard_worker": {
+  "definition": "hard_worker",
+  "x": 172,
+  "y": 56
+ },
+ "nothing_wasted": {
+  "definition": "nothing_wasted",
+  "x": 150,
+  "y": 98
+ },
+ "master_plans": {
+  "definition": "master_plans",
+  "x": -106,
+  "y": 140
+ },
+ "golden_hands": {
+  "definition": "golden_hands",
+  "x": 106,
+  "y": 140
+ }
+}

@@ -1,0 +1,4093 @@
+{
+ "gifted": {
+  "title": {
+   "translate": "vatra.skill.molfar.gifted"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.gifted.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.gifted.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 25,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "strong_word": {
+  "title": {
+   "translate": "vatra.skill.molfar.strong_word"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.strong_word.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.strong_word.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "quick_tongue": {
+  "title": {
+   "translate": "vatra.skill.molfar.quick_tongue"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.quick_tongue.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.quick_tongue.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cast_time_reduction",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "deep_well": {
+  "title": {
+   "translate": "vatra.skill.molfar.deep_well"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.deep_well.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.deep_well.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:water_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 50,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "short_rest": {
+  "title": {
+   "translate": "vatra.skill.molfar.short_rest"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.short_rest.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.short_rest.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:clock"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cooldown_reduction",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "morning_dew": {
+  "title": {
+   "translate": "vatra.skill.molfar.morning_dew"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.morning_dew.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.morning_dew.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ghast_tear"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "initiation": {
+  "title": {
+   "translate": "vatra.skill.molfar.initiation"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.initiation.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.initiation.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:arcane_rune"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.25,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 25,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "living_water": {
+  "title": {
+   "translate": "vatra.skill.molfar.living_water"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.living_water.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.living_water.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "sharp_mind": {
+  "title": {
+   "translate": "vatra.skill.molfar.sharp_mind"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.sharp_mind.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.sharp_mind.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cooldown_reduction",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "echo": {
+  "title": {
+   "translate": "vatra.skill.molfar.echo"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.echo.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.echo.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:echo_shard"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.echo"
+    }
+   }
+  ]
+ },
+ "word_of_power": {
+  "title": {
+   "translate": "vatra.skill.molfar.word_of_power"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.molfar.word_of_power.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.word_of_power.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nether_star"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.25,
+  "cost": 6,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "spark": {
+  "title": {
+   "translate": "vatra.skill.molfar.spark"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.fire",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.spark.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.spark.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/firebolt.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:fire_spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "tough_skin": {
+  "title": {
+   "translate": "vatra.skill.molfar.tough_skin"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.fire",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.tough_skin.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.tough_skin.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:fire_rune"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:fire_magic_resist",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "long_burn": {
+  "title": {
+   "translate": "vatra.skill.molfar.long_burn"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.fire",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.long_burn.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.long_burn.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/scorch.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.long_burn"
+    }
+   }
+  ]
+ },
+ "vatra": {
+  "title": {
+   "translate": "vatra.skill.molfar.vatra"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.fire",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.vatra.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.vatra.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/blaze_storm.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:fire_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "dry_wood": {
+  "title": {
+   "translate": "vatra.skill.molfar.dry_wood"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.fire",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.dry_wood.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.dry_wood.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/fire_breath.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:fire_cost",
+     "value": -0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fireproof": {
+  "title": {
+   "translate": "vatra.skill.molfar.fireproof"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.fire",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.fireproof.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.fireproof.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/heat_surge.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.fireproof"
+    }
+   }
+  ]
+ },
+ "wildfire": {
+  "title": {
+   "translate": "vatra.skill.molfar.wildfire"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.fire",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.wildfire.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.wildfire.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.wildfire"
+    }
+   }
+  ]
+ },
+ "heart_of_the_fire": {
+  "title": {
+   "translate": "vatra.skill.molfar.heart_of_the_fire"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.fire",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.heart_of_the_fire.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.heart_of_the_fire.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/magma_bomb.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.heart_of_the_fire"
+    }
+   }
+  ]
+ },
+ "fire_molfar": {
+  "title": {
+   "translate": "vatra.skill.molfar.fire_molfar"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.fire",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.fire_molfar.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.fire_molfar.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/fireball.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:fire_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:fire_spell_power",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.fire_molfar"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "thunder": {
+  "title": {
+   "translate": "vatra.skill.molfar.thunder"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.lightning",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thunder.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thunder.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/lightning_bolt.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:lightning_spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "grounded": {
+  "title": {
+   "translate": "vatra.skill.molfar.grounded"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.lightning",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.grounded.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.grounded.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:lightning_rune"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:lightning_magic_resist",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "tailwind": {
+  "title": {
+   "translate": "vatra.skill.molfar.tailwind"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.lightning",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.tailwind.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.tailwind.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/charge.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.tailwind"
+    }
+   }
+  ]
+ },
+ "thunderhead": {
+  "title": {
+   "translate": "vatra.skill.molfar.thunderhead"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.lightning",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thunderhead.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thunderhead.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/thunderstorm.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:lightning_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "copper_thread": {
+  "title": {
+   "translate": "vatra.skill.molfar.copper_thread"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.lightning",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.copper_thread.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.copper_thread.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/electrocute.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:lightning_cost",
+     "value": -0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "quick_spark": {
+  "title": {
+   "translate": "vatra.skill.molfar.quick_spark"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.lightning",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.quick_spark.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.quick_spark.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/ascension.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:quick_spark",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "forked_bolt": {
+  "title": {
+   "translate": "vatra.skill.molfar.forked_bolt"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.lightning",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.forked_bolt.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.forked_bolt.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/chain_lightning.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.forked_bolt"
+    }
+   }
+  ]
+ },
+ "storm_caller": {
+  "title": {
+   "translate": "vatra.skill.molfar.storm_caller"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.lightning",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.storm_caller.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.storm_caller.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/ball_lightning.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.storm_caller"
+    }
+   }
+  ]
+ },
+ "lightning_molfar": {
+  "title": {
+   "translate": "vatra.skill.molfar.lightning_molfar"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.lightning",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.lightning_molfar.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.lightning_molfar.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/lightning_lance.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:lightning_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:lightning_spell_power",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.lightning_molfar"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "frost": {
+  "title": {
+   "translate": "vatra.skill.molfar.frost"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ice",
+    "color": "#b9e6ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.frost.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.frost.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/icicle.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ice_spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "thick_ice": {
+  "title": {
+   "translate": "vatra.skill.molfar.thick_ice"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ice",
+    "color": "#b9e6ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thick_ice.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thick_ice.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ice_rune"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ice_magic_resist",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "cold_grip": {
+  "title": {
+   "translate": "vatra.skill.molfar.cold_grip"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ice",
+    "color": "#b9e6ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.cold_grip.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.cold_grip.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/ray_of_frost.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.cold_grip"
+    }
+   }
+  ]
+ },
+ "deep_winter": {
+  "title": {
+   "translate": "vatra.skill.molfar.deep_winter"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ice",
+    "color": "#b9e6ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.deep_winter.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.deep_winter.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/cone_of_cold.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:ice_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "snowmelt": {
+  "title": {
+   "translate": "vatra.skill.molfar.snowmelt"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ice",
+    "color": "#b9e6ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.snowmelt.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.snowmelt.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/frostwave.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:ice_cost",
+     "value": -0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "snow_walker": {
+  "title": {
+   "translate": "vatra.skill.molfar.snow_walker"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ice",
+    "color": "#b9e6ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.snow_walker.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.snow_walker.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/frost_step.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:snow_walk",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "brittle": {
+  "title": {
+   "translate": "vatra.skill.molfar.brittle"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ice",
+    "color": "#b9e6ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.brittle.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.brittle.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ice_upgrade_orb"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.brittle"
+    }
+   }
+  ]
+ },
+ "frozen_solid": {
+  "title": {
+   "translate": "vatra.skill.molfar.frozen_solid"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ice",
+    "color": "#b9e6ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.frozen_solid.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.frozen_solid.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/ice_block.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.frozen_solid"
+    }
+   }
+  ]
+ },
+ "ice_molfar": {
+  "title": {
+   "translate": "vatra.skill.molfar.ice_molfar"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ice",
+    "color": "#b9e6ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.ice_molfar.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.ice_molfar.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/summon_polar_bear.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:ice_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ice_spell_power",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.ice_molfar"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "candle": {
+  "title": {
+   "translate": "vatra.skill.molfar.candle"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.holy",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.candle.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.candle.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/guiding_bolt.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:holy_spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "blessed": {
+  "title": {
+   "translate": "vatra.skill.molfar.blessed"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.holy",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.blessed.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.blessed.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:holy_rune"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:holy_magic_resist",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "healer": {
+  "title": {
+   "translate": "vatra.skill.molfar.healer"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.holy",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.healer.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.healer.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/heal.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.healer"
+    }
+   }
+  ]
+ },
+ "first_light": {
+  "title": {
+   "translate": "vatra.skill.molfar.first_light"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.holy",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.first_light.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.first_light.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/sunbeam.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:holy_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "morning_prayer": {
+  "title": {
+   "translate": "vatra.skill.molfar.morning_prayer"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.holy",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.morning_prayer.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.morning_prayer.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/haste.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:holy_cost",
+     "value": -0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "no_rest_for_the_dead": {
+  "title": {
+   "translate": "vatra.skill.molfar.no_rest_for_the_dead"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.holy",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.no_rest_for_the_dead.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.no_rest_for_the_dead.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/divine_smite.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.no_rest_for_the_dead"
+    }
+   }
+  ]
+ },
+ "shared_blessing": {
+  "title": {
+   "translate": "vatra.skill.molfar.shared_blessing"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.holy",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.shared_blessing.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.shared_blessing.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/healing_circle.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.shared_blessing"
+    }
+   }
+  ]
+ },
+ "guardian_spirit": {
+  "title": {
+   "translate": "vatra.skill.molfar.guardian_spirit"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.holy",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.guardian_spirit.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.guardian_spirit.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/angel_wing.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.guardian_spirit"
+    }
+   }
+  ]
+ },
+ "holy_molfar": {
+  "title": {
+   "translate": "vatra.skill.molfar.holy_molfar"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.holy",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.holy_molfar.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.holy_molfar.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/fortify.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:holy_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:holy_spell_power",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.holy_molfar"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "herbs": {
+  "title": {
+   "translate": "vatra.skill.molfar.herbs"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.nature",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.herbs.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.herbs.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/poison_arrow.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "bark": {
+  "title": {
+   "translate": "vatra.skill.molfar.bark"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.nature",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.bark.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.bark.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:nature_rune"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_magic_resist",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "antidote": {
+  "title": {
+   "translate": "vatra.skill.molfar.antidote"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.nature",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.antidote.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.antidote.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/spider_aspect.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.antidote"
+    }
+   }
+  ]
+ },
+ "old_forest": {
+  "title": {
+   "translate": "vatra.skill.molfar.old_forest"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.nature",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.old_forest.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.old_forest.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/oakskin.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:nature_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "rain": {
+  "title": {
+   "translate": "vatra.skill.molfar.rain"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.nature",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.rain.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.rain.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/firefly_swarm.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:nature_cost",
+     "value": -0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "barefoot": {
+  "title": {
+   "translate": "vatra.skill.molfar.barefoot"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.nature",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.barefoot.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.barefoot.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/root.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:barefoot",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.barefoot"
+    }
+   }
+  ]
+ },
+ "deep_roots": {
+  "title": {
+   "translate": "vatra.skill.molfar.deep_roots"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.nature",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.deep_roots.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.deep_roots.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/earthquake.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.deep_roots"
+    }
+   }
+  ]
+ },
+ "gift_of_the_forest": {
+  "title": {
+   "translate": "vatra.skill.molfar.gift_of_the_forest"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.nature",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.gift_of_the_forest.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.gift_of_the_forest.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/blight.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.gift_of_the_forest"
+    }
+   }
+  ]
+ },
+ "nature_molfar": {
+  "title": {
+   "translate": "vatra.skill.molfar.nature_molfar"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.nature",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.nature_molfar.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.nature_molfar.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/gluttony.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:nature_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.nature_molfar"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "calling": {
+  "title": {
+   "translate": "vatra.skill.molfar.calling"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.evocation",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.calling.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.calling.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/fang_strike.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:evocation_spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "bone_charm": {
+  "title": {
+   "translate": "vatra.skill.molfar.bone_charm"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.evocation",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.bone_charm.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.bone_charm.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:evocation_rune"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:evocation_magic_resist",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "friend_of_spirits": {
+  "title": {
+   "translate": "vatra.skill.molfar.friend_of_spirits"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.evocation",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.friend_of_spirits.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.friend_of_spirits.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/summon_vex.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:summon_damage",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "loud_voice": {
+  "title": {
+   "translate": "vatra.skill.molfar.loud_voice"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.evocation",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.loud_voice.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.loud_voice.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/fang_ward.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:evocation_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "open_door": {
+  "title": {
+   "translate": "vatra.skill.molfar.open_door"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.evocation",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.open_door.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.open_door.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/gust.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:evocation_cost",
+     "value": -0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "tough_spirits": {
+  "title": {
+   "translate": "vatra.skill.molfar.tough_spirits"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.evocation",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.tough_spirits.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.tough_spirits.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/shield.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.tough_spirits"
+    }
+   }
+  ]
+ },
+ "marked": {
+  "title": {
+   "translate": "vatra.skill.molfar.marked"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.evocation",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.marked.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.marked.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/spectral_hammer.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.marked"
+    }
+   }
+  ]
+ },
+ "many_voices": {
+  "title": {
+   "translate": "vatra.skill.molfar.many_voices"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.evocation",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.many_voices.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.many_voices.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/summon_horse.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.many_voices"
+    }
+   }
+  ]
+ },
+ "evocation_molfar": {
+  "title": {
+   "translate": "vatra.skill.molfar.evocation_molfar"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.evocation",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.evocation_molfar.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.evocation_molfar.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/arrow_volley.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:evocation_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:evocation_spell_power",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.evocation_molfar"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "shadow": {
+  "title": {
+   "translate": "vatra.skill.molfar.shadow"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ender",
+    "color": "#c58bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.shadow.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.shadow.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/magic_missile.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ender_spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "hollow_skin": {
+  "title": {
+   "translate": "vatra.skill.molfar.hollow_skin"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ender",
+    "color": "#c58bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.hollow_skin.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.hollow_skin.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ender_rune"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ender_magic_resist",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "light_step": {
+  "title": {
+   "translate": "vatra.skill.molfar.light_step"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ender",
+    "color": "#c58bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.light_step.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.light_step.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/evasion.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:teleport_cost",
+     "value": -0.25,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "between_worlds": {
+  "title": {
+   "translate": "vatra.skill.molfar.between_worlds"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ender",
+    "color": "#c58bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.between_worlds.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.between_worlds.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/portal.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:ender_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "thin_air": {
+  "title": {
+   "translate": "vatra.skill.molfar.thin_air"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ender",
+    "color": "#c58bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thin_air.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thin_air.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/magic_arrow.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:ender_cost",
+     "value": -0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "cats_landing": {
+  "title": {
+   "translate": "vatra.skill.molfar.cats_landing"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ender",
+    "color": "#c58bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.cats_landing.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.cats_landing.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/recall.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.cats_landing"
+    }
+   }
+  ]
+ },
+ "afterimage": {
+  "title": {
+   "translate": "vatra.skill.molfar.afterimage"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ender",
+    "color": "#c58bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.afterimage.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.afterimage.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/echoing_strikes.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.afterimage"
+    }
+   }
+  ]
+ },
+ "out_of_nowhere": {
+  "title": {
+   "translate": "vatra.skill.molfar.out_of_nowhere"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ender",
+    "color": "#c58bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.out_of_nowhere.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.out_of_nowhere.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/teleport.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.out_of_nowhere"
+    }
+   }
+  ]
+ },
+ "ender_molfar": {
+  "title": {
+   "translate": "vatra.skill.molfar.ender_molfar"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.ender",
+    "color": "#c58bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.ender_molfar.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.ender_molfar.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/starfall.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:ender_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ender_spell_power",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.ender_molfar"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "red_thread": {
+  "title": {
+   "translate": "vatra.skill.molfar.red_thread"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.blood",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.red_thread.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.red_thread.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/blood_slash.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:blood_spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "thick_blood": {
+  "title": {
+   "translate": "vatra.skill.molfar.thick_blood"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.blood",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thick_blood.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.thick_blood.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:blood_rune"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:blood_magic_resist",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "leech": {
+  "title": {
+   "translate": "vatra.skill.molfar.leech"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.blood",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.leech.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.leech.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/ray_of_siphoning.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.leech"
+    }
+   }
+  ]
+ },
+ "old_blood": {
+  "title": {
+   "translate": "vatra.skill.molfar.old_blood"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.blood",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.old_blood.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.old_blood.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/blood_needles.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:blood_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "slow_pulse": {
+  "title": {
+   "translate": "vatra.skill.molfar.slow_pulse"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.blood",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.slow_pulse.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.slow_pulse.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/heartstop.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:blood_cost",
+     "value": -0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "iron_in_the_blood": {
+  "title": {
+   "translate": "vatra.skill.molfar.iron_in_the_blood"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.blood",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.iron_in_the_blood.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.iron_in_the_blood.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/acupuncture.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "cornered": {
+  "title": {
+   "translate": "vatra.skill.molfar.cornered"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.blood",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.cornered.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.cornered.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/devour.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.cornered"
+    }
+   }
+  ]
+ },
+ "blood_price": {
+  "title": {
+   "translate": "vatra.skill.molfar.blood_price"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.blood",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.blood_price.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.blood_price.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/sacrifice.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:blood_price",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.blood_price"
+    }
+   }
+  ]
+ },
+ "blood_molfar": {
+  "title": {
+   "translate": "vatra.skill.molfar.blood_molfar"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.blood",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.blood_molfar.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.blood_molfar.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/wither_skull.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:blood_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:blood_spell_power",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.blood_molfar"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "whispers": {
+  "title": {
+   "translate": "vatra.skill.molfar.whispers"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.eldritch",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.whispers.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.whispers.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/eldritch_blast.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:eldritch_spell_power",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_spent_points": 86
+ },
+ "quiet_mind": {
+  "title": {
+   "translate": "vatra.skill.molfar.quiet_mind"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.eldritch",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.quiet_mind.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.quiet_mind.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:eldritch_manuscript"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:eldritch_magic_resist",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "open_ear": {
+  "title": {
+   "translate": "vatra.skill.molfar.open_ear"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.eldritch",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.open_ear.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.open_ear.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/planar_sight.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:eldritch_cost",
+     "value": -0.15,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "the_deep_answers": {
+  "title": {
+   "translate": "vatra.skill.molfar.the_deep_answers"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.eldritch",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.the_deep_answers.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.the_deep_answers.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/sculk_tentacles.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:eldritch_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "dark_eyes": {
+  "title": {
+   "translate": "vatra.skill.molfar.dark_eyes"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.eldritch",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.dark_eyes.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.dark_eyes.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/telekinesis.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.dark_eyes"
+    }
+   }
+  ]
+ },
+ "silent_step": {
+  "title": {
+   "translate": "vatra.skill.molfar.silent_step"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.eldritch",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.silent_step.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.silent_step.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/void_tentacles.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.silent_step"
+    }
+   }
+  ]
+ },
+ "dread": {
+  "title": {
+   "translate": "vatra.skill.molfar.dread"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.eldritch",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.dread.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.dread.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/sonic_boom.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.dread"
+    }
+   }
+  ]
+ },
+ "nameless": {
+  "title": {
+   "translate": "vatra.skill.molfar.nameless"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.eldritch",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.nameless.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.nameless.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/abyssal_shroud.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.nameless"
+    }
+   }
+  ]
+ },
+ "eldritch_molfar": {
+  "title": {
+   "translate": "vatra.skill.molfar.eldritch_molfar"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.molfar.eldritch",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.eldritch_molfar.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.molfar.eldritch_molfar.text"
+   }
+  ],
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "irons_spellbooks:textures/gui/spell_icons/sculk_tentacles_2.png"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:eldritch_level",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:eldritch_spell_power",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.molfar.eldritch_molfar"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,463 @@
+{
+ "gifted": {
+  "definition": "gifted",
+  "x": 0,
+  "y": 156,
+  "root": true
+ },
+ "strong_word": {
+  "definition": "strong_word",
+  "x": -68,
+  "y": 107
+ },
+ "quick_tongue": {
+  "definition": "quick_tongue",
+  "x": 0,
+  "y": 107
+ },
+ "deep_well": {
+  "definition": "deep_well",
+  "x": 68,
+  "y": 107
+ },
+ "short_rest": {
+  "definition": "short_rest",
+  "x": -34,
+  "y": 55
+ },
+ "morning_dew": {
+  "definition": "morning_dew",
+  "x": 34,
+  "y": 55
+ },
+ "initiation": {
+  "definition": "initiation",
+  "x": 0,
+  "y": 0
+ },
+ "living_water": {
+  "definition": "living_water",
+  "x": -20,
+  "y": -138
+ },
+ "sharp_mind": {
+  "definition": "sharp_mind",
+  "x": 20,
+  "y": -138
+ },
+ "echo": {
+  "definition": "echo",
+  "x": 0,
+  "y": -190
+ },
+ "word_of_power": {
+  "definition": "word_of_power",
+  "x": 0,
+  "y": -247
+ },
+ "spark": {
+  "definition": "spark",
+  "x": 123,
+  "y": 23
+ },
+ "tough_skin": {
+  "definition": "tough_skin",
+  "x": 186,
+  "y": 18
+ },
+ "long_burn": {
+  "definition": "long_burn",
+  "x": 180,
+  "y": 51
+ },
+ "vatra": {
+  "definition": "vatra",
+  "x": 240,
+  "y": 45
+ },
+ "dry_wood": {
+  "definition": "dry_wood",
+  "x": 297,
+  "y": 34
+ },
+ "fireproof": {
+  "definition": "fireproof",
+  "x": 289,
+  "y": 77
+ },
+ "wildfire": {
+  "definition": "wildfire",
+  "x": 346,
+  "y": 66
+ },
+ "heart_of_the_fire": {
+  "definition": "heart_of_the_fire",
+  "x": 403,
+  "y": 76
+ },
+ "fire_molfar": {
+  "definition": "fire_molfar",
+  "x": 466,
+  "y": 88
+ },
+ "thunder": {
+  "definition": "thunder",
+  "x": 123,
+  "y": -23
+ },
+ "grounded": {
+  "definition": "grounded",
+  "x": 180,
+  "y": -51
+ },
+ "tailwind": {
+  "definition": "tailwind",
+  "x": 186,
+  "y": -18
+ },
+ "thunderhead": {
+  "definition": "thunderhead",
+  "x": 240,
+  "y": -45
+ },
+ "copper_thread": {
+  "definition": "copper_thread",
+  "x": 289,
+  "y": -77
+ },
+ "quick_spark": {
+  "definition": "quick_spark",
+  "x": 297,
+  "y": -34
+ },
+ "forked_bolt": {
+  "definition": "forked_bolt",
+  "x": 346,
+  "y": -66
+ },
+ "storm_caller": {
+  "definition": "storm_caller",
+  "x": 403,
+  "y": -76
+ },
+ "lightning_molfar": {
+  "definition": "lightning_molfar",
+  "x": 466,
+  "y": -88
+ },
+ "frost": {
+  "definition": "frost",
+  "x": 96,
+  "y": -63
+ },
+ "thick_ice": {
+  "definition": "thick_ice",
+  "x": 133,
+  "y": -108
+ },
+ "cold_grip": {
+  "definition": "cold_grip",
+  "x": 152,
+  "y": -80
+ },
+ "deep_winter": {
+  "definition": "deep_winter",
+  "x": 187,
+  "y": -123
+ },
+ "snowmelt": {
+  "definition": "snowmelt",
+  "x": 216,
+  "y": -168
+ },
+ "snow_walker": {
+  "definition": "snow_walker",
+  "x": 240,
+  "y": -132
+ },
+ "brittle": {
+  "definition": "brittle",
+  "x": 269,
+  "y": -177
+ },
+ "frozen_solid": {
+  "definition": "frozen_solid",
+  "x": 314,
+  "y": -206
+ },
+ "ice_molfar": {
+  "definition": "ice_molfar",
+  "x": 362,
+  "y": -239
+ },
+ "candle": {
+  "definition": "candle",
+  "x": 54,
+  "y": -87
+ },
+ "blessed": {
+  "definition": "blessed",
+  "x": 66,
+  "y": -138
+ },
+ "healer": {
+  "definition": "healer",
+  "x": 94,
+  "y": -121
+ },
+ "first_light": {
+  "definition": "first_light",
+  "x": 105,
+  "y": -170
+ },
+ "morning_prayer": {
+  "definition": "morning_prayer",
+  "x": 109,
+  "y": -219
+ },
+ "no_rest_for_the_dead": {
+  "definition": "no_rest_for_the_dead",
+  "x": 146,
+  "y": -196
+ },
+ "shared_blessing": {
+  "definition": "shared_blessing",
+  "x": 151,
+  "y": -245
+ },
+ "guardian_spirit": {
+  "definition": "guardian_spirit",
+  "x": 176,
+  "y": -285
+ },
+ "holy_molfar": {
+  "definition": "holy_molfar",
+  "x": 203,
+  "y": -330
+ },
+ "herbs": {
+  "definition": "herbs",
+  "x": -54,
+  "y": -87
+ },
+ "bark": {
+  "definition": "bark",
+  "x": -94,
+  "y": -121
+ },
+ "antidote": {
+  "definition": "antidote",
+  "x": -66,
+  "y": -138
+ },
+ "old_forest": {
+  "definition": "old_forest",
+  "x": -105,
+  "y": -170
+ },
+ "rain": {
+  "definition": "rain",
+  "x": -146,
+  "y": -196
+ },
+ "barefoot": {
+  "definition": "barefoot",
+  "x": -109,
+  "y": -219
+ },
+ "deep_roots": {
+  "definition": "deep_roots",
+  "x": -151,
+  "y": -245
+ },
+ "gift_of_the_forest": {
+  "definition": "gift_of_the_forest",
+  "x": -176,
+  "y": -285
+ },
+ "nature_molfar": {
+  "definition": "nature_molfar",
+  "x": -203,
+  "y": -330
+ },
+ "calling": {
+  "definition": "calling",
+  "x": -96,
+  "y": -63
+ },
+ "bone_charm": {
+  "definition": "bone_charm",
+  "x": -152,
+  "y": -80
+ },
+ "friend_of_spirits": {
+  "definition": "friend_of_spirits",
+  "x": -133,
+  "y": -108
+ },
+ "loud_voice": {
+  "definition": "loud_voice",
+  "x": -187,
+  "y": -123
+ },
+ "open_door": {
+  "definition": "open_door",
+  "x": -240,
+  "y": -132
+ },
+ "tough_spirits": {
+  "definition": "tough_spirits",
+  "x": -216,
+  "y": -168
+ },
+ "marked": {
+  "definition": "marked",
+  "x": -269,
+  "y": -177
+ },
+ "many_voices": {
+  "definition": "many_voices",
+  "x": -314,
+  "y": -206
+ },
+ "evocation_molfar": {
+  "definition": "evocation_molfar",
+  "x": -362,
+  "y": -239
+ },
+ "shadow": {
+  "definition": "shadow",
+  "x": -123,
+  "y": -23
+ },
+ "hollow_skin": {
+  "definition": "hollow_skin",
+  "x": -186,
+  "y": -18
+ },
+ "light_step": {
+  "definition": "light_step",
+  "x": -180,
+  "y": -51
+ },
+ "between_worlds": {
+  "definition": "between_worlds",
+  "x": -240,
+  "y": -45
+ },
+ "thin_air": {
+  "definition": "thin_air",
+  "x": -297,
+  "y": -34
+ },
+ "cats_landing": {
+  "definition": "cats_landing",
+  "x": -289,
+  "y": -77
+ },
+ "afterimage": {
+  "definition": "afterimage",
+  "x": -346,
+  "y": -66
+ },
+ "out_of_nowhere": {
+  "definition": "out_of_nowhere",
+  "x": -403,
+  "y": -76
+ },
+ "ender_molfar": {
+  "definition": "ender_molfar",
+  "x": -466,
+  "y": -88
+ },
+ "red_thread": {
+  "definition": "red_thread",
+  "x": -123,
+  "y": 23
+ },
+ "thick_blood": {
+  "definition": "thick_blood",
+  "x": -180,
+  "y": 51
+ },
+ "leech": {
+  "definition": "leech",
+  "x": -186,
+  "y": 18
+ },
+ "old_blood": {
+  "definition": "old_blood",
+  "x": -240,
+  "y": 45
+ },
+ "slow_pulse": {
+  "definition": "slow_pulse",
+  "x": -289,
+  "y": 77
+ },
+ "iron_in_the_blood": {
+  "definition": "iron_in_the_blood",
+  "x": -297,
+  "y": 34
+ },
+ "cornered": {
+  "definition": "cornered",
+  "x": -346,
+  "y": 66
+ },
+ "blood_price": {
+  "definition": "blood_price",
+  "x": -403,
+  "y": 76
+ },
+ "blood_molfar": {
+  "definition": "blood_molfar",
+  "x": -466,
+  "y": 88
+ },
+ "whispers": {
+  "definition": "whispers",
+  "x": 0,
+  "y": 213
+ },
+ "quiet_mind": {
+  "definition": "quiet_mind",
+  "x": -39,
+  "y": 252
+ },
+ "open_ear": {
+  "definition": "open_ear",
+  "x": 39,
+  "y": 252
+ },
+ "the_deep_answers": {
+  "definition": "the_deep_answers",
+  "x": 0,
+  "y": 291
+ },
+ "dark_eyes": {
+  "definition": "dark_eyes",
+  "x": -39,
+  "y": 330
+ },
+ "silent_step": {
+  "definition": "silent_step",
+  "x": 39,
+  "y": 330
+ },
+ "dread": {
+  "definition": "dread",
+  "x": 0,
+  "y": 369
+ },
+ "nameless": {
+  "definition": "nameless",
+  "x": 0,
+  "y": 416
+ },
+ "eldritch_molfar": {
+  "definition": "eldritch_molfar",
+  "x": 0,
+  "y": 468
+ }
+}

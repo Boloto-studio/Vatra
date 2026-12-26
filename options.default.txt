@@ -275,3 +275,7 @@ modelPart_right_sleeve:true
 modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
+key_key.kindred.summon_active_pet:key.keyboard.j
+key_key.kindred.open_roster:key.keyboard.i
+key_key.astikorcartsredux.action:key.keyboard.o
+key_key.astikorcartsredux.slow:key.keyboard.unknown

@@ -205,6 +205,11 @@ The pack `FreshAnimations_v1.11.3` plus Entity Model Features and Entity Texture
 `vatracolonies` 1.14.0 hides the pack's files for the creatures Epic Fight animates (`FightersKeepLooks`), or they lose their eyes. When Epic Fight
 starts animating another creature, add it there. Its terms allow use in a modpack but not sharing an edited copy, so never edit the zip.
 
+## Horses and carts (Kindred, AstikorCarts Redux)
+Bond with a tamed pet or horse in the Companions screen (I), hold J to call it: it walks from up to 30 blocks, otherwise teleports, and a saddled horse
+arrives with the player riding it. O hitches a cart to the ridden horse, or the hand cart to a player on foot. The mods' own keys clashed, so these are set in
+`options.default.txt`. The "wagon" in the cart settings doesn't exist as an item. Kindred's licence is unclear (jar: All Rights Reserved, page: open).
+
 ## Starter quests (FTB Quests)
 32 quests in 7 lines plus a root, for players without the story. **Never edit the results by hand:** change
 `drafts/player-guide/quests.py` (texts, picture) or `build_quests.py` (goals, rewards) in the workspace, then run both. They write

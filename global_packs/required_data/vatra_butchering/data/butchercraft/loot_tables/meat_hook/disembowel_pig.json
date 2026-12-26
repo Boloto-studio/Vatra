@@ -1,0 +1,113 @@
+{
+ "pools": [
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:heart",
+     "functions": []
+    }
+   ],
+   "rolls": 1.0,
+   "functions": []
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:kidney",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:liver",
+     "functions": []
+    }
+   ],
+   "rolls": 1.0,
+   "functions": []
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:stomach",
+     "functions": []
+    }
+   ],
+   "rolls": 1.0,
+   "functions": []
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:lung",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:tripe",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 2
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:sinew",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": {
+      "type": "minecraft:uniform",
+      "min": 0,
+      "max": 2
+     }
+    }
+   ],
+   "rolls": 1.0
+  }
+ ],
+ "random_sequence": "butchercraft:meat_hook/disembowel_pig"
+}

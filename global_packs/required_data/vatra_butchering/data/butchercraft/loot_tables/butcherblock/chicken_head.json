@@ -1,0 +1,113 @@
+{
+ "pools": [
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:wattle",
+     "functions": []
+    }
+   ],
+   "rolls": 1.0,
+   "functions": []
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:beak",
+     "functions": []
+    }
+   ],
+   "rolls": 1.0,
+   "functions": []
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:eyeball",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "add": false,
+     "count": 2.0,
+     "function": "minecraft:set_count"
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:brain",
+     "functions": []
+    }
+   ],
+   "rolls": 1.0,
+   "functions": []
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:chicken_skull_head_item",
+     "functions": []
+    }
+   ],
+   "rolls": 1.0,
+   "functions": []
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:chicken_scraps",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": {
+      "type": "minecraft:uniform",
+      "min": 0,
+      "max": 1
+     }
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:leather_scrap",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": {
+      "type": "minecraft:uniform",
+      "min": 0,
+      "max": 1
+     }
+    }
+   ],
+   "rolls": 1.0
+  }
+ ],
+ "random_sequence": "butchercraft:butcherblock/chicken_head"
+}

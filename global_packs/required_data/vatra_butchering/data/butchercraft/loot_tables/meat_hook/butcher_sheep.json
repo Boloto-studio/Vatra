@@ -1,0 +1,111 @@
+{
+ "pools": [
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:lamb_scraps",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:lamb_ribs",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:lamb_roast",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:cubed_lamb",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:mutton",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 4
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:bone",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": {
+      "type": "minecraft:uniform",
+      "min": 1,
+      "max": 2
+     }
+    }
+   ],
+   "rolls": 1.0
+  }
+ ],
+ "random_sequence": "butchercraft:meat_hook/butcher_sheep"
+}

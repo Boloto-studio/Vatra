@@ -1,0 +1,94 @@
+{
+ "pools": [
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:rabbit_leg",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:rabbit_saddle",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:rabbit_thigh",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:rabbit_scraps",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": 1
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:bone_meal",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": {
+      "type": "minecraft:uniform",
+      "min": 1,
+      "max": 2
+     }
+    }
+   ],
+   "rolls": 1.0
+  }
+ ],
+ "random_sequence": "butchercraft:butcherblock/butcher_rabbit"
+}

@@ -1,0 +1,86 @@
+{
+ "pools": [
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:cow_hide",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "add": false,
+     "count": 1.0,
+     "function": "minecraft:set_count"
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:leather_scrap",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": {
+      "type": "minecraft:uniform",
+      "min": 1,
+      "max": 3
+     }
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:fat",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": {
+      "type": "minecraft:uniform",
+      "min": 1,
+      "max": 3
+     }
+    }
+   ],
+   "rolls": 1.0
+  },
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "butchercraft:sinew",
+     "functions": []
+    }
+   ],
+   "functions": [
+    {
+     "function": "minecraft:set_count",
+     "count": {
+      "type": "minecraft:uniform",
+      "min": 1,
+      "max": 3
+     }
+    }
+   ],
+   "rolls": 1.0
+  }
+ ],
+ "random_sequence": "butchercraft:meat_hook/skin_cow"
+}

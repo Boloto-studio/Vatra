@@ -30,5 +30,7 @@ JEIEvents.hideItems(event => {
 
 // Not part of Vatra: ship engines, and the brass chunk loader (the andesite one stays).
 JEIEvents.hideItems(event => {
+    // The carts' farming machines (server_scripts/carts.js)
+    event.hide(/astikorcartsredux:.*_(plow|seed_drill|reaper)/)
     event.hide(['vs_eureka:engine', 'create_power_loader:empty_brass_chunk_loader', 'create_power_loader:brass_chunk_loader'])
 })

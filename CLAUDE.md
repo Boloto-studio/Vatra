@@ -209,6 +209,12 @@ starts animating another creature, add it there. Its terms allow use in a modpac
 Bond with a tamed pet or horse in the Companions screen (I), hold J to call it: it walks from up to 30 blocks, otherwise teleports, and a saddled horse
 arrives with the player riding it. O hitches a cart to the ridden horse, or the hand cart to a player on foot. The mods' own keys clashed, so these are set in
 `options.default.txt`. The "wagon" in the cart settings doesn't exist as an item. Kindred's licence is unclear (jar: All Rights Reserved, page: open).
+The cart mod's plough, seed drill and reaper have no recipe (`server_scripts/carts.js`): farming by machine must wait until mid game.
+
+## Butchering
+Butchercraft: a normal kill gives scraps, its butcher's knife gives a carcass to cut up on a meat hook or butcher block. A fully butchered cow gives about 20 pieces of meat, pig 14,
+sheep and goat 10, chicken 6, rabbit 4. The amounts are the data pack `global_packs/required_data/vatra_butchering`, written by `drafts/butchering.py` in the workspace: change them there and run it again.
+Its two breeding settings do nothing (the code never reads them). Not tested yet: the Butcher citizen, and whether cities still get enough meat.
 
 ## Starter quests (FTB Quests)
 32 quests in 7 lines plus a root, for players without the story. **Never edit the results by hand:** change

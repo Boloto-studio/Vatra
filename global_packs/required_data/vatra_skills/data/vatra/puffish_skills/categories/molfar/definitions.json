@@ -233,7 +233,7 @@
     "type": "puffish_skills:attribute",
     "data": {
      "attribute": "irons_spellbooks:mana_regen",
-     "value": 0.1,
+     "value": 0.4,
      "operation": "multiply_base"
     }
    }
@@ -313,7 +313,7 @@
     "type": "puffish_skills:attribute",
     "data": {
      "attribute": "irons_spellbooks:mana_regen",
-     "value": 0.25,
+     "value": 0.5,
      "operation": "multiply_base"
     }
    }

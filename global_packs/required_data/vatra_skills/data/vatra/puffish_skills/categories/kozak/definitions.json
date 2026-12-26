@@ -431,7 +431,7 @@
     "type": "puffish_skills:attribute",
     "data": {
      "attribute": "puffish_attributes:melee_damage",
-     "value": 0.1,
+     "value": 0.2,
      "operation": "multiply_base"
     }
    }
@@ -3099,7 +3099,7 @@
     "type": "puffish_skills:attribute",
     "data": {
      "attribute": "puffish_attributes:melee_damage",
-     "value": 0.15,
+     "value": 0.25,
      "operation": "multiply_base"
     }
    },

@@ -200,6 +200,11 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   must stay off (crashes with Better Foliage). The dev game's Java limit is 5 GB, set in Prism's `instance.cfg`, which isn't in Git;
   edit it only while Prism is closed.
 
+## Creature animations (Fresh Animations)
+The pack `FreshAnimations_v1.11.3` plus Entity Model Features and Entity Texture Features animate horses and most animals. Epic Fight has priority:
+`vatracolonies` 1.14.0 hides the pack's files for the creatures Epic Fight animates (`FightersKeepLooks`), or they lose their eyes. When Epic Fight
+starts animating another creature, add it there. Its terms allow use in a modpack but not sharing an edited copy, so never edit the zip.
+
 ## Starter quests (FTB Quests)
 32 quests in 7 lines plus a root, for players without the story. **Never edit the results by hand:** change
 `drafts/player-guide/quests.py` (texts, picture) or `build_quests.py` (goals, rewards) in the workspace, then run both. They write

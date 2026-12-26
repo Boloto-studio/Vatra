@@ -9,6 +9,7 @@ ServerEvents.recipes(e => {
         "valhelsia_furniture:crimson_table",
         "valhelsia_furniture:warped_table",
         "valhelsia_furniture:spruce_table",
+        "valhelsia_furniture:acacia_table",
         "valhelsia_furniture:oak_chair",
         "valhelsia_furniture:birch_chair",
         "valhelsia_furniture:jungle_chair",
@@ -18,6 +19,7 @@ ServerEvents.recipes(e => {
         "valhelsia_furniture:crimson_chair",
         "valhelsia_furniture:warped_chair",
         "valhelsia_furniture:spruce_chair",
+        "valhelsia_furniture:acacia_chair",
     ]
     recipeIdsToRemove.forEach(recipe => e.remove({id:recipe}));
 
@@ -166,6 +168,23 @@ ServerEvents.recipes(e => {
         "B B"
     ], {
         A: "minecraft:spruce_planks",
+        B: "minecraft:stick"
+    })
+    // Acacia clashed with acacia slabs
+    e.shaped("valhelsia_furniture:acacia_table", [
+        "   ",
+        "AAA",
+        "B B"
+    ], {
+        A: "minecraft:acacia_planks",
+        B: "minecraft:stick"
+    })
+    e.shaped(Item.of("valhelsia_furniture:acacia_chair", 2), [
+        "B  ",
+        "AAA",
+        "B B"
+    ], {
+        A: "minecraft:acacia_planks",
         B: "minecraft:stick"
     })
 })

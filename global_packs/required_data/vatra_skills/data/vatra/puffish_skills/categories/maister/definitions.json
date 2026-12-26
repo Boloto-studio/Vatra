@@ -17,7 +17,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_ingot"
+    "item": "create:andesite_alloy"
    }
   },
   "frame": {
@@ -57,7 +57,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_hoe"
+    "item": "create:mechanical_harvester"
    }
   },
   "frame": {
@@ -95,7 +95,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:spyglass"
+    "item": "create:goggles"
    }
   },
   "frame": {
@@ -135,7 +135,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:ladder"
+    "item": "create:andesite_scaffolding"
    }
   },
   "frame": {
@@ -175,7 +175,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_pickaxe"
+    "item": "create:mechanical_drill"
    }
   },
   "frame": {
@@ -213,7 +213,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:ender_pearl"
+    "item": "create_power_loader:empty_andesite_chunk_loader"
    }
   },
   "frame": {
@@ -251,7 +251,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:stick"
+    "item": "create:extendo_grip"
    }
   },
   "frame": {
@@ -291,7 +291,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:minecart"
+    "item": "create:track_station"
    }
   },
   "frame": {
@@ -329,7 +329,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:brick"
+    "item": "createbigcannons:medium_cast_mould"
    }
   },
   "frame": {
@@ -367,7 +367,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:gunpowder"
+    "item": "createbigcannons:packed_gunpowder"
    }
   },
   "frame": {
@@ -405,7 +405,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:string"
+    "item": "iceandfire:earplugs"
    }
   },
   "frame": {
@@ -443,7 +443,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:chest_minecart"
+    "item": "createbigcannons:cannon_mount"
    }
   },
   "frame": {
@@ -481,7 +481,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:fire_charge"
+    "item": "createbigcannons:solid_shot"
    }
   },
   "frame": {
@@ -519,7 +519,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:leather_chestplate"
+    "item": "slavicarmory:kuyak_breastplate"
    }
   },
   "frame": {
@@ -559,7 +559,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:oak_boat"
+    "item": "smallships:cannon"
    }
   },
   "frame": {
@@ -597,7 +597,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_axe"
+    "item": "magistuarmory:iron_heavywarhammer"
    }
   },
   "frame": {
@@ -637,7 +637,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:flint"
+    "item": "irons_spellbooks:arcane_anvil"
    }
   },
   "frame": {
@@ -675,7 +675,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_nugget"
+    "item": "magistuarmory:steel_plate"
    }
   },
   "frame": {
@@ -715,7 +715,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_sword"
+    "item": "magistuarmory:steel_ingot"
    }
   },
   "frame": {
@@ -753,7 +753,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:gold_nugget"
+    "item": "createbigcannons:bronze_scrap"
    }
   },
   "frame": {
@@ -791,7 +791,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:apple"
+    "item": "minecolonies:borscht"
    }
   },
   "frame": {
@@ -831,7 +831,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:diamond_chestplate"
+    "item": "magistuarmory:maximilian_chestplate"
    }
   },
   "frame": {
@@ -869,7 +869,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:coal"
+    "item": "create:blaze_burner"
    }
   },
   "frame": {
@@ -907,7 +907,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:blaze_powder"
+    "item": "create:blaze_cake"
    }
   },
   "frame": {
@@ -1023,7 +1023,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_shovel"
+    "item": "create:brass_hand"
    }
   },
   "frame": {
@@ -1063,7 +1063,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:bread"
+    "item": "farmersdelight:beef_stew"
    }
   },
   "frame": {
@@ -1103,7 +1103,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:hopper"
+    "item": "create:cogwheel"
    }
   },
   "frame": {
@@ -1141,7 +1141,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:map"
+    "item": "create:schematic"
    }
   },
   "frame": {
@@ -1179,7 +1179,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:golden_apple"
+    "item": "create:precision_mechanism"
    }
   },
   "frame": {

@@ -17,7 +17,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:compass"
+    "item": "irons_spellbooks:wayward_compass"
    }
   },
   "frame": {
@@ -57,7 +57,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_axe"
+    "item": "slavicarmory:steel_rus_axe"
    }
   },
   "frame": {
@@ -97,7 +97,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:stone_axe"
+    "item": "cataclysm:black_steel_axe"
    }
   },
   "frame": {
@@ -137,7 +137,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:wheat_seeds"
+    "item": "dynamictrees:oak_seed"
    }
   },
   "frame": {
@@ -175,7 +175,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:oak_log"
+    "item": "farmersdelight:tree_bark"
    }
   },
   "frame": {
@@ -213,7 +213,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_shovel"
+    "item": "cataclysm:black_steel_shovel"
    }
   },
   "frame": {
@@ -253,7 +253,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:bone_meal"
+    "item": "create:tree_fertilizer"
    }
   },
   "frame": {
@@ -291,7 +291,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:wheat"
+    "item": "farmersdelight:rice_panicle"
    }
   },
   "frame": {
@@ -329,7 +329,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_pickaxe"
+    "item": "cataclysm:black_steel_pickaxe"
    }
   },
   "frame": {
@@ -369,7 +369,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:stone_pickaxe"
+    "item": "iceandfire:silver_pickaxe"
    }
   },
   "frame": {
@@ -447,7 +447,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:raw_gold"
+    "item": "iceandfire:sapphire_gem"
    }
   },
   "frame": {
@@ -487,7 +487,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:stick"
+    "item": "create:extendo_grip"
    }
   },
   "frame": {
@@ -527,7 +527,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:cod"
+    "item": "alexsmobs:flying_fish"
    }
   },
   "frame": {
@@ -605,7 +605,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:diamond_axe"
+    "item": "create:sand_paper"
    }
   },
   "frame": {
@@ -643,7 +643,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:leather_boots"
+    "item": "slavicarmory:kaftan_boots"
    }
   },
   "frame": {
@@ -683,7 +683,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:sugar"
+    "item": "farmersdelight:hot_cocoa"
    }
   },
   "frame": {
@@ -723,7 +723,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:water_bucket"
+    "item": "alexsmobs:flying_fish_boots"
    }
   },
   "frame": {
@@ -763,7 +763,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:feather"
+    "item": "iceandfire:amphithere_feather"
    }
   },
   "frame": {
@@ -803,7 +803,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:slime_ball"
+    "item": "alexsmobs:kangaroo_hide"
    }
   },
   "frame": {
@@ -843,7 +843,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_boots"
+    "item": "alexsmobs:roadrunner_boots"
    }
   },
   "frame": {
@@ -883,7 +883,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:rabbit_foot"
+    "item": "alexsmobs:roadrunner_feather"
    }
   },
   "frame": {
@@ -923,7 +923,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:snowball"
+    "item": "cold_sweat:goat_fur_parka"
    }
   },
   "frame": {
@@ -963,7 +963,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:string"
+    "item": "cold_sweat:goat_fur"
    }
   },
   "frame": {
@@ -1003,7 +1003,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:leather_helmet"
+    "item": "slavicarmory:shapka"
    }
   },
   "frame": {
@@ -1083,7 +1083,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:apple"
+    "item": "farmersdelight:apple_cider"
    }
   },
   "frame": {
@@ -1123,7 +1123,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:ice"
+    "item": "cold_sweat:filled_waterskin"
    }
   },
   "frame": {
@@ -1163,7 +1163,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:bread"
+    "item": "minecolonies:borscht"
    }
   },
   "frame": {
@@ -1203,7 +1203,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:spruce_sapling"
+    "item": "alexsmobs:bear_fur"
    }
   },
   "frame": {

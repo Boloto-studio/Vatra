@@ -5,7 +5,7 @@
  "icon": {
   "type": "item",
   "data": {
-   "item": "minecraft:enchanted_book"
+   "item": "irons_spellbooks:druidic_spell_book"
   }
  },
  "background": {

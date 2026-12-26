@@ -17,7 +17,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_sword"
+    "item": "minecolonies:iron_scimitar"
    }
   },
   "frame": {
@@ -57,7 +57,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_axe"
+    "item": "cataclysm:gauntlet_of_guard"
    }
   },
   "frame": {
@@ -97,7 +97,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:feather"
+    "item": "iceandfire:stymphalian_bird_feather"
    }
   },
   "frame": {
@@ -137,7 +137,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:apple"
+    "item": "minecolonies:borscht"
    }
   },
   "frame": {
@@ -177,7 +177,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:leather_boots"
+    "item": "slavicarmory:kaftan_boots"
    }
   },
   "frame": {
@@ -217,7 +217,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:sugar"
+    "item": "drinkbeer:beer_mug_night_howl_kvass"
    }
   },
   "frame": {
@@ -257,7 +257,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:writable_book"
+    "item": "minecolonies:ancienttome"
    }
   },
   "frame": {
@@ -297,7 +297,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:cooked_porkchop"
+    "item": "farmersdelight:bacon"
    }
   },
   "frame": {
@@ -337,7 +337,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:ghast_tear"
+    "item": "drinkbeer:beer_mug"
    }
   },
   "frame": {
@@ -377,7 +377,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:golden_apple"
+    "item": "iceandfire:hydra_heart"
    }
   },
   "frame": {
@@ -415,7 +415,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:nether_star"
+    "item": "cataclysm:gauntlet_of_bulwark"
    }
   },
   "frame": {
@@ -459,7 +459,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_sword"
+    "item": "slavicarmory:steel_rus_sword"
    }
   },
   "frame": {
@@ -501,7 +501,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:golden_sword"
+    "item": "epicfight:iron_tachi"
    }
   },
   "frame": {
@@ -543,7 +543,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:redstone"
+    "item": "irons_spellbooks:blood_vial"
    }
   },
   "frame": {
@@ -585,7 +585,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:diamond_sword"
+    "item": "magistuarmory:steel_estoc"
    }
   },
   "frame": {
@@ -627,7 +627,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:rabbit_foot"
+    "item": "alexsmobs:roadrunner_feather"
    }
   },
   "frame": {
@@ -669,7 +669,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_ingot"
+    "item": "epicfight:skillbook"
    }
   },
   "frame": {
@@ -712,7 +712,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:string"
+    "item": "irons_spellbooks:amethyst_rapier"
    }
   },
   "frame": {
@@ -754,7 +754,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:slime_ball"
+    "item": "immersive_melodies:tiny_drum"
    }
   },
   "frame": {
@@ -796,7 +796,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:netherite_sword"
+    "item": "cataclysm:khopesh"
    }
   },
   "frame": {
@@ -881,7 +881,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_horse_armor"
+    "item": "magistuarmory:barding"
    }
   },
   "frame": {
@@ -923,7 +923,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:wheat"
+    "item": "farmersdelight:horse_feed"
    }
   },
   "frame": {
@@ -965,7 +965,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:lead"
+    "item": "magistuarmory:steel_chivalrylance"
    }
   },
   "frame": {
@@ -1007,7 +1007,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:leather"
+    "item": "farmersdelight:rope"
    }
   },
   "frame": {
@@ -1049,7 +1049,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:hay_block"
+    "item": "iceandfire:hippogryph_talon"
    }
   },
   "frame": {
@@ -1091,7 +1091,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:golden_horse_armor"
+    "item": "magistuarmory:chainmail_horse_armor"
    }
   },
   "frame": {
@@ -1133,7 +1133,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:golden_carrot"
+    "item": "iceandfire:diamond_hippogryph_armor"
    }
   },
   "frame": {
@@ -1175,7 +1175,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:diamond_horse_armor"
+    "item": "magistuarmory:wingedhussar_chestplate"
    }
   },
   "frame": {
@@ -1218,7 +1218,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "magistuarmory:iron_rondache"
+    "item": "magistuarmory:steel_rondache"
    }
   },
   "frame": {
@@ -1260,7 +1260,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:arrow"
+    "item": "magistuarmory:iron_pavese"
    }
   },
   "frame": {
@@ -1302,7 +1302,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_nugget"
+    "item": "magistuarmory:steel_heatershield"
    }
   },
   "frame": {
@@ -1344,7 +1344,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_chestplate"
+    "item": "slavicarmory:bahteretz_chestplate"
    }
   },
   "frame": {
@@ -1394,7 +1394,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_boots"
+    "item": "slavicarmory:rus_chainmail_leggings"
    }
   },
   "frame": {
@@ -1436,7 +1436,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_helmet"
+    "item": "slavicarmory:andreevski_helmet"
    }
   },
   "frame": {
@@ -1478,7 +1478,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:flint"
+    "item": "magistuarmory:steel_shortsword"
    }
   },
   "frame": {
@@ -1520,7 +1520,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:netherite_chestplate"
+    "item": "cataclysm:bulwark_of_the_flame"
    }
   },
   "frame": {
@@ -1562,7 +1562,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:diamond_chestplate"
+    "item": "slavicarmory:gilded_yushman_chestplate"
    }
   },
   "frame": {
@@ -1647,7 +1647,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:stick"
+    "item": "magistuarmory:pitchfork"
    }
   },
   "frame": {
@@ -1773,7 +1773,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:golden_boots"
+    "item": "cataclysm:coral_spear"
    }
   },
   "frame": {
@@ -1857,7 +1857,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:trident"
+    "item": "iceandfire:tide_trident"
    }
   },
   "frame": {
@@ -2152,7 +2152,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:chainmail_chestplate"
+    "item": "magistuarmory:steel_chainmail"
    }
   },
   "frame": {
@@ -2194,7 +2194,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:chainmail_boots"
+    "item": "slavicarmory:rus_chainmail_boots"
    }
   },
   "frame": {
@@ -2236,7 +2236,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:anvil"
+    "item": "magistuarmory:steel_heavywarhammer"
    }
   },
   "frame": {
@@ -2278,7 +2278,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:wheat"
+    "item": "farmersdelight:straw_bale"
    }
   },
   "frame": {
@@ -2363,7 +2363,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_axe"
+    "item": "magistuarmory:iron_heavymace"
    }
   },
   "frame": {
@@ -2405,7 +2405,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:stone_axe"
+    "item": "magistuarmory:iron_lucernhammer"
    }
   },
   "frame": {
@@ -2447,7 +2447,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:shield"
+    "item": "magistuarmory:iron_target"
    }
   },
   "frame": {
@@ -2531,7 +2531,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:blaze_powder"
+    "item": "cataclysm:blazing_grips"
    }
   },
   "frame": {
@@ -2573,7 +2573,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:redstone"
+    "item": "alexsmobs:blood_sac"
    }
   },
   "frame": {
@@ -2615,7 +2615,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:fire_charge"
+    "item": "alexsmobs:bear_fur"
    }
   },
   "frame": {
@@ -2657,7 +2657,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:netherite_axe"
+    "item": "magistuarmory:steel_lochaberaxe"
    }
   },
   "frame": {
@@ -2742,7 +2742,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:amethyst_shard"
+    "item": "irons_spellbooks:fireward_ring"
    }
   },
   "frame": {
@@ -2787,7 +2787,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:ender_eye"
+    "item": "iceandfire:cyclops_eye"
    }
   },
   "frame": {
@@ -2829,7 +2829,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:bone"
+    "item": "alexsmobs:bone_serpent_tooth"
    }
   },
   "frame": {
@@ -2871,7 +2871,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:enchanted_book"
+    "item": "irons_spellbooks:conjurers_talisman"
    }
   },
   "frame": {
@@ -2915,7 +2915,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:iron_nugget"
+    "item": "createbigcannons:shot_balls"
    }
   },
   "frame": {
@@ -2957,7 +2957,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:paper"
+    "item": "irons_spellbooks:heavy_chain_necklace"
    }
   },
   "frame": {
@@ -3083,7 +3083,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:dragon_breath"
+    "item": "iceandfire:witherbone"
    }
   },
   "frame": {

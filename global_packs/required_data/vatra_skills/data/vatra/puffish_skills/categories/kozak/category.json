@@ -5,7 +5,7 @@
  "icon": {
   "type": "item",
   "data": {
-   "item": "minecraft:iron_sword"
+   "item": "minecolonies:iron_scimitar"
   }
  },
  "background": {

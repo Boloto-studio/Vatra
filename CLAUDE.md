@@ -212,9 +212,11 @@ arrives with the player riding it. O hitches a cart to the ridden horse, or the 
 The cart mod's plough, seed drill and reaper have no recipe (`server_scripts/carts.js`): farming by machine must wait until mid game.
 
 ## Villagers trade in coins
-- 8 copper = 1 silver = 1 old emerald, 8 silver = 1 gold. Copper and silver swap by crafting; gold doesn't, or minting it would be endless money.
-- Vatra Colonies (`money/CoinTrades.java`) rewrites a trader's offers when a player opens it, so every mod's traders and villagers from old worlds are covered. Prices are in `Price.java`.
-- Not changed yet: emeralds in chests and raid drops. `drafts/coins/` has the loot script, the money loop check and all prices. MoreJS isn't needed.
+- 10 copper = 1 silver = 1 old emerald, 10 silver = 1 gold. Only a **money changer** swaps coins: a villager without a job who gets a money changer's table (5 planks, 2 copper coins). Gold to
+  silver is limited to 2 per restock, because one gold ingot makes 5 coins. Never add a crafting recipe for swapping.
+- Vatra Colonies: `money/CoinTrades.java` rewrites a trader's offers when a player opens it, so every mod's traders and villagers from old worlds are covered. Its `LIMITS` fix trades that made endless money
+  (honey, apples, white dye, glass panes, common ink). Prices are in `Price.java`, the villager in `MoneyChanger.java`.
+- Emeralds in chests become silver (`coins_loot.js`), illagers' and wild soldiers' too (mod). Emerald ore still gives gems. `drafts/coins/` has the loop check, made at a rate of 8.
 
 ## Butchering
 Butchercraft: a normal kill gives scraps, its butcher's knife gives a carcass to cut up on a meat hook or butcher block. A fully butchered cow gives about 20 pieces of meat, pig 14,

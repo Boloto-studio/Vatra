@@ -1,0 +1,11 @@
+{
+ "criteria": {
+  "builder": {
+   "trigger": "minecolonies:complete_build_request",
+   "conditions": {
+    "hut_name": "builder",
+    "level": 1
+   }
+  }
+ }
+}

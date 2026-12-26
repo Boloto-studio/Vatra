@@ -1,0 +1,125 @@
+{
+ "criteria": {
+  "ender_dragon": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:ender_dragon"
+    }
+   }
+  },
+  "wither": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:wither"
+    }
+   }
+  },
+  "warden": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:warden"
+    }
+   }
+  },
+  "elder_guardian": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:elder_guardian"
+    }
+   }
+  },
+  "fire_dragon": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "iceandfire:fire_dragon"
+    }
+   }
+  },
+  "ice_dragon": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "iceandfire:ice_dragon"
+    }
+   }
+  },
+  "lightning_dragon": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "iceandfire:lightning_dragon"
+    }
+   }
+  },
+  "hydra": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "iceandfire:hydra"
+    }
+   }
+  },
+  "sea_serpent": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "iceandfire:sea_serpent"
+    }
+   }
+  },
+  "gorgon": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "iceandfire:gorgon"
+    }
+   }
+  },
+  "cyclops": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "iceandfire:cyclops"
+    }
+   }
+  },
+  "dead_king": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "irons_spellbooks:dead_king"
+    }
+   }
+  },
+  "citadel_keeper": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "irons_spellbooks:citadel_keeper"
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "ender_dragon",
+   "wither",
+   "warden",
+   "elder_guardian",
+   "fire_dragon",
+   "ice_dragon",
+   "lightning_dragon",
+   "hydra",
+   "sea_serpent",
+   "gorgon",
+   "cyclops",
+   "dead_king",
+   "citadel_keeper"
+  ]
+ ]
+}

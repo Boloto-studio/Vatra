@@ -1,0 +1,10 @@
+{
+ "criteria": {
+  "placed": {
+   "trigger": "minecolonies:structure_placed",
+   "conditions": {
+    "hut_name": "townhall"
+   }
+  }
+ }
+}

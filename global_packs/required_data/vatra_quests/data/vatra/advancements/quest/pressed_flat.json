@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "got": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "create:iron_sheet",
+       "create:copper_sheet",
+       "create:golden_sheet",
+       "create:brass_sheet"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

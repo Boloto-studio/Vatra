@@ -1,0 +1,7 @@
+{
+ "criteria": {
+  "asked": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

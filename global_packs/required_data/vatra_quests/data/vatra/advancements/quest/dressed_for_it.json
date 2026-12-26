@@ -1,0 +1,23 @@
+{
+ "criteria": {
+  "got": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "cold_sweat:goat_fur_cap",
+       "cold_sweat:goat_fur_parka",
+       "cold_sweat:goat_fur_pants",
+       "cold_sweat:goat_fur_boots",
+       "minecraft:leather_helmet",
+       "minecraft:leather_chestplate",
+       "minecraft:leather_leggings",
+       "minecraft:leather_boots"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

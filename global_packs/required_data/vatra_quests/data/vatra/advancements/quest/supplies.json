@@ -1,0 +1,8 @@
+{
+ "criteria": {
+  "placed": {
+   "trigger": "minecolonies:supply_placed",
+   "conditions": {}
+  }
+ }
+}

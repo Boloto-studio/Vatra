@@ -196,3 +196,10 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **ModernFix:** `mixin.perf.dynamic_dfu` must stay off (Structurize warns that buildings might paste wrong) and `dynamic_resources`
   must stay off (crashes with Better Foliage). The dev game's Java limit is 5 GB, set in Prism's `instance.cfg`, which isn't in Git;
   edit it only while Prism is closed.
+
+## Starter quests (FTB Quests)
+32 quests in 7 lines plus a root, for players without the story. **Never edit the results by hand:** change
+`drafts/player-guide/quests.py` (texts, picture) or `build_quests.py` (goals, rewards) in the workspace, then run both. They write
+`config/ftbquests/quests`, `global_packs/required_data/vatra_quests` (hidden advancements) and `kubejs/server_scripts/quests.js`
+(checks no event covers). In a running world: `reload`, then `ftbquests reload`. Test helper: `drafts/quest_test_probe.js`.
+FTB Quests, Library and Teams are "All Rights Reserved": check permission before a release. FTB Teams groups are separate from factions.

@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "got": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "create:water_wheel",
+       "create:large_water_wheel"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

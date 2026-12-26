@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "warehouse": {
+   "trigger": "minecolonies:complete_build_request",
+   "conditions": {
+    "hut_name": "warehouse",
+    "level": 1
+   }
+  },
+  "deliveryman": {
+   "trigger": "minecolonies:complete_build_request",
+   "conditions": {
+    "hut_name": "deliveryman",
+    "level": 1
+   }
+  }
+ }
+}

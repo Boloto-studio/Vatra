@@ -68,7 +68,7 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   - Create drills, saws, harvesters, ploughs and rollers only work on claimed land if they stand on, or were assembled on, land of the
     same faction (2.0.1). Claims protect the overworld only.
   - Siege rules, checked 26 December: ten attackers standing on the land start one, below ten it ends, about 8 minutes to win. Defenders
-    standing there don't slow it. Stress test: 200 factions, 40,000 chunks, under 2 ms per tick, the same after restarts.
+    standing there slow it (2.1.0): speed = attackers / (attackers + defenders). Stress test: 200 factions, 40,000 chunks, under 2 ms per tick, the same after restarts.
   - It hooks into Xaero's internals, so after updating either map, test the overlay, hover box and claim menu in game.
   Plans for city raids and shared colonies: `~/Games/vatra-dev/drafts/city-raids.md`.
 - `showLoadWarnings = false` in `config/forge-client.toml` skips Forge's warning screen here. Loading errors still show.

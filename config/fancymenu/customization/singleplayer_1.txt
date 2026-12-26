@@ -38,27 +38,6 @@ scroll_list_customization {
 }
 
 element {
-  shape = rectangle
-  color = #222222
-  element_type = shape
-  instance_identifier = c936d04e-ffc0-45af-b117-02d1846fef3c-1728441592232
-  appearance_delay = every_time
-  appearance_delay_seconds = 0.0
-  fade_in = true
-  fade_in_speed = 10.0
-  anchor_point = mid-centered
-  x = -96
-  y = -24
-  width = 100
-  height = 100
-  stretch_x = true
-  stretch_y = true
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = 99146767-04ed-479c-9858-9673d46c3ddf-1728441592232
-  [loading_requirement_container_meta:99146767-04ed-479c-9858-9673d46c3ddf-1728441592232] = [groups:][instances:]
-}
-
-element {
   button_element_executable_block_identifier = 3bd9c0e7-c96f-440a-8641-18980011731b-1728426249757
   [executable_action_instance:cfffc335-851b-4b34-bf20-0931022ad3ef-1728454244956][action_type:opengui] = singleplayer2
   [executable_block:3bd9c0e7-c96f-440a-8641-18980011731b-1728426249757][type:generic] = [executables:cfffc335-851b-4b34-bf20-0931022ad3ef-1728454244956;]

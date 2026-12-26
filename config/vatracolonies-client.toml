@@ -1,3 +1,11 @@
 #Explain a screen step by step the first time it opens. The "?" button works either way.
 showScreenHints = true
 
+[livingMenu]
+	#Show a campsite with the player's character behind the title screen, instead of the panorama.
+	enabled = true
+	#The character gets up and walks off before a world or server loads. Takes about 3 seconds; any key or click skips it.
+	walkOff = true
+	#For testing, on the title screen: W walks off and comes back, L looks at itself, J plays what joining a world does without joining.
+	testKeys = false
+

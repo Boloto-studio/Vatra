@@ -6,7 +6,8 @@
     "items": [
      {
       "items": [
-       "kubejs:gold_coin"
+       "kubejs:copper_coin",
+       "kubejs:silver_coin"
       ]
      }
     ]

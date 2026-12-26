@@ -44,8 +44,8 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 ## Test server
 "Vatra Test" in Crafty (https://crafty.boloto.studio), address `192.168.1.74`. For multiplayer tests only; its world is disposable.
 - Join with `dev/launch.sh 192.168.1.74`, once the server log shows `Done (`.
-- After a stop the world is saved, but CustomNPCs and Recruits leave threads running if a player joined, so Crafty force-closes
-  the process after its 60 s timeout. This is expected.
+- After "stop" the server exits by itself, about 20 s with a player on it (`vatracolonies` 1.12.0 `CleanShutdown`; Custom NPCs, Recruits
+  and Distant Horizons used to keep it open). The log names any threads that were left.
 - `dev/update-server.sh` brings it up to the pushed `dev` branch: sends only changed files, restarts, waits until it can be joined.
   `--new-world` starts a fresh world. It refuses while someone is playing. Client-only mods come from `dev/server-exclude.txt`.
 - Pack changes don't reach the server by themselves. Client and server need the same Distant Horizons major version.
@@ -65,6 +65,10 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   - Only faction leaders can claim, by dragging with right-click on the world map, within `maxClaimDistance` chunks (default 5,
     per world in `serverconfig/factionterritoryconnector-server.toml`), never over a city. Recruits' own map can't claim any more.
   - Explosions and cannon shots only damage claimed land during a siege, and outsiders can't use buckets there.
+  - Create drills, saws, harvesters, ploughs and rollers only work on claimed land if they stand on, or were assembled on, land of the
+    same faction (2.0.1). Claims protect the overworld only.
+  - Siege rules, checked 26 December: ten attackers standing on the land start one, below ten it ends, about 8 minutes to win. Defenders
+    standing there don't slow it. Stress test: 200 factions, 40,000 chunks, under 2 ms per tick, the same after restarts.
   - It hooks into Xaero's internals, so after updating either map, test the overlay, hover box and claim menu in game.
   Plans for city raids and shared colonies: `~/Games/vatra-dev/drafts/city-raids.md`.
 - `showLoadWarnings = false` in `config/forge-client.toml` skips Forge's warning screen here. Loading errors still show.

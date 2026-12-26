@@ -1,0 +1,17 @@
+{
+ "title": {
+  "translate": "vatra.skills.plastun"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:bow"
+  }
+ },
+ "background": {
+  "texture": "minecraft:textures/block/moss_block.png",
+  "width": 16,
+  "height": 16,
+  "position": "tile"
+ }
+}

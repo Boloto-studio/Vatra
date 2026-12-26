@@ -1,0 +1,3104 @@
+{
+ "scout": {
+  "title": {
+   "translate": "vatra.skill.plastun.scout"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.scout.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.scout.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spyglass"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "steady_hand": {
+  "title": {
+   "translate": "vatra.skill.plastun.steady_hand"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.steady_hand.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.steady_hand.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.steady_hand"
+    }
+   }
+  ]
+ },
+ "light_on_your_feet": {
+  "title": {
+   "translate": "vatra.skill.plastun.light_on_your_feet"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.light_on_your_feet.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.light_on_your_feet.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "epicfight:staminar",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "quiet_step": {
+  "title": {
+   "translate": "vatra.skill.plastun.quiet_step"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.quiet_step.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.quiet_step.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stealth",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "hunter": {
+  "title": {
+   "translate": "vatra.skill.plastun.hunter"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.hunter.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.hunter.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.hunter"
+    }
+   }
+  ]
+ },
+ "campfire_meal": {
+  "title": {
+   "translate": "vatra.skill.plastun.campfire_meal"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.campfire_meal.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.campfire_meal.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_beef"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:healing",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "first_patrol": {
+  "title": {
+   "translate": "vatra.skill.plastun.first_patrol"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.first_patrol.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.first_patrol.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:filled_map"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.25,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "quick_recovery": {
+  "title": {
+   "translate": "vatra.skill.plastun.quick_recovery"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.quick_recovery.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.quick_recovery.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "epicfight:stamina_regen",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "full_quiver": {
+  "title": {
+   "translate": "vatra.skill.plastun.full_quiver"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.full_quiver.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.full_quiver.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spectral_arrow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.full_quiver"
+    }
+   }
+  ]
+ },
+ "emergency_escape": {
+  "title": {
+   "translate": "vatra.skill.plastun.emergency_escape"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.emergency_escape.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.emergency_escape.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:clock"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "epicfight skill add @s passive1 epicfight:emergency_escape",
+     "lock_command": "epicfight skill remove @s passive1 epicfight:emergency_escape"
+    }
+   }
+  ]
+ },
+ "hawk": {
+  "title": {
+   "translate": "vatra.skill.plastun.hawk"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.plastun.hawk.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.hawk.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nether_star"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.25,
+  "cost": 6,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.hawk"
+    }
+   }
+  ]
+ },
+ "strong_draw": {
+  "title": {
+   "translate": "vatra.skill.plastun.strong_draw"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.bow",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.strong_draw.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.strong_draw.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.strong_draw"
+    }
+   }
+  ]
+ },
+ "swift_arrow": {
+  "title": {
+   "translate": "vatra.skill.plastun.swift_arrow"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.bow",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.swift_arrow.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.swift_arrow.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:arrow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:bow_projectile_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "quick_string": {
+  "title": {
+   "translate": "vatra.skill.plastun.quick_string"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.bow",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.quick_string.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.quick_string.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:bow_draw",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "archer": {
+  "title": {
+   "translate": "vatra.skill.plastun.archer"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.bow",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.archer.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.archer.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:longbow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.archer"
+    }
+   }
+  ]
+ },
+ "marked_target": {
+  "title": {
+   "translate": "vatra.skill.plastun.marked_target"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.bow",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.marked_target.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.marked_target.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glowstone_dust"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.marked_target"
+    }
+   }
+  ]
+ },
+ "fletcher": {
+  "title": {
+   "translate": "vatra.skill.plastun.fletcher"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.bow",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.fletcher.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.fletcher.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stick"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.fletcher"
+    }
+   }
+  ]
+ },
+ "long_shot": {
+  "title": {
+   "translate": "vatra.skill.plastun.long_shot"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.bow",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.long_shot.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.long_shot.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:target"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.long_shot"
+    }
+   }
+  ]
+ },
+ "eye_of_the_eagle": {
+  "title": {
+   "translate": "vatra.skill.plastun.eye_of_the_eagle"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.bow",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.eye_of_the_eagle.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.eye_of_the_eagle.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.eye_of_the_eagle"
+    }
+   }
+  ]
+ },
+ "bow_master": {
+  "title": {
+   "translate": "vatra.skill.plastun.bow_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.bow",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.bow_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.bow_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tipped_arrow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.bow_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "heavy_bolt": {
+  "title": {
+   "translate": "vatra.skill.plastun.heavy_bolt"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.crossbow",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.heavy_bolt.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.heavy_bolt.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:crossbow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.heavy_bolt"
+    }
+   }
+  ]
+ },
+ "tight_string": {
+  "title": {
+   "translate": "vatra.skill.plastun.tight_string"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.crossbow",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.tight_string.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.tight_string.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tripwire_hook"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:crossbow_projectile_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "fast_hands": {
+  "title": {
+   "translate": "vatra.skill.plastun.fast_hands"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.crossbow",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.fast_hands.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.fast_hands.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:crossbow_load",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "crossbowman": {
+  "title": {
+   "translate": "vatra.skill.plastun.crossbowman"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.crossbow",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.crossbowman.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.crossbowman.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:crossbow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.crossbowman"
+    }
+   }
+  ]
+ },
+ "skewer": {
+  "title": {
+   "translate": "vatra.skill.plastun.skewer"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.crossbow",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.skewer.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.skewer.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.skewer"
+    }
+   }
+  ]
+ },
+ "on_the_move": {
+  "title": {
+   "translate": "vatra.skill.plastun.on_the_move"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.crossbow",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.on_the_move.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.on_the_move.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:loading_walk",
+     "value": 1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "point_blank": {
+  "title": {
+   "translate": "vatra.skill.plastun.point_blank"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.crossbow",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.point_blank.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.point_blank.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:flint"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.point_blank"
+    }
+   }
+  ]
+ },
+ "next_one": {
+  "title": {
+   "translate": "vatra.skill.plastun.next_one"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.crossbow",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.next_one.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.next_one.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:clock"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.next_one"
+    }
+   }
+  ]
+ },
+ "crossbow_master": {
+  "title": {
+   "translate": "vatra.skill.plastun.crossbow_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.crossbow",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.crossbow_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.crossbow_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:crossbow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.crossbow_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "friend_of_wolves": {
+  "title": {
+   "translate": "vatra.skill.plastun.friend_of_wolves"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.beasts",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.friend_of_wolves.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.friend_of_wolves.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.friend_of_wolves"
+    }
+   }
+  ]
+ },
+ "thick_fur": {
+  "title": {
+   "translate": "vatra.skill.plastun.thick_fur"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.beasts",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.thick_fur.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.thick_fur.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_hide"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.thick_fur"
+    }
+   }
+  ]
+ },
+ "good_food": {
+  "title": {
+   "translate": "vatra.skill.plastun.good_food"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.beasts",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.good_food.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.good_food.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:beef"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.good_food"
+    }
+   }
+  ]
+ },
+ "pack_leader": {
+  "title": {
+   "translate": "vatra.skill.plastun.pack_leader"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.beasts",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.pack_leader.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.pack_leader.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lead"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.pack_leader"
+    }
+   }
+  ]
+ },
+ "fast_paws": {
+  "title": {
+   "translate": "vatra.skill.plastun.fast_paws"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.beasts",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.fast_paws.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.fast_paws.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.fast_paws"
+    }
+   }
+  ]
+ },
+ "good_nose": {
+  "title": {
+   "translate": "vatra.skill.plastun.good_nose"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.beasts",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.good_nose.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.good_nose.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spider_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.good_nose"
+    }
+   }
+  ]
+ },
+ "together": {
+  "title": {
+   "translate": "vatra.skill.plastun.together"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.beasts",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.together.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.together.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:name_tag"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.together"
+    }
+   }
+  ]
+ },
+ "never_alone": {
+  "title": {
+   "translate": "vatra.skill.plastun.never_alone"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.beasts",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.never_alone.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.never_alone.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.never_alone"
+    }
+   }
+  ]
+ },
+ "beast_master": {
+  "title": {
+   "translate": "vatra.skill.plastun.beast_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.beasts",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.beast_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.beast_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_horse_armor"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.beast_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "sharp_knife": {
+  "title": {
+   "translate": "vatra.skill.plastun.sharp_knife"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.knife",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.sharp_knife.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.sharp_knife.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_stylet"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.sharp_knife"
+    }
+   }
+  ]
+ },
+ "quick_hand": {
+  "title": {
+   "translate": "vatra.skill.plastun.quick_hand"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.knife",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.quick_hand.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.quick_hand.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.quick_hand"
+    }
+   }
+  ]
+ },
+ "thin_blade": {
+  "title": {
+   "translate": "vatra.skill.plastun.thin_blade"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.knife",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.thin_blade.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.thin_blade.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_nugget"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.thin_blade"
+    }
+   }
+  ]
+ },
+ "knife_fighter": {
+  "title": {
+   "translate": "vatra.skill.plastun.knife_fighter"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.knife",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.knife_fighter.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.knife_fighter.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_katzbalger"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.knife_fighter"
+    }
+   }
+  ]
+ },
+ "slippery": {
+  "title": {
+   "translate": "vatra.skill.plastun.slippery"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.knife",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.slippery.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.slippery.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:slime_ball"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.slippery"
+    }
+   }
+  ]
+ },
+ "other_hand": {
+  "title": {
+   "translate": "vatra.skill.plastun.other_hand"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.knife",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.other_hand.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.other_hand.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:steel_stylet"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.other_hand"
+    }
+   }
+  ]
+ },
+ "back_stab": {
+  "title": {
+   "translate": "vatra.skill.plastun.back_stab"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.knife",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.back_stab.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.back_stab.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:redstone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.back_stab"
+    }
+   }
+  ]
+ },
+ "flurry": {
+  "title": {
+   "translate": "vatra.skill.plastun.flurry"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.knife",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.flurry.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.flurry.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.flurry"
+    }
+   }
+  ]
+ },
+ "knife_master": {
+  "title": {
+   "translate": "vatra.skill.plastun.knife_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.knife",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.knife_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.knife_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:diamond_stylet"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.knife_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "poisoned_tip": {
+  "title": {
+   "translate": "vatra.skill.plastun.poisoned_tip"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.poison",
+    "color": "#b98bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.poisoned_tip.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.poisoned_tip.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spider_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.poisoned_tip"
+    }
+   }
+  ]
+ },
+ "antidote": {
+  "title": {
+   "translate": "vatra.skill.plastun.antidote"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.poison",
+    "color": "#b98bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.antidote.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.antidote.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:milk_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.antidote"
+    }
+   }
+  ]
+ },
+ "herbalist": {
+  "title": {
+   "translate": "vatra.skill.plastun.herbalist"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.poison",
+    "color": "#b98bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.herbalist.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.herbalist.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fern"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.herbalist"
+    }
+   }
+  ]
+ },
+ "strong_brew": {
+  "title": {
+   "translate": "vatra.skill.plastun.strong_brew"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.poison",
+    "color": "#b98bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.strong_brew.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.strong_brew.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:brewing_stand"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.strong_brew"
+    }
+   }
+  ]
+ },
+ "heavy_legs": {
+  "title": {
+   "translate": "vatra.skill.plastun.heavy_legs"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.poison",
+    "color": "#b98bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.heavy_legs.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.heavy_legs.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fermented_spider_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.heavy_legs"
+    }
+   }
+  ]
+ },
+ "shaky_hands": {
+  "title": {
+   "translate": "vatra.skill.plastun.shaky_hands"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.poison",
+    "color": "#b98bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.shaky_hands.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.shaky_hands.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:poisonous_potato"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.shaky_hands"
+    }
+   }
+  ]
+ },
+ "weakened": {
+  "title": {
+   "translate": "vatra.skill.plastun.weakened"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.poison",
+    "color": "#b98bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.weakened.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.weakened.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:pufferfish"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.weakened"
+    }
+   }
+  ]
+ },
+ "black_arrow": {
+  "title": {
+   "translate": "vatra.skill.plastun.black_arrow"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.poison",
+    "color": "#b98bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.black_arrow.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.black_arrow.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ink_sac"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.black_arrow"
+    }
+   }
+  ]
+ },
+ "poison_master": {
+  "title": {
+   "translate": "vatra.skill.plastun.poison_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.poison",
+    "color": "#b98bff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.poison_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.poison_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dragon_breath"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.poison_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "dark_cloak": {
+  "title": {
+   "translate": "vatra.skill.plastun.dark_cloak"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.shadow",
+    "color": "#8fa3c9"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.dark_cloak.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.dark_cloak.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:black_dye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stealth",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "low_grass": {
+  "title": {
+   "translate": "vatra.skill.plastun.low_grass"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.shadow",
+    "color": "#8fa3c9"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.low_grass.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.low_grass.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat_seeds"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:sneak_speed",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "soft_fall": {
+  "title": {
+   "translate": "vatra.skill.plastun.soft_fall"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.shadow",
+    "color": "#8fa3c9"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.soft_fall.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.soft_fall.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:phantom_membrane"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fall_reduction",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "ambush": {
+  "title": {
+   "translate": "vatra.skill.plastun.ambush"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.shadow",
+    "color": "#8fa3c9"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.ambush.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.ambush.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.ambush"
+    }
+   }
+  ]
+ },
+ "gone": {
+  "title": {
+   "translate": "vatra.skill.plastun.gone"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.shadow",
+    "color": "#8fa3c9"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.gone.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.gone.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_pearl"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.gone"
+    }
+   }
+  ]
+ },
+ "cat_eyes": {
+  "title": {
+   "translate": "vatra.skill.plastun.cat_eyes"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.shadow",
+    "color": "#8fa3c9"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.cat_eyes.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.cat_eyes.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.cat_eyes"
+    }
+   }
+  ]
+ },
+ "smoke": {
+  "title": {
+   "translate": "vatra.skill.plastun.smoke"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.shadow",
+    "color": "#8fa3c9"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.smoke.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.smoke.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:gunpowder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.smoke"
+    }
+   }
+  ]
+ },
+ "lizard_in_the_grass": {
+  "title": {
+   "translate": "vatra.skill.plastun.lizard_in_the_grass"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.shadow",
+    "color": "#8fa3c9"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.lizard_in_the_grass.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.lizard_in_the_grass.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lime_dye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.lizard_in_the_grass"
+    }
+   }
+  ]
+ },
+ "shadow_master": {
+  "title": {
+   "translate": "vatra.skill.plastun.shadow_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.shadow",
+    "color": "#8fa3c9"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.shadow_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.shadow_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_helmet"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.shadow_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "forest_path": {
+  "title": {
+   "translate": "vatra.skill.plastun.forest_path"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.lisovyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.forest_path.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.forest_path.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_sapling"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "vatracolonies:forest_walk",
+     "value": 1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_spent_points": 86
+ },
+ "green_medicine": {
+  "title": {
+   "translate": "vatra.skill.plastun.green_medicine"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.lisovyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.green_medicine.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.green_medicine.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sweet_berries"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.green_medicine"
+    }
+   }
+  ]
+ },
+ "known_here": {
+  "title": {
+   "translate": "vatra.skill.plastun.known_here"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.lisovyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.known_here.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.known_here.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:honeycomb"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.known_here"
+    }
+   }
+  ]
+ },
+ "home_ground": {
+  "title": {
+   "translate": "vatra.skill.plastun.home_ground"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.lisovyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.home_ground.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.home_ground.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spruce_sapling"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.home_ground"
+    }
+   }
+  ]
+ },
+ "green_cloak": {
+  "title": {
+   "translate": "vatra.skill.plastun.green_cloak"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.lisovyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.green_cloak.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.green_cloak.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:green_dye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.green_cloak"
+    }
+   }
+  ]
+ },
+ "old_trails": {
+  "title": {
+   "translate": "vatra.skill.plastun.old_trails"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.lisovyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.old_trails.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.old_trails.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:compass"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.old_trails"
+    }
+   }
+  ]
+ },
+ "roots": {
+  "title": {
+   "translate": "vatra.skill.plastun.roots"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.lisovyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.roots.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.roots.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hanging_roots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.roots"
+    }
+   }
+  ]
+ },
+ "between_the_trees": {
+  "title": {
+   "translate": "vatra.skill.plastun.between_the_trees"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.lisovyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.between_the_trees.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.between_the_trees.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:chorus_fruit"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.between_the_trees"
+    }
+   }
+  ]
+ },
+ "lisovyk": {
+  "title": {
+   "translate": "vatra.skill.plastun.lisovyk"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.plastun.lisovyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.lisovyk.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.plastun.lisovyk.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:heart_of_the_sea"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.plastun.lisovyk"
+    }
+   }
+  ]
+ }
+}

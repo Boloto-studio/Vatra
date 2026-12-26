@@ -1,0 +1,15 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:wolf",
+  "minecraft:polar_bear",
+  {
+   "id": "alexsmobs:grizzly_bear",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:maned_wolf",
+   "required": false
+  }
+ ]
+}

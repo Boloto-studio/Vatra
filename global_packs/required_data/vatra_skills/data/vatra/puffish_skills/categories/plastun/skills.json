@@ -1,0 +1,373 @@
+{
+ "scout": {
+  "definition": "scout",
+  "x": 0,
+  "y": 156,
+  "root": true
+ },
+ "steady_hand": {
+  "definition": "steady_hand",
+  "x": -68,
+  "y": 107
+ },
+ "light_on_your_feet": {
+  "definition": "light_on_your_feet",
+  "x": 0,
+  "y": 107
+ },
+ "quiet_step": {
+  "definition": "quiet_step",
+  "x": 68,
+  "y": 107
+ },
+ "hunter": {
+  "definition": "hunter",
+  "x": -34,
+  "y": 55
+ },
+ "campfire_meal": {
+  "definition": "campfire_meal",
+  "x": 34,
+  "y": 55
+ },
+ "first_patrol": {
+  "definition": "first_patrol",
+  "x": 0,
+  "y": 0
+ },
+ "quick_recovery": {
+  "definition": "quick_recovery",
+  "x": -20,
+  "y": -138
+ },
+ "full_quiver": {
+  "definition": "full_quiver",
+  "x": 20,
+  "y": -138
+ },
+ "emergency_escape": {
+  "definition": "emergency_escape",
+  "x": 0,
+  "y": -190
+ },
+ "hawk": {
+  "definition": "hawk",
+  "x": 0,
+  "y": -247
+ },
+ "strong_draw": {
+  "definition": "strong_draw",
+  "x": 122,
+  "y": -123
+ },
+ "swift_arrow": {
+  "definition": "swift_arrow",
+  "x": 172,
+  "y": -186
+ },
+ "quick_string": {
+  "definition": "quick_string",
+  "x": 192,
+  "y": -160
+ },
+ "archer": {
+  "definition": "archer",
+  "x": 238,
+  "y": -210
+ },
+ "marked_target": {
+  "definition": "marked_target",
+  "x": 283,
+  "y": -255
+ },
+ "fletcher": {
+  "definition": "fletcher",
+  "x": 298,
+  "y": -214
+ },
+ "long_shot": {
+  "definition": "long_shot",
+  "x": 343,
+  "y": -248
+ },
+ "eye_of_the_eagle": {
+  "definition": "eye_of_the_eagle",
+  "x": 399,
+  "y": -248
+ },
+ "bow_master": {
+  "definition": "bow_master",
+  "x": 462,
+  "y": -232
+ },
+ "heavy_bolt": {
+  "definition": "heavy_bolt",
+  "x": 122,
+  "y": -65
+ },
+ "tight_string": {
+  "definition": "tight_string",
+  "x": 178,
+  "y": -101
+ },
+ "fast_hands": {
+  "definition": "fast_hands",
+  "x": 186,
+  "y": -69
+ },
+ "crossbowman": {
+  "definition": "crossbowman",
+  "x": 238,
+  "y": -94
+ },
+ "skewer": {
+  "definition": "skewer",
+  "x": 294,
+  "y": -113
+ },
+ "on_the_move": {
+  "definition": "on_the_move",
+  "x": 287,
+  "y": -70
+ },
+ "point_blank": {
+  "definition": "point_blank",
+  "x": 343,
+  "y": -78
+ },
+ "next_one": {
+  "definition": "next_one",
+  "x": 399,
+  "y": -54
+ },
+ "crossbow_master": {
+  "definition": "crossbow_master",
+  "x": 462,
+  "y": -16
+ },
+ "friend_of_wolves": {
+  "definition": "friend_of_wolves",
+  "x": 122,
+  "y": 16
+ },
+ "thick_fur": {
+  "definition": "thick_fur",
+  "x": 188,
+  "y": 19
+ },
+ "good_food": {
+  "definition": "good_food",
+  "x": 176,
+  "y": 50
+ },
+ "pack_leader": {
+  "definition": "pack_leader",
+  "x": 238,
+  "y": 59
+ },
+ "fast_paws": {
+  "definition": "fast_paws",
+  "x": 302,
+  "y": 70
+ },
+ "good_nose": {
+  "definition": "good_nose",
+  "x": 279,
+  "y": 107
+ },
+ "together": {
+  "definition": "together",
+  "x": 343,
+  "y": 123
+ },
+ "never_alone": {
+  "definition": "never_alone",
+  "x": 399,
+  "y": 166
+ },
+ "beast_master": {
+  "definition": "beast_master",
+  "x": 462,
+  "y": 223
+ },
+ "sharp_knife": {
+  "definition": "sharp_knife",
+  "x": -122,
+  "y": -123
+ },
+ "quick_hand": {
+  "definition": "quick_hand",
+  "x": -192,
+  "y": -160
+ },
+ "thin_blade": {
+  "definition": "thin_blade",
+  "x": -172,
+  "y": -186
+ },
+ "knife_fighter": {
+  "definition": "knife_fighter",
+  "x": -238,
+  "y": -210
+ },
+ "slippery": {
+  "definition": "slippery",
+  "x": -298,
+  "y": -214
+ },
+ "other_hand": {
+  "definition": "other_hand",
+  "x": -283,
+  "y": -255
+ },
+ "back_stab": {
+  "definition": "back_stab",
+  "x": -343,
+  "y": -248
+ },
+ "flurry": {
+  "definition": "flurry",
+  "x": -399,
+  "y": -248
+ },
+ "knife_master": {
+  "definition": "knife_master",
+  "x": -462,
+  "y": -232
+ },
+ "poisoned_tip": {
+  "definition": "poisoned_tip",
+  "x": -122,
+  "y": -65
+ },
+ "antidote": {
+  "definition": "antidote",
+  "x": -186,
+  "y": -69
+ },
+ "herbalist": {
+  "definition": "herbalist",
+  "x": -178,
+  "y": -101
+ },
+ "strong_brew": {
+  "definition": "strong_brew",
+  "x": -238,
+  "y": -94
+ },
+ "heavy_legs": {
+  "definition": "heavy_legs",
+  "x": -287,
+  "y": -70
+ },
+ "shaky_hands": {
+  "definition": "shaky_hands",
+  "x": -294,
+  "y": -113
+ },
+ "weakened": {
+  "definition": "weakened",
+  "x": -343,
+  "y": -78
+ },
+ "black_arrow": {
+  "definition": "black_arrow",
+  "x": -399,
+  "y": -54
+ },
+ "poison_master": {
+  "definition": "poison_master",
+  "x": -462,
+  "y": -16
+ },
+ "dark_cloak": {
+  "definition": "dark_cloak",
+  "x": -122,
+  "y": 16
+ },
+ "low_grass": {
+  "definition": "low_grass",
+  "x": -176,
+  "y": 50
+ },
+ "soft_fall": {
+  "definition": "soft_fall",
+  "x": -188,
+  "y": 19
+ },
+ "ambush": {
+  "definition": "ambush",
+  "x": -238,
+  "y": 59
+ },
+ "gone": {
+  "definition": "gone",
+  "x": -279,
+  "y": 107
+ },
+ "cat_eyes": {
+  "definition": "cat_eyes",
+  "x": -302,
+  "y": 70
+ },
+ "smoke": {
+  "definition": "smoke",
+  "x": -343,
+  "y": 123
+ },
+ "lizard_in_the_grass": {
+  "definition": "lizard_in_the_grass",
+  "x": -399,
+  "y": 166
+ },
+ "shadow_master": {
+  "definition": "shadow_master",
+  "x": -462,
+  "y": 223
+ },
+ "forest_path": {
+  "definition": "forest_path",
+  "x": 0,
+  "y": 213
+ },
+ "green_medicine": {
+  "definition": "green_medicine",
+  "x": -39,
+  "y": 252
+ },
+ "known_here": {
+  "definition": "known_here",
+  "x": 39,
+  "y": 252
+ },
+ "home_ground": {
+  "definition": "home_ground",
+  "x": 0,
+  "y": 291
+ },
+ "green_cloak": {
+  "definition": "green_cloak",
+  "x": -39,
+  "y": 330
+ },
+ "old_trails": {
+  "definition": "old_trails",
+  "x": 39,
+  "y": 330
+ },
+ "roots": {
+  "definition": "roots",
+  "x": 0,
+  "y": 369
+ },
+ "between_the_trees": {
+  "definition": "between_the_trees",
+  "x": 0,
+  "y": 416
+ },
+ "lisovyk": {
+  "definition": "lisovyk",
+  "x": 0,
+  "y": 468
+ }
+}

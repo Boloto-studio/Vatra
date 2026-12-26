@@ -212,11 +212,18 @@ arrives with the player riding it. O hitches a cart to the ridden horse, or the 
 The cart mod's plough, seed drill and reaper have no recipe (`server_scripts/carts.js`): farming by machine must wait until mid game.
 
 ## Villagers trade in coins
-- 10 copper = 1 silver = 1 old emerald, 10 silver = 1 gold. Only a **money changer** swaps coins: a villager without a job who gets a money changer's table (5 planks, 2 copper coins). Gold to
-  silver is limited to 2 per restock, because one gold ingot makes 5 coins. Never add a crafting recipe for swapping.
-- Vatra Colonies: `money/CoinTrades.java` rewrites a trader's offers when a player opens it, so every mod's traders and villagers from old worlds are covered. Its `LIMITS` fix trades that made endless money
-  (honey, apples, white dye, glass panes, common ink). Prices are in `Price.java`, the villager in `MoneyChanger.java`.
-- Emeralds in chests become silver (`coins_loot.js`), illagers' and wild soldiers' too (mod). Emerald ore still gives gems. `drafts/coins/` has the loop check, made at a rate of 8.
+- 10 copper = 1 silver = 1 old emerald, 10 silver = 1 gold. The fair rate is only at a **money changer**: a villager job, table crafted from 5 planks and 2 copper coins, or found in about 7 of 10 new
+  villages. Every other villager with a job takes 15 copper for a silver and gives back only 7. Only money changers swap gold, and gold to silver just 2 per restock, because one gold ingot makes 5 coins.
+  Swaps must lose money both ways, and never get a crafting recipe.
+- Vatra Colonies `money/`: `CoinTrades.java` rewrites a trader's offers when a player opens it, so every mod's traders and old villagers are covered. Its `LIMITS` fix trades that made endless money. Prices
+  are in `Price.java`, the job in `MoneyChanger.java`, the village houses in `VillageTables.java` (cartographers' houses with the table swapped, so all village styles are covered).
+- Chests keep their emeralds (for jewellery) and also get copper and silver (`coins_loot.js`). Illagers and wild soldiers drop silver instead of emeralds. `drafts/coins/` has the loop check, made at a rate of 8.
+
+## City raids
+- Faction connector 2.2.0, `Raids.java`: right-click a city on Xaero's map, "Raid". 1 minute of warning, then 10 minutes in which raiders can open doors and chests and fight; no breaking or placing. Numbers are
+  in each world's `serverconfig/factionterritoryconnector-server.toml` under `[raids]`. Nothing is written into MineColonies' own permissions, so a crash can't leave a city open.
+- Outside raids, soldiers and other cities' guards can't hurt citizens, and machines and cannons can't damage cities. Test script: `drafts/city-raids/raid_probe.js`.
+- Copies of the tutorial world have an endless "no world map" effect: `effect clear @p xaeroworldmap:no_world_map` before testing the map.
 
 ## Butchering
 Butchercraft: a normal kill gives scraps, its butcher's knife gives a carcass to cut up on a meat hook or butcher block. A fully butchered cow gives about 20 pieces of meat, pig 14,

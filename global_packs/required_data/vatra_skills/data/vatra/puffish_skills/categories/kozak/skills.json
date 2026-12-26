@@ -1,0 +1,373 @@
+{
+ "free_kozak": {
+  "definition": "free_kozak",
+  "x": 0,
+  "y": 156,
+  "root": true
+ },
+ "heavy_hand": {
+  "definition": "heavy_hand",
+  "x": -68,
+  "y": 107
+ },
+ "quick_wrist": {
+  "definition": "quick_wrist",
+  "x": 0,
+  "y": 107
+ },
+ "hearty": {
+  "definition": "hearty",
+  "x": 68,
+  "y": 107
+ },
+ "light_step": {
+  "definition": "light_step",
+  "x": -34,
+  "y": 55
+ },
+ "second_wind": {
+  "definition": "second_wind",
+  "x": 34,
+  "y": 55
+ },
+ "oath_of_the_sich": {
+  "definition": "oath_of_the_sich",
+  "x": 0,
+  "y": 0
+ },
+ "salo": {
+  "definition": "salo",
+  "x": -20,
+  "y": -138
+ },
+ "long_fight": {
+  "definition": "long_fight",
+  "x": 20,
+  "y": -138
+ },
+ "unbroken": {
+  "definition": "unbroken",
+  "x": 0,
+  "y": -190
+ },
+ "strong_arm": {
+  "definition": "strong_arm",
+  "x": 0,
+  "y": -247
+ },
+ "sharp_edge": {
+  "definition": "sharp_edge",
+  "x": 88,
+  "y": -68
+ },
+ "light_blade": {
+  "definition": "light_blade",
+  "x": 107,
+  "y": -118
+ },
+ "open_cut": {
+  "definition": "open_cut",
+  "x": 135,
+  "y": -99
+ },
+ "fencer": {
+  "definition": "fencer",
+  "x": 145,
+  "y": -150
+ },
+ "nimble": {
+  "definition": "nimble",
+  "x": 139,
+  "y": -199
+ },
+ "parry": {
+  "definition": "parry",
+  "x": 181,
+  "y": -187
+ },
+ "sabre_dance": {
+  "definition": "sabre_dance",
+  "x": 169,
+  "y": -237
+ },
+ "hopak": {
+  "definition": "hopak",
+  "x": 171,
+  "y": -286
+ },
+ "sabre_master": {
+  "definition": "sabre_master",
+  "x": 162,
+  "y": -342
+ },
+ "in_the_saddle": {
+  "definition": "in_the_saddle",
+  "x": 125,
+  "y": 0
+ },
+ "good_horse": {
+  "definition": "good_horse",
+  "x": 181,
+  "y": -27
+ },
+ "oats": {
+  "definition": "oats",
+  "x": 189,
+  "y": 5
+ },
+ "born_rider": {
+  "definition": "born_rider",
+  "x": 241,
+  "y": -28
+ },
+ "tight_reins": {
+  "definition": "tight_reins",
+  "x": 281,
+  "y": -69
+ },
+ "over_the_fence": {
+  "definition": "over_the_fence",
+  "x": 301,
+  "y": -30
+ },
+ "full_gallop": {
+  "definition": "full_gallop",
+  "x": 337,
+  "y": -76
+ },
+ "loyal_friend": {
+  "definition": "loyal_friend",
+  "x": 383,
+  "y": -110
+ },
+ "master_rider": {
+  "definition": "master_rider",
+  "x": 429,
+  "y": -154
+ },
+ "shield_wall": {
+  "definition": "shield_wall",
+  "x": 88,
+  "y": 68
+ },
+ "arrow_catcher": {
+  "definition": "arrow_catcher",
+  "x": 147,
+  "y": 77
+ },
+ "firm_arm": {
+  "definition": "firm_arm",
+  "x": 135,
+  "y": 109
+ },
+ "iron_skin": {
+  "definition": "iron_skin",
+  "x": 196,
+  "y": 111
+ },
+ "broad_shoulders": {
+  "definition": "broad_shoulders",
+  "x": 254,
+  "y": 102
+ },
+ "cover": {
+  "definition": "cover",
+  "x": 247,
+  "y": 145
+ },
+ "answer": {
+  "definition": "answer",
+  "x": 308,
+  "y": 130
+ },
+ "living_wall": {
+  "definition": "living_wall",
+  "x": 372,
+  "y": 131
+ },
+ "shield_master": {
+  "definition": "shield_master",
+  "x": 445,
+  "y": 124
+ },
+ "sharp_point": {
+  "definition": "sharp_point",
+  "x": -88,
+  "y": 68
+ },
+ "keep_away": {
+  "definition": "keep_away",
+  "x": -107,
+  "y": 118
+ },
+ "long_shaft": {
+  "definition": "long_shaft",
+  "x": -135,
+  "y": 99
+ },
+ "spearman": {
+  "definition": "spearman",
+  "x": -145,
+  "y": 150
+ },
+ "running_start": {
+  "definition": "running_start",
+  "x": -139,
+  "y": 199
+ },
+ "brace": {
+  "definition": "brace",
+  "x": -181,
+  "y": 187
+ },
+ "first_strike": {
+  "definition": "first_strike",
+  "x": -169,
+  "y": 237
+ },
+ "pinned": {
+  "definition": "pinned",
+  "x": -171,
+  "y": 286
+ },
+ "spear_master": {
+  "definition": "spear_master",
+  "x": -162,
+  "y": 342
+ },
+ "big_swing": {
+  "definition": "big_swing",
+  "x": -125,
+  "y": 0
+ },
+ "strong_grip": {
+  "definition": "strong_grip",
+  "x": -181,
+  "y": 27
+ },
+ "wide_arc": {
+  "definition": "wide_arc",
+  "x": -189,
+  "y": -5
+ },
+ "weight_of_steel": {
+  "definition": "weight_of_steel",
+  "x": -241,
+  "y": 28
+ },
+ "through_armour": {
+  "definition": "through_armour",
+  "x": -281,
+  "y": 69
+ },
+ "firm_stance": {
+  "definition": "firm_stance",
+  "x": -301,
+  "y": 30
+ },
+ "crusher": {
+  "definition": "crusher",
+  "x": -337,
+  "y": 76
+ },
+ "harvest": {
+  "definition": "harvest",
+  "x": -383,
+  "y": 110
+ },
+ "sword_master": {
+  "definition": "sword_master",
+  "x": -429,
+  "y": 154
+ },
+ "heavy_head": {
+  "definition": "heavy_head",
+  "x": -88,
+  "y": -68
+ },
+ "dent": {
+  "definition": "dent",
+  "x": -147,
+  "y": -77
+ },
+ "splinters": {
+  "definition": "splinters",
+  "x": -135,
+  "y": -109
+ },
+ "woodcutters_swing": {
+  "definition": "woodcutters_swing",
+  "x": -196,
+  "y": -111
+ },
+ "battle_fever": {
+  "definition": "battle_fever",
+  "x": -254,
+  "y": -102
+ },
+ "blood_for_blood": {
+  "definition": "blood_for_blood",
+  "x": -247,
+  "y": -145
+ },
+ "berserker": {
+  "definition": "berserker",
+  "x": -308,
+  "y": -130
+ },
+ "cracked": {
+  "definition": "cracked",
+  "x": -372,
+  "y": -131
+ },
+ "bulava_master": {
+  "definition": "bulava_master",
+  "x": -445,
+  "y": -124
+ },
+ "amulet": {
+  "definition": "amulet",
+  "x": 0,
+  "y": 213
+ },
+ "wolf_eyes": {
+  "definition": "wolf_eyes",
+  "x": -39,
+  "y": 252
+ },
+ "wolf_blood": {
+  "definition": "wolf_blood",
+  "x": 39,
+  "y": 252
+ },
+ "charmed": {
+  "definition": "charmed",
+  "x": 0,
+  "y": 291
+ },
+ "bullet_in_the_teeth": {
+  "definition": "bullet_in_the_teeth",
+  "x": -39,
+  "y": 330
+ },
+ "old_charm": {
+  "definition": "old_charm",
+  "x": 39,
+  "y": 330
+ },
+ "howl": {
+  "definition": "howl",
+  "x": 0,
+  "y": 369
+ },
+ "not_dead_yet": {
+  "definition": "not_dead_yet",
+  "x": 0,
+  "y": 416
+ },
+ "kharakternyk": {
+  "definition": "kharakternyk",
+  "x": 0,
+  "y": 468
+ }
+}

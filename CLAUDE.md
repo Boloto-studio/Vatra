@@ -134,6 +134,7 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   design is `drafts/skill-trees/hutsul.py` in the workspace and `build.py` there writes the pack's files and texts. Skills that need code give a
   player tag `vatra.skill.*` that `vatracolonies` checks (`skills/`). 3600 experience is about one minute of work; amounts for trees,
   ores, crops and fish are constants in that mod, walking is in `experience.json`. Test: `puffish_skills skills unlock @s vatra:hutsul wood`.
+- **Kozak tree:** made by `drafts/skill-trees/build_deep.py kozak` in the workspace (don't edit the JSON by hand). Its skills live in Vatra Colonies `skills/KozakEvents.java`. One wrong item name in any tree stops **all** trees from loading, so check the log for `Data pack 'vatra' loaded successfully`. `data/c/tags/damage_type/is_magic.json` keeps fighting skills from boosting spells.
 - **Our interface art** lives in `global_packs/required_resources/vatra_ui` (always on). Pictures larger than the screen's panel are drawn by
   `vatracolonies` 1.3.0 (package `screenart`): one file per screen in `vatra_ui/assets/vatra/ui_screens/`. The mod's own texture stays
   untouched, so JEI recipe pages keep working, and it doesn't need the Immersive Interfaces shader. Screens so far: Iron's Scroll Forge and the Cooking Pot,

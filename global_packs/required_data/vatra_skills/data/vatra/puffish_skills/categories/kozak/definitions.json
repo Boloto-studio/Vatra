@@ -1,0 +1,3122 @@
+{
+ "free_kozak": {
+  "title": {
+   "translate": "vatra.skill.kozak.free_kozak"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.free_kozak.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.free_kozak.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "heavy_hand": {
+  "title": {
+   "translate": "vatra.skill.kozak.heavy_hand"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.heavy_hand.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.heavy_hand.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "quick_wrist": {
+  "title": {
+   "translate": "vatra.skill.kozak.quick_wrist"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.quick_wrist.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.quick_wrist.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "hearty": {
+  "title": {
+   "translate": "vatra.skill.kozak.hearty"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.hearty.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.hearty.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "light_step": {
+  "title": {
+   "translate": "vatra.skill.kozak.light_step"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.light_step.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.light_step.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "second_wind": {
+  "title": {
+   "translate": "vatra.skill.kozak.second_wind"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.second_wind.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.second_wind.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "epicfight:stamina_regen",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "oath_of_the_sich": {
+  "title": {
+   "translate": "vatra.skill.kozak.oath_of_the_sich"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.oath_of_the_sich.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.oath_of_the_sich.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:writable_book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.25,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "salo": {
+  "title": {
+   "translate": "vatra.skill.kozak.salo"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.salo.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.salo.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_porkchop"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:natural_regeneration",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "long_fight": {
+  "title": {
+   "translate": "vatra.skill.kozak.long_fight"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.long_fight.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.long_fight.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ghast_tear"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "epicfight:staminar",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "unbroken": {
+  "title": {
+   "translate": "vatra.skill.kozak.unbroken"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.unbroken.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.unbroken.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.unbroken"
+    }
+   }
+  ]
+ },
+ "strong_arm": {
+  "title": {
+   "translate": "vatra.skill.kozak.strong_arm"
+  },
+  "description": [
+   "",
+   {
+    "translate": "vatra.skill.kozak.strong_arm.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.strong_arm.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nether_star"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.25,
+  "cost": 6,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "sharp_edge": {
+  "title": {
+   "translate": "vatra.skill.kozak.sharp_edge"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.sabre",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sharp_edge.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sharp_edge.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.sharp_edge"
+    }
+   }
+  ]
+ },
+ "light_blade": {
+  "title": {
+   "translate": "vatra.skill.kozak.light_blade"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.sabre",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.light_blade.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.light_blade.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.light_blade"
+    }
+   }
+  ]
+ },
+ "open_cut": {
+  "title": {
+   "translate": "vatra.skill.kozak.open_cut"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.sabre",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.open_cut.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.open_cut.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:redstone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.open_cut"
+    }
+   }
+  ]
+ },
+ "fencer": {
+  "title": {
+   "translate": "vatra.skill.kozak.fencer"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.sabre",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.fencer.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.fencer.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.fencer"
+    }
+   }
+  ]
+ },
+ "nimble": {
+  "title": {
+   "translate": "vatra.skill.kozak.nimble"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.sabre",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.nimble.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.nimble.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.nimble"
+    }
+   }
+  ]
+ },
+ "parry": {
+  "title": {
+   "translate": "vatra.skill.kozak.parry"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.sabre",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.parry.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.parry.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_ingot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "epicfight skill add @s guard epicfight:parrying",
+     "lock_command": "epicfight skill remove @s guard epicfight:parrying"
+    }
+   }
+  ]
+ },
+ "sabre_dance": {
+  "title": {
+   "translate": "vatra.skill.kozak.sabre_dance"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.sabre",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sabre_dance.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sabre_dance.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.sabre_dance"
+    }
+   }
+  ]
+ },
+ "hopak": {
+  "title": {
+   "translate": "vatra.skill.kozak.hopak"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.sabre",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.hopak.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.hopak.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:slime_ball"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.hopak"
+    }
+   }
+  ]
+ },
+ "sabre_master": {
+  "title": {
+   "translate": "vatra.skill.kozak.sabre_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.sabre",
+    "color": "#ff8a3c"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sabre_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sabre_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.sabre_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "in_the_saddle": {
+  "title": {
+   "translate": "vatra.skill.kozak.in_the_saddle"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.rider",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.in_the_saddle.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.in_the_saddle.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:saddle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.in_the_saddle"
+    }
+   }
+  ]
+ },
+ "good_horse": {
+  "title": {
+   "translate": "vatra.skill.kozak.good_horse"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.rider",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.good_horse.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.good_horse.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_horse_armor"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.good_horse"
+    }
+   }
+  ]
+ },
+ "oats": {
+  "title": {
+   "translate": "vatra.skill.kozak.oats"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.rider",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.oats.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.oats.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.oats"
+    }
+   }
+  ]
+ },
+ "born_rider": {
+  "title": {
+   "translate": "vatra.skill.kozak.born_rider"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.rider",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.born_rider.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.born_rider.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lead"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.born_rider"
+    }
+   }
+  ]
+ },
+ "tight_reins": {
+  "title": {
+   "translate": "vatra.skill.kozak.tight_reins"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.rider",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.tight_reins.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.tight_reins.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.tight_reins"
+    }
+   }
+  ]
+ },
+ "over_the_fence": {
+  "title": {
+   "translate": "vatra.skill.kozak.over_the_fence"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.rider",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.over_the_fence.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.over_the_fence.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.over_the_fence"
+    }
+   }
+  ]
+ },
+ "full_gallop": {
+  "title": {
+   "translate": "vatra.skill.kozak.full_gallop"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.rider",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.full_gallop.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.full_gallop.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_horse_armor"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.full_gallop"
+    }
+   }
+  ]
+ },
+ "loyal_friend": {
+  "title": {
+   "translate": "vatra.skill.kozak.loyal_friend"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.rider",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.loyal_friend.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.loyal_friend.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.loyal_friend"
+    }
+   }
+  ]
+ },
+ "master_rider": {
+  "title": {
+   "translate": "vatra.skill.kozak.master_rider"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.rider",
+    "color": "#8fd45a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.master_rider.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.master_rider.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_horse_armor"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.master_rider"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "shield_wall": {
+  "title": {
+   "translate": "vatra.skill.kozak.shield_wall"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.shield",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.shield_wall.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.shield_wall.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_rondache"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.shield_wall"
+    }
+   }
+  ]
+ },
+ "arrow_catcher": {
+  "title": {
+   "translate": "vatra.skill.kozak.arrow_catcher"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.shield",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.arrow_catcher.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.arrow_catcher.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:arrow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.arrow_catcher"
+    }
+   }
+  ]
+ },
+ "firm_arm": {
+  "title": {
+   "translate": "vatra.skill.kozak.firm_arm"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.shield",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.firm_arm.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.firm_arm.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_nugget"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.firm_arm"
+    }
+   }
+  ]
+ },
+ "iron_skin": {
+  "title": {
+   "translate": "vatra.skill.kozak.iron_skin"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.shield",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.iron_skin.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.iron_skin.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.iron_skin"
+    }
+   }
+  ]
+ },
+ "broad_shoulders": {
+  "title": {
+   "translate": "vatra.skill.kozak.broad_shoulders"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.shield",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.broad_shoulders.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.broad_shoulders.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.broad_shoulders"
+    }
+   }
+  ]
+ },
+ "cover": {
+  "title": {
+   "translate": "vatra.skill.kozak.cover"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.shield",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.cover.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.cover.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_helmet"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.cover"
+    }
+   }
+  ]
+ },
+ "answer": {
+  "title": {
+   "translate": "vatra.skill.kozak.answer"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.shield",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.answer.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.answer.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:flint"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.answer"
+    }
+   }
+  ]
+ },
+ "living_wall": {
+  "title": {
+   "translate": "vatra.skill.kozak.living_wall"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.shield",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.living_wall.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.living_wall.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.living_wall"
+    }
+   }
+  ]
+ },
+ "shield_master": {
+  "title": {
+   "translate": "vatra.skill.kozak.shield_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.shield",
+    "color": "#7fd4ff"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.shield_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.shield_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.shield_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "sharp_point": {
+  "title": {
+   "translate": "vatra.skill.kozak.sharp_point"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.spear",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sharp_point.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sharp_point.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_pike"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.sharp_point"
+    }
+   }
+  ]
+ },
+ "keep_away": {
+  "title": {
+   "translate": "vatra.skill.kozak.keep_away"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.spear",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.keep_away.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.keep_away.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stick"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.keep_away"
+    }
+   }
+  ]
+ },
+ "long_shaft": {
+  "title": {
+   "translate": "vatra.skill.kozak.long_shaft"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.spear",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.long_shaft.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.long_shaft.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:pole"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.long_shaft"
+    }
+   }
+  ]
+ },
+ "spearman": {
+  "title": {
+   "translate": "vatra.skill.kozak.spearman"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.spear",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.spearman.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.spearman.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_ranseur"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.spearman"
+    }
+   }
+  ]
+ },
+ "running_start": {
+  "title": {
+   "translate": "vatra.skill.kozak.running_start"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.spear",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.running_start.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.running_start.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.running_start"
+    }
+   }
+  ]
+ },
+ "brace": {
+  "title": {
+   "translate": "vatra.skill.kozak.brace"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.spear",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.brace.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.brace.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_ahlspiess"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.brace"
+    }
+   }
+  ]
+ },
+ "first_strike": {
+  "title": {
+   "translate": "vatra.skill.kozak.first_strike"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.spear",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.first_strike.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.first_strike.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:trident"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.first_strike"
+    }
+   }
+  ]
+ },
+ "pinned": {
+  "title": {
+   "translate": "vatra.skill.kozak.pinned"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.spear",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.pinned.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.pinned.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_guisarme"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.pinned"
+    }
+   }
+  ]
+ },
+ "spear_master": {
+  "title": {
+   "translate": "vatra.skill.kozak.spear_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.spear",
+    "color": "#ffe27a"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.spear_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.spear_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "slavicarmory:steel_winged_rogatina"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.spear_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "big_swing": {
+  "title": {
+   "translate": "vatra.skill.kozak.big_swing"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.two_handed_sword",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.big_swing.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.big_swing.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_claymore"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.big_swing"
+    }
+   }
+  ]
+ },
+ "strong_grip": {
+  "title": {
+   "translate": "vatra.skill.kozak.strong_grip"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.two_handed_sword",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.strong_grip.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.strong_grip.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:hilt"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.strong_grip"
+    }
+   }
+  ]
+ },
+ "wide_arc": {
+  "title": {
+   "translate": "vatra.skill.kozak.wide_arc"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.two_handed_sword",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.wide_arc.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.wide_arc.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_flamebladedsword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.wide_arc"
+    }
+   }
+  ]
+ },
+ "weight_of_steel": {
+  "title": {
+   "translate": "vatra.skill.kozak.weight_of_steel"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.two_handed_sword",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.weight_of_steel.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.weight_of_steel.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:iron_zweihander"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.weight_of_steel"
+    }
+   }
+  ]
+ },
+ "through_armour": {
+  "title": {
+   "translate": "vatra.skill.kozak.through_armour"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.two_handed_sword",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.through_armour.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.through_armour.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:chainmail_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.through_armour"
+    }
+   }
+  ]
+ },
+ "firm_stance": {
+  "title": {
+   "translate": "vatra.skill.kozak.firm_stance"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.two_handed_sword",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.firm_stance.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.firm_stance.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:chainmail_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.firm_stance"
+    }
+   }
+  ]
+ },
+ "crusher": {
+  "title": {
+   "translate": "vatra.skill.kozak.crusher"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.two_handed_sword",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.crusher.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.crusher.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:anvil"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.crusher"
+    }
+   }
+  ]
+ },
+ "harvest": {
+  "title": {
+   "translate": "vatra.skill.kozak.harvest"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.two_handed_sword",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.harvest.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.harvest.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.harvest"
+    }
+   }
+  ]
+ },
+ "sword_master": {
+  "title": {
+   "translate": "vatra.skill.kozak.sword_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.two_handed_sword",
+    "color": "#e8e8e8"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sword_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.sword_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "magistuarmory:diamond_zweihander"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.sword_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "heavy_head": {
+  "title": {
+   "translate": "vatra.skill.kozak.heavy_head"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.axe_and_mace",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.heavy_head.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.heavy_head.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.heavy_head"
+    }
+   }
+  ]
+ },
+ "dent": {
+  "title": {
+   "translate": "vatra.skill.kozak.dent"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.axe_and_mace",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.dent.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.dent.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stone_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.dent"
+    }
+   }
+  ]
+ },
+ "splinters": {
+  "title": {
+   "translate": "vatra.skill.kozak.splinters"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.axe_and_mace",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.splinters.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.splinters.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.splinters"
+    }
+   }
+  ]
+ },
+ "woodcutters_swing": {
+  "title": {
+   "translate": "vatra.skill.kozak.woodcutters_swing"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.axe_and_mace",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.woodcutters_swing.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.woodcutters_swing.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "slavicarmory:steel_rus_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.woodcutters_swing"
+    }
+   }
+  ]
+ },
+ "battle_fever": {
+  "title": {
+   "translate": "vatra.skill.kozak.battle_fever"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.axe_and_mace",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.battle_fever.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.battle_fever.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.battle_fever"
+    }
+   }
+  ]
+ },
+ "blood_for_blood": {
+  "title": {
+   "translate": "vatra.skill.kozak.blood_for_blood"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.axe_and_mace",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.blood_for_blood.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.blood_for_blood.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:redstone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.blood_for_blood"
+    }
+   }
+  ]
+ },
+ "berserker": {
+  "title": {
+   "translate": "vatra.skill.kozak.berserker"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.axe_and_mace",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.berserker.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.berserker.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fire_charge"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.berserker"
+    }
+   }
+  ]
+ },
+ "cracked": {
+  "title": {
+   "translate": "vatra.skill.kozak.cracked"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.axe_and_mace",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.cracked.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.cracked.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.cracked"
+    }
+   }
+  ]
+ },
+ "bulava_master": {
+  "title": {
+   "translate": "vatra.skill.kozak.bulava_master"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.axe_and_mace",
+    "color": "#ff5a66"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.bulava_master.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.bulava_master.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "slavicarmory:steel_bardiche"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.bulava_master"
+    }
+   }
+  ],
+  "required_spent_points": 72
+ },
+ "amulet": {
+  "title": {
+   "translate": "vatra.skill.kozak.amulet"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.kharakternyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.amulet.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.amulet.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:magic_resistance",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_spent_points": 86
+ },
+ "wolf_eyes": {
+  "title": {
+   "translate": "vatra.skill.kozak.wolf_eyes"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.kharakternyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.wolf_eyes.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.wolf_eyes.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.wolf_eyes"
+    }
+   }
+  ]
+ },
+ "wolf_blood": {
+  "title": {
+   "translate": "vatra.skill.kozak.wolf_blood"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.kharakternyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.wolf_blood.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.wolf_blood.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.wolf_blood"
+    }
+   }
+  ]
+ },
+ "charmed": {
+  "title": {
+   "translate": "vatra.skill.kozak.charmed"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.kharakternyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.charmed.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.charmed.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 7,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:resistance",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "bullet_in_the_teeth": {
+  "title": {
+   "translate": "vatra.skill.kozak.bullet_in_the_teeth"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.kharakternyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.bullet_in_the_teeth.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.bullet_in_the_teeth.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_nugget"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.bullet_in_the_teeth"
+    }
+   }
+  ]
+ },
+ "old_charm": {
+  "title": {
+   "translate": "vatra.skill.kozak.old_charm"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.kharakternyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.old_charm.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.old_charm.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.old_charm"
+    }
+   }
+  ]
+ },
+ "howl": {
+  "title": {
+   "translate": "vatra.skill.kozak.howl"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.kharakternyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.howl.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.howl.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:goat_horn"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 9,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.howl"
+    }
+   }
+  ]
+ },
+ "not_dead_yet": {
+  "title": {
+   "translate": "vatra.skill.kozak.not_dead_yet"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.kharakternyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.not_dead_yet.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.not_dead_yet.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.0,
+  "cost": 11,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.not_dead_yet"
+    }
+   }
+  ]
+ },
+ "kharakternyk": {
+  "title": {
+   "translate": "vatra.skill.kozak.kharakternyk"
+  },
+  "description": [
+   {
+    "translate": "vatra.school.kozak.kharakternyk",
+    "color": "#3fc7b5"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.kharakternyk.uk",
+    "color": "gray"
+   },
+   "\n",
+   {
+    "translate": "vatra.skill.kozak.kharakternyk.text"
+   }
+  ],
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dragon_breath"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.4,
+  "cost": 14,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:resistance",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "vatra.skill.kozak.kharakternyk"
+    }
+   }
+  ]
+ }
+}

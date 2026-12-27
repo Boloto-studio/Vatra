@@ -309,7 +309,7 @@ element {
 
 element {
   interactable = true
-  source = ^^^%n%With a spell selected, press **CTRL + E** to cast the spell.%n%^^^
+  source = ^^^%n%With a spell selected, press **CTRL + F** to cast the spell.%n%^^^
   source_mode = direct
   shadow = true
   scale = 1.0

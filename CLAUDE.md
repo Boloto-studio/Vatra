@@ -255,6 +255,10 @@ Its two breeding settings do nothing (the code never reads them). Not tested yet
 (checks no event covers). In a running world: `reload`, then `ftbquests reload`. Test helper: `drafts/quest_test_probe.js`.
 FTB Quests, Library and Teams are "All Rights Reserved": check permission before a release. FTB Teams groups are separate from factions.
 
+## Music
+Vatra's song list is `resourcepacks/VatraMusic/ReactiveMusic.yaml`, its songs go in `music/` there (names without `.mp3`). Songs not in that
+folder come from Reactive Music itself, thanks to Vatra Colonies. Main menu: `Vatra-CampfirePiano`. Every song needs the owner's OK first.
+
 ## Bug reports (issue 28)
 - **Report a bug** in the pause menu opens `ReportScreen` in Vatra Colonies 1.21.0 (package `report`); FancyMenu opens it by class name, so don't rename it.
   After a crash the next main menu offers `CrashScreen`. Both clean names, addresses, chat and tokens out of logs (`LogCleaner`). The picture isn't cleaned.

@@ -11,6 +11,7 @@ entries:
     alwaysStop: true
     songs:
       - "Vatra-CampfirePiano"
+      - "Vatra-OpenChordsOfTheNight"
 
 
   - events: ["HOME"]

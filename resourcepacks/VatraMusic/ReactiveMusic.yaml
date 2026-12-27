@@ -10,9 +10,9 @@ entries:
     alwaysPlay: true
     alwaysStop: true
     songs:
-      - "Vatra-CampfirePiano"
-      - "Vatra-OpenChordsOfTheNight"
-      - "Vatra-Lullaby"
+      - "Vatra-ByTheFire"
+      - "Vatra-StarsOverTheCarpathians"
+      - "Vatra-TheDreamWalksBy"
 
 
   - events: ["HOME"]

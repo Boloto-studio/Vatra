@@ -257,7 +257,7 @@ FTB Quests, Library and Teams are "All Rights Reserved": check permission before
 
 ## Music
 Vatra's song list is `resourcepacks/VatraMusic/ReactiveMusic.yaml`, its songs go in `music/` there (names without `.mp3`). Songs not in that
-folder come from Reactive Music itself, thanks to Vatra Colonies. Main menu: `Vatra-CampfirePiano`, `Vatra-OpenChordsOfTheNight` (Suno). Every song needs the owner's OK first.
+folder come from Reactive Music itself, thanks to Vatra Colonies. Main menu: `Vatra-CampfirePiano`, `Vatra-OpenChordsOfTheNight` (Suno), `Vatra-Lullaby`. Every song needs the owner's OK first.
 
 ## Bug reports (issue 28)
 - **Report a bug** in the pause menu opens `ReportScreen` in Vatra Colonies 1.21.0 (package `report`); FancyMenu opens it by class name, so don't rename it.

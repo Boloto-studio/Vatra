@@ -8,4 +8,6 @@ showScreenHints = true
 	walkOff = true
 	#For testing, on the title screen: W walks off and comes back, L looks at itself, J plays what joining a world does without joining.
 	testKeys = false
+	#For testing the skin screen: "Yes" sends nothing and pretends that it worked.
+	skinUploadTest = false
 

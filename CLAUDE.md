@@ -226,9 +226,20 @@ Joining a world or server first plays a 3-second walk-off (any key or click skip
 `config/vatracolonies-client.toml`; `testKeys` adds W, L and J on the title screen. Camp, camera and lights: `menu_scene/campsite.json` in
 the mod, read again with F3+T. If something fails it logs once and the ordinary panorama returns.
 
+"Change skin" opens `SkinScreen` (FancyMenu's "open screen" action with the class name): drop a PNG or choose a file, the character tries it on, and only
+"Yes" on a second step sends it to Minecraft's own service with the player's session. **It changes the owner's real skin**, so always test with
+`skinUploadTest = true` in the same settings, which sends nothing. Picked skins are kept in `skins/` (not in Git).
+Character movement can be filmed and measured without the game: `~/Games/vatra-dev/drafts/menu/viewer/run.sh check`.
+
+## Jewellery
+Six rings and six necklaces for the Curios slots (2 rings, 1 necklace; never two of the same). Bonuses: Vatra Colonies `jewellery/`. Recipes and the chest
+chance (about 1 piece in 25 dungeon-like chests, none in villages): `kubejs/server_scripts/jewellery.js`.
+
 ## City raids
-- Faction connector 2.2.0, `Raids.java`: right-click a city on Xaero's map, "Raid". 1 minute of warning, then 10 minutes in which raiders can open doors and chests and fight; no breaking or placing. Numbers are
+- Faction connector 2.3.0, `Raids.java`: right-click a city on Xaero's map, "Raid". 1 minute of warning, then 10 minutes in which raiders can open doors and chests and fight; no breaking or placing. Numbers are
   in each world's `serverconfig/factionterritoryconnector-server.toml` under `[raids]`. Nothing is written into MineColonies' own permissions, so a crash can't leave a city open.
+- The owner's rules: one raider is enough, only enemy factions (a city whose owner has no faction can always be raided), at most half the citizens die. While nobody from the city is online it's safe,
+  unless all its members have been away for `offlineProtectionDays` (10 real days; 0 = never safe, -1 = always safe). `drafts/city-raids/seen.groovy` fakes when members were last online.
 - Outside raids, soldiers and other cities' guards can't hurt citizens, and machines and cannons can't damage cities. Test script: `drafts/city-raids/raid_probe.js`.
 - The tutorial world gives an endless "no world map" effect **on purpose** (the owner wants no map there), so never remove it from the tutorial. In a test copy: `effect clear @p xaeroworldmap:no_world_map`.
 

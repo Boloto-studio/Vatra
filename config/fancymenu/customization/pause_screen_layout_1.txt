@@ -431,7 +431,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 359ff517-536f-44b8-98f4-34f2f4d064b6-1789090245779
-  [executable_action_instance:cd2c4f80-eea8-440b-928d-686f541e6dc8-1789090364933][action_type:openlink] = https://docs.google.com/forms/d/e/1FAIpQLSfefEfOOSt8-cHONVSeohD5quQgBmyRIgMimbXf8uX6tERkJg/viewform?usp=publish-editor
+  [executable_action_instance:cd2c4f80-eea8-440b-928d-686f541e6dc8-1789090364933][action_type:opengui] = studio.boloto.vatracolonies.report.ReportScreen
   [executable_block:359ff517-536f-44b8-98f4-34f2f4d064b6-1789090245779][type:generic] = [executables:cd2c4f80-eea8-440b-928d-686f541e6dc8-1789090364933;]
   underline_label_on_hover = false
   transparent_background = false

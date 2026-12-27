@@ -254,3 +254,11 @@ Its two breeding settings do nothing (the code never reads them). Not tested yet
 `config/ftbquests/quests`, `global_packs/required_data/vatra_quests` (hidden advancements) and `kubejs/server_scripts/quests.js`
 (checks no event covers). In a running world: `reload`, then `ftbquests reload`. Test helper: `drafts/quest_test_probe.js`.
 FTB Quests, Library and Teams are "All Rights Reserved": check permission before a release. FTB Teams groups are separate from factions.
+
+## Bug reports (issue 28)
+- **Report a bug** in the pause menu opens `ReportScreen` in Vatra Colonies 1.21.0 (package `report`); FancyMenu opens it by class name, so don't rename it.
+  After a crash the next main menu offers `CrashScreen`. Both clean names, addresses, chat and tokens out of logs (`LogCleaner`). The picture isn't cleaned.
+- Reports go to `https://reports.boloto.studio/report` (setting `[bugReports] address`), a small service on node 3 that files them as issues in the private repo
+  `Boloto-studio/vatra-reports`; its code is in that repo's `mailbox/`. Real bugs are copied to the Vatra issues by hand.
+- Unsent reports wait in `vatra-reports/` and go out at the next start. To test the crash prompt: give `vatra-reports/last-look` a date older than the newest crash report.
+- The service's GitHub token runs out on 28 December 2027. `config/vatra-version.txt` is the version shown in reports: raise it with every release.

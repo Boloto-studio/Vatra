@@ -94,3 +94,4 @@ vatra_hints_seen.txt
 
 # Files the ForgeEndertech library writes by itself
 /config/forgeendertech/
+vatra-reports/

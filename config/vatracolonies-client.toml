@@ -11,3 +11,7 @@ showScreenHints = true
 	#For testing the skin screen: "Yes" sends nothing and pretends that it worked.
 	skinUploadTest = false
 
+[bugReports]
+	#Where the "Report a bug" screen sends reports. Empty: reports are only saved in the vatra-reports folder.
+	address = "https://reports.boloto.studio/report"
+

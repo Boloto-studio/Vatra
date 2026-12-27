@@ -1,0 +1,22 @@
+name: Bug
+description: Something in Vatra is broken
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Easiest way: press **Report a bug** in the game's pause menu. It adds the log and version for you. This list is public, so remove names and server addresses from anything you paste."
+  - type: textarea
+    id: what
+    attributes: {label: "What went wrong?"}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: "How can we make it happen again?", placeholder: "1. ...\n2. ..."}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Vatra version}
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes: {label: Log or crash report, description: "logs/latest.log, or the newest file in crash-reports"}

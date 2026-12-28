@@ -241,7 +241,7 @@ Six rings and six necklaces for the Curios slots (2 rings, 1 necklace; never two
 chance (about 1 piece in 25 dungeon-like chests, none in villages): `kubejs/server_scripts/jewellery.js`.
 
 ## City raids
-- City borders on the map: name, "City of <owner>", faction. They grow with the city and go when it's deleted or abandoned (connector 2.4.0; players and server need the same version).
+- City borders on the map: name, "City of <owner>", faction. They grow with the city and go when it's deleted or abandoned (connector 2.4.0; players and server need the same version). A Recruits claim holds up to 50 chunks and is besieged as one piece; 2.4.1 fills one before starting the next.
 - New worlds open without mod messages: Terralith's is emptied in `global_packs/required_data/vatra_fixes`, Distant Horizons' is `showGarbageCollectorWarning = false`.
 - Faction connector (since 2.3.0), `Raids.java`: right-click a city on Xaero's map, "Raid". 1 minute of warning, then 10 minutes in which raiders can open doors and chests and fight; no breaking or placing. Numbers are
   in each world's `serverconfig/factionterritoryconnector-server.toml` under `[raids]`. Nothing is written into MineColonies' own permissions, so a crash can't leave a city open.

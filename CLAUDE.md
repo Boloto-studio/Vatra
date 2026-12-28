@@ -289,7 +289,8 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
 - **HUD looks** (1.31.0): the title a player picked decides the decoration of HUD, minimap and hotbar (kozak, plastun, molfar, hutsul, maister); `/vatra_look PLAYERS LOOK|title` is for admins and
   stories. Art: `ui-kit/generated/hud_v5/themes.py` in the workspace. After updating Xaero's Minimap, check the ring sits on the map.
 - **Temperature:** ice or flames on the strip are the air, the filling face is the body's core. A test player who knows every skill never heats up: that is Hutsul's last skill.
-- **Citizens' movement** is ours, `[citizens] livelyMovement`; the owner wants Fresh Animations' quality instead. Its terms allow building on it in our own resource pack with credit, not shipping unedited files in it.
+- **Citizens' movement** (1.32.0) comes from Fresh Animations: Player Extension by FreshLX, read by Vatra Colonies from the unchanged `resourcepacks/FA+Player-v1.1.zip`. Keep that file, but never switch it on
+  in the resource packs (it would change real players, who belong to Epic Fight), never edit it, and credit FreshLX in the pack's credits. Off switch: `[citizens] livelyMovement`. To seat a citizen in a test: `SittingEntity.sitDown`.
 - **Crafting guide:** opens from the recipe book button in the inventory and at crafting tables, and as a whole book from the pause menu. JEI does the work behind it, its item list is hidden by default. Tabs at the right edge are the places an item can be made at.
   FTB's corner buttons in the inventory only show in creative mode.
 

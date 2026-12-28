@@ -69,5 +69,5 @@ showScreenHints = true
 
 [citizens]
 	#Livelier movement for the citizens of cities. Only changes how they look, and only for you.
-	livelyMovement = false
+	livelyMovement = true
 

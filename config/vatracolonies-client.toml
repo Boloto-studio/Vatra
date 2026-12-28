@@ -47,6 +47,9 @@ showScreenHints = true
 	#How far from the top the column of potion effects starts. The default leaves room for the minimap and the text under it. Counted at interface size 3, because the minimap keeps its size when the interface grows or shrinks.
 	#Range: 0 ~ 1000
 	effectsTop = 122
+	#Size of the portrait and its bars, and of the small ones under it, in percent of the interface. Rounded to the nearest size with even pixels: 75 is two thirds at interface size 3.
+	#Range: 25 ~ 200
+	panelSize = 75
 
 [menus]
 	#Vatra's own pause menu, with the character, the paths and buttons for the pack's screens. Off: the usual one.
@@ -57,4 +60,14 @@ showScreenHints = true
 	newMainMenu = true
 	#Set by "Bigger text" in the settings: menus are one size bigger than the player chose.
 	biggerText = false
+	#Vatra's own crafting guide: a book in the pause menu and beside the crafting grid. Needs JEI. Off: Minecraft's recipe book.
+	newCraftingGuide = true
+	#Whether the guide is open beside the crafting grid. The book button there changes it.
+	guideBesideGrid = true
+	#JEI's list of every item at the side of the screen.
+	itemWall = false
+
+[citizens]
+	#Livelier movement for the citizens of cities. Only changes how they look, and only for you.
+	livelyMovement = true
 

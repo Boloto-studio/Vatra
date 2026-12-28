@@ -1,0 +1,6 @@
+{
+  "cold_sweat.message.sleep.body.cold": "You can't sleep right now, you're freezing.",
+  "cold_sweat.message.sleep.body.hot": "You can't sleep right now, you're overheating.",
+  "cold_sweat.message.sleep.world.cold": "You can't sleep here, it's too cold. A fire nearby would help.",
+  "cold_sweat.message.sleep.world.hot": "You can't sleep here, it's too hot. Find somewhere cooler."
+}

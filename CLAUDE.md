@@ -286,6 +286,13 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
   exempts one). Trees over 32 logs take longer for players only. Don't raise Dynamic Trees' `maxTreeHardness`: foresters read it. Emptying village chests makes villagers and guards angry for a day or two.
 - **Maps** show no creatures: `display_radar` and `display_minimap_radar` are off in Xaero's profiles. The skull is the player's last death.
 
+- **HUD looks** (1.31.0): the title a player picked decides the decoration of HUD, minimap and hotbar (kozak, plastun, molfar, hutsul, maister); `/vatra_look PLAYERS LOOK|title` is for admins and
+  stories. Art: `ui-kit/generated/hud_v5/themes.py` in the workspace. After updating Xaero's Minimap, check the ring sits on the map.
+- **Temperature:** ice or flames on the strip are the air, the filling face is the body's core. A test player who knows every skill never heats up: that is Hutsul's last skill.
+- **Citizens' movement** is ours, `[citizens] livelyMovement`; Fresh Animations' terms don't allow using its files for them.
+- **Crafting guide:** opens from the recipe book button in the inventory and at crafting tables, and as a whole book from the pause menu. JEI does the work behind it, its item list is hidden by default.
+  FTB's corner buttons in the inventory only show in creative mode.
+
 ## Our own menus (28 December)
 Main menu, pause menu and settings are Vatra Colonies' own screens (1.28.0, package `menus`), not FancyMenu's. FancyMenu's layouts for them stay as the fallback: `[menus]` in
 `config/vatracolonies-client.toml` has a switch for each, read when the game starts. A menu that fails is logged once ("menu failed") and the old one is used until a restart.

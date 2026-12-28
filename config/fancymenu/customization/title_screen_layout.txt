@@ -670,7 +670,7 @@ element {
 
 element {
   button_element_executable_block_identifier = a15f8d06-0f04-4656-a9a1-d08b68729c07-1728439245884
-  [executable_action_instance:323a3739-0874-44eb-9696-1514d4b8e85f-1728453398718][action_type:openlink] = https://echoes.gay
+  [executable_action_instance:323a3739-0874-44eb-9696-1514d4b8e85f-1728453398718][action_type:openlink] = https://vatra.boloto.studio
   [executable_block:a15f8d06-0f04-4656-a9a1-d08b68729c07-1728439245884][type:generic] = [executables:323a3739-0874-44eb-9696-1514d4b8e85f-1728453398718;]
   underline_label_on_hover = false
   transparent_background = false
@@ -2428,3 +2428,30 @@ vanilla_button {
   is_hidden = true
 }
 
+element {
+  source = [source:local]/config/fancymenu/assets/logo_wide.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  element_type = image
+  instance_identifier = 3b0d6c1e-5a5b-4b0a-9d7e-7f0c5e1a2b27-1798412400000
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  sticky_anchor = false
+  anchor_point = mid-left
+  x = 29
+  y = -118
+  width = 218
+  height = 44
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 3b0d6c1e-5a5b-4b0a-9d7e-7f0c5e1a2b27-1798412400001
+  [loading_requirement_container_meta:3b0d6c1e-5a5b-4b0a-9d7e-7f0c5e1a2b27-1798412400001] = [groups:][instances:]
+}

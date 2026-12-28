@@ -231,6 +231,11 @@ the mod, read again with F3+T. If something fails it logs once and the ordinary 
 `skinUploadTest = true` in the same settings, which sends nothing. Picked skins are kept in `skins/` (not in Git).
 Character movement can be filmed and measured without the game: `~/Games/vatra-dev/drafts/menu/viewer/run.sh check`.
 
+## Logo
+The owner's round logo and the wide one (campfire, name, campfire) are cut by `~/Games/vatra-dev/drafts/logo/make.py`. Used in: `config/fancymenu/assets/` (`logo_transparent.png` for the intro,
+`logo_wide.png` for the main menu, `window_icon_*.png`) and Vatra Colonies `textures/gui/loading_logo.png`, drawn over Forge's start-up screen by `menu/LoadingLogo.java`. The first 15 seconds are
+still Forge's own screen, black because of `darkMojangStudiosBackground:true` in the options.
+
 ## Jewellery
 Six rings and six necklaces for the Curios slots (2 rings, 1 necklace; never two of the same). Bonuses: Vatra Colonies `jewellery/`. Recipes and the chest
 chance (about 1 piece in 25 dungeon-like chests, none in villages): `kubejs/server_scripts/jewellery.js`.

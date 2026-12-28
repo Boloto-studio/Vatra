@@ -213,7 +213,7 @@ element {
 
 element {
   button_element_executable_block_identifier = a15f8d06-0f04-4656-a9a1-d08b68729c07-1728439245884
-  [executable_action_instance:323a3739-0874-44eb-9696-1514d4b8e85f-1728453398718][action_type:openlink] = https://echoes.gay
+  [executable_action_instance:323a3739-0874-44eb-9696-1514d4b8e85f-1728453398718][action_type:openlink] = https://vatra.boloto.studio
   [executable_block:a15f8d06-0f04-4656-a9a1-d08b68729c07-1728439245884][type:generic] = [executables:323a3739-0874-44eb-9696-1514d4b8e85f-1728453398718;]
   restartbackgroundanimations = true
   loopbackgroundanimations = true

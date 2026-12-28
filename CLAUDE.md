@@ -241,7 +241,9 @@ Six rings and six necklaces for the Curios slots (2 rings, 1 necklace; never two
 chance (about 1 piece in 25 dungeon-like chests, none in villages): `kubejs/server_scripts/jewellery.js`.
 
 ## City raids
-- Faction connector 2.3.0, `Raids.java`: right-click a city on Xaero's map, "Raid". 1 minute of warning, then 10 minutes in which raiders can open doors and chests and fight; no breaking or placing. Numbers are
+- City borders on the map: name, "City of <owner>", faction. They grow with the city and go when it's deleted or abandoned (connector 2.4.0; players and server need the same version).
+- New worlds open without mod messages: Terralith's is emptied in `global_packs/required_data/vatra_fixes`, Distant Horizons' is `showGarbageCollectorWarning = false`.
+- Faction connector (since 2.3.0), `Raids.java`: right-click a city on Xaero's map, "Raid". 1 minute of warning, then 10 minutes in which raiders can open doors and chests and fight; no breaking or placing. Numbers are
   in each world's `serverconfig/factionterritoryconnector-server.toml` under `[raids]`. Nothing is written into MineColonies' own permissions, so a crash can't leave a city open.
 - The owner's rules: one raider is enough, only enemy factions (a city whose owner has no faction can always be raided), at most half the citizens die. While nobody from the city is online it's safe,
   unless all its members have been away for `offlineProtectionDays` (10 real days; 0 = never safe, -1 = always safe). `drafts/city-raids/seen.groovy` fakes when members were last online.

@@ -1,0 +1,19 @@
+
+[stamina]
+	#How many seconds a player with normal stamina can sprint without a break. More stamina lasts longer. 0 = sprinting is free.
+	#Range: 0 ~ 3600
+	sprintSeconds = 60
+	#After running out: the share of full stamina needed before sprinting again.
+	#Range: 0.0 ~ 1.0
+	sprintAgainAt = 0.5
+	#How long after sprinting stamina starts to come back, in seconds.
+	#Range: 0.0 ~ 60.0
+	restSeconds = 3.0
+	#Stamina for one jump, as a share of a normal player's full stamina. A tired player can still jump. 0 = free.
+	#Range: 0.0 ~ 1.0
+	jumpCost = 0.05
+
+[axes]
+	#Axes that chop wood only hurt creatures in battle mode.
+	onlyInBattleMode = true
+

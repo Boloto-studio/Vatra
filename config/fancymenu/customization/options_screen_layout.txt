@@ -37,35 +37,6 @@ scroll_list_customization {
   repeat_scroll_list_footer_texture = false
 }
 
-element {
-  button_element_executable_block_identifier = 7f116f0b-9e16-411d-9695-3227249c705d-1728427053607
-  [executable_action_instance:7b734d3d-2fa3-49d0-ab18-2deca9ff72c0-1728427174254][action_type:opengui] = net.spellcraftgaming.rpghud.gui.GuiSettingsMod
-  [executable_block:7f116f0b-9e16-411d-9695-3227249c705d-1728427053607][type:generic] = [executables:7b734d3d-2fa3-49d0-ab18-2deca9ff72c0-1728427174254;]
-  restartbackgroundanimations = true
-  loopbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  description = Open this in game to see your changes
-  label = UI Settings...
-  navigatable = true
-  element_type = custom_button
-  instance_identifier = 8e2ec6c0-e286-432b-8236-85b548488881-1728427053607
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in = false
-  fade_in_speed = 1.0
-  anchor_point = mid-centered
-  x = -155
-  y = -102
-  width = 150
-  height = 20
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = 32145dbc-58f3-454c-9902-f726119b2645-1728427053607
-  [loading_requirement_container_meta:32145dbc-58f3-454c-9902-f726119b2645-1728427053607] = [groups:][instances:]
-}
 
 element {
   button_element_executable_block_identifier = f1a98861-beff-4481-b38e-fcf920f049fc-1728458510671

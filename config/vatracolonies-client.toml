@@ -15,3 +15,34 @@ showScreenHints = true
 	#Where the "Report a bug" screen sends reports. Empty: reports are only saved in the vatra-reports folder.
 	address = "https://reports.boloto.studio/report"
 
+[camera]
+	#In third person the mouse turns the camera around the character, who turns where they walk.
+	freeCamera = true
+	#How fast the character turns where they walk, in percent of the way per tick.
+	#Range: 10 ~ 100
+	turnSpeed = 50
+	#How long the character keeps facing where the camera looks after an attack, a block or a click, in ticks (20 = one second).
+	#Range: 5 ~ 200
+	faceTicks = 40
+	#How far a standing character looks along with the camera, in degrees.
+	#Range: 0 ~ 90
+	followYaw = 45
+	#The camera slides between first and third person instead of jumping.
+	smoothViewChange = true
+	#The view key only switches between first and third person. With a camera that goes all the way round, the front view isn't needed.
+	skipFrontView = true
+
+[fighting]
+	#Battle mode turns on when a weapon is in the hand and off for anything else. Axes never turn it on.
+	#Items in Epic Fight's battle_autoswitch_items count as weapons too. Its mining_autoswitch_items is not used while this is on.
+	autoBattleMode = true
+
+[hud]
+	#Vatra's own health, stamina, mana and hunger display. Off: Minecraft's and the other mods' own pieces.
+	newHud = true
+	#No shaking, flickering, pulsing or red flash around the screen.
+	lessMotion = false
+	#How far from the top the column of potion effects starts. The default leaves room for the minimap and the text under it. Counted at interface size 3, because the minimap keeps its size when the interface grows or shrinks.
+	#Range: 0 ~ 1000
+	effectsTop = 122
+

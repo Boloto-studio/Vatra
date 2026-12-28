@@ -273,3 +273,13 @@ folder come from Reactive Music itself, thanks to Vatra Colonies. Main menu: `Va
   `Boloto-studio/vatra-reports`; its code is in that repo's `mailbox/`. Real bugs are copied to the Vatra issues by hand.
 - Unsent reports wait in `vatra-reports/` and go out at the next start. To test the crash prompt: give `vatra-reports/last-look` a date older than the newest crash report.
 - The service's GitHub token runs out on 28 December 2027. `config/vatra-version.txt` is the version shown in reports: raise it with every release.
+
+## Player HUD, fighting and world rules (28 December)
+All in `vatracolonies` 1.27.0, details in its README. RPG-HUD is gone from the pack.
+- **HUD:** our own (package `hud`), off switch `[hud] newHud` in `config/vatracolonies-client.toml`.
+- **Battle mode** follows the held item; axes that chop only hurt creatures after R. **Stamina:** a minute of sprinting, 5% per jump: `config/vatracolonies-common.toml`,
+  which players and server need in the same version.
+- **Raiders and recruits:** Epic Fight moves and whole skins. After updating Epic Fight, Recruits or MineColonies, look at a barbarian, a pirate and a recruit.
+- **Spawners, big trees, village chests:** each world's `serverconfig/vatracolonies-server.toml`. A spawner makes 24 to 40 creatures whatever the light, then burns out (`{VatraEndless:1b}`
+  exempts one). Trees over 32 logs take longer for players only. Don't raise Dynamic Trees' `maxTreeHardness`: foresters read it. Emptying village chests makes villagers and guards angry for a day or two.
+- **Maps** show no creatures: `display_radar` and `display_minimap_radar` are off in Xaero's profiles. The skull is the player's last death.

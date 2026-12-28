@@ -24,4 +24,16 @@ ServerEvents.recipes(e => {
         C: "cataclysm:stone_tiles",
         D: "minecraft:iron_bars"
     })
+
+    // The mod's own recipe needs a mithril ingot, which doesn't exist in this version.
+    e.remove({id:"irons_spellbooks:curios/concentration_amulet"})
+    e.shaped("irons_spellbooks:concentration_amulet", [
+        " S ",
+        "SXS",
+        " M "
+    ], {
+        S: "minecraft:chain",
+        X: "irons_spellbooks:arcane_salvage",
+        M: "irons_spellbooks:arcane_ingot"
+    }).id("vatra:concentration_amulet")
 })

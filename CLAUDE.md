@@ -289,8 +289,8 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
 - **HUD looks** (1.31.0): the title a player picked decides the decoration of HUD, minimap and hotbar (kozak, plastun, molfar, hutsul, maister); `/vatra_look PLAYERS LOOK|title` is for admins and
   stories. Art: `ui-kit/generated/hud_v5/themes.py` in the workspace. After updating Xaero's Minimap, check the ring sits on the map.
 - **Temperature:** ice or flames on the strip are the air, the filling face is the body's core. A test player who knows every skill never heats up: that is Hutsul's last skill.
-- **Citizens' movement** is ours, `[citizens] livelyMovement`; Fresh Animations' terms don't allow using its files for them.
-- **Crafting guide:** opens from the recipe book button in the inventory and at crafting tables, and as a whole book from the pause menu. JEI does the work behind it, its item list is hidden by default.
+- **Citizens' movement** is ours, `[citizens] livelyMovement`; the owner wants Fresh Animations' quality instead. Its terms allow building on it in our own resource pack with credit, not shipping unedited files in it.
+- **Crafting guide:** opens from the recipe book button in the inventory and at crafting tables, and as a whole book from the pause menu. JEI does the work behind it, its item list is hidden by default. Tabs at the right edge are the places an item can be made at.
   FTB's corner buttons in the inventory only show in creative mode.
 
 ## Our own menus (28 December)

@@ -303,7 +303,9 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
 ## Our own menus (28 December)
 Main menu, pause menu and settings are Vatra Colonies' own screens (1.28.0, package `menus`), not FancyMenu's. FancyMenu's layouts for them stay as the fallback: `[menus]` in
 `config/vatracolonies-client.toml` has a switch for each, read when the game starts. A menu that fails is logged once ("menu failed") and the old one is used until a restart.
-- The Singleplayer page (New Game, Load Game) is still FancyMenu's. "All of Minecraft's settings" at the bottom of Interface opens the old options.
+- Worlds, New game and the quest journal are ours too (1.33.0: `newWorlds`, `newJournal`). The journal (P) shows the Custom NPCs story quests and the FTB first steps in one book; in FTB's editing mode its own window opens.
+  After updating FTB Quests or Custom NPCs, open the journal and take a reward. Story in New game is switched off until the story ships.
+- "All of Minecraft's settings" at the bottom of Interface opens the old options.
 - Settings reach into Oculus, Distant Horizons, Xaero's Minimap, JEI and the voice chat (`OtherMods.java`): after updating one of them, try its rows. The log says `Could not use` when one broke.
 - Titles are picked under the name in the pause menu and decide the pose. Forest Keeper and Master Engineer come from learning every skill of Hutsul or Maister.
 - FancyMenu's editing bar is off (`show_customization_overlay`); Ctrl+Alt+C shows it.

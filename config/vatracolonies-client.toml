@@ -66,6 +66,10 @@ showScreenHints = true
 	guideBesideGrid = true
 	#JEI's list of every item at the side of the screen.
 	itemWall = false
+	#Vatra's own list of worlds and its New game page. Off: the usual ones.
+	newWorlds = true
+	#One journal for the story's quests and the first steps. Off: the quest mods' own windows. Whoever edits quests gets those anyway.
+	newJournal = true
 
 [citizens]
 	#Livelier movement for the citizens of cities. Only changes how they look, and only for you.

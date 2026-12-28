@@ -3,6 +3,8 @@ const QuestSkills = Java.loadClass('net.puffish.skillsmod.api.SkillsAPI')
 const QuestWaystones = Java.loadClass('net.blay09.mods.waystones.core.PlayerWaystoneManager')
 const QuestRecruits = Java.loadClass('com.talhanation.recruits.RecruitEvents')
 const QuestFactions = Java.loadClass('com.talhanation.recruits.FactionEvents')
+const QuestCities = Java.loadClass('com.minecolonies.api.colony.IColonyManager')
+const QuestBooks = Java.loadClass('studio.boloto.vatracolonies.books.SkillBooks')
 const QuestClaims = Java.loadClass('com.talhanation.recruits.ClaimEvents')
 const BEFORE_A_SCHOOL = ['gifted', 'strong_word', 'quick_tongue', 'deep_well', 'short_rest', 'morning_dew', 'initiation', 'living_water', 'sharp_mind', 'echo', 'word_of_power']
 
@@ -17,7 +19,13 @@ const QUEST_CHECKS = {
         return crates >= 3
     },
     something_learned: player => QuestSkills.streamCategories().anyMatch(tree => tree.getSpentPoints(player) > 0),
-    well_read: player => player.persistentData.getCompound('PlayerPersisted').getString('vatra.books_read') != '',
+    // the build tool doesn't tell the game that a hut was placed, so ask MineColonies whether the player's city has one
+    town_hall: player => {
+        let mine = String(player.uuid)
+        return QuestCities.getInstance().getColonies(player.level).stream().anyMatch(city => String(city.getPermissions().getOwner()) == mine && city.getBuildingManager().hasTownHall())
+    },
+    // not player.persistentData: that is KubeJS's own store, our mod writes to the player's Forge data
+    well_read: player => !QuestBooks.read(player).isEmpty(),
     chosen_school: player => {
         let molfar = QuestSkills.getCategory('vatra:molfar')
         return molfar.isPresent() && molfar.get().streamUnlockedSkills(player).anyMatch(skill => !BEFORE_A_SCHOOL.includes(String(skill.getId())))

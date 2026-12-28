@@ -275,7 +275,7 @@ folder come from Reactive Music itself, thanks to Vatra Colonies. Main menu: `Va
 - The service's GitHub token runs out on 28 December 2027. `config/vatra-version.txt` is the version shown in reports: raise it with every release.
 
 ## Player HUD, fighting and world rules (28 December)
-All in `vatracolonies` 1.27.0, details in its README. RPG-HUD is gone from the pack.
+All in `vatracolonies` 1.27.1, details in its README. RPG-HUD is gone from the pack.
 - **HUD:** our own (package `hud`), off switch `[hud] newHud` in `config/vatracolonies-client.toml`.
 - **Battle mode** follows the held item; axes that chop only hurt creatures after R. **Stamina:** a minute of sprinting, 5% per jump: `config/vatracolonies-common.toml`,
   which players and server need in the same version.

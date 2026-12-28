@@ -71,6 +71,9 @@ else
   fail "No new latest.log was written"
 fi
 
+credit=$(cd "$DEV/.." && python3 tools/credits.py --check 2>&1) || fail "Something has no credit yet (run tools/credits.py):
+$credit"
+
 echo; echo "== Smoke test: $state after ${took}s, $errors ERROR line(s) in total"
 if [ "$keep" = 0 ]; then "$DEV/stop.sh"; fi
 if [ ${#fails[@]} -eq 0 ]; then echo "PASS"; exit 0; fi

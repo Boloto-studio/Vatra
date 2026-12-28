@@ -1,0 +1,1215 @@
+{
+ "intro": "# Credits\n\nVatra is made by [Boloto Studio](https://boloto.studio). It stands on the work of everyone below. Thank you.\n\nThis file is written by `tools/credits.py`. Don't edit it by hand: change `tools/credits.json` and run the script again.",
+ "by_hand": [
+  {
+   "title": "Music",
+   "text": "Many songs come with Reactive Music, which thanks these artists:",
+   "entries": [
+    {
+     "name": "Vindsvept",
+     "by": "",
+     "url": "https://www.youtube.com/channel/UCfSUheoljDlGDjerRylO4Nw"
+    },
+    {
+     "name": "Adrian von Ziegler",
+     "by": "",
+     "url": "https://www.youtube.com/user/AdrianvonZiegler"
+    },
+    {
+     "name": "Mufaya",
+     "by": "",
+     "url": "https://www.youtube.com/channel/UCs2LV0ZL1u8AhimGxEqpc4Q"
+    },
+    {
+     "name": "The Dream Walks By",
+     "by": "",
+     "note": "A Ukrainian folk lullaby, \"Ой ходить сон коло вікон\", in our own arrangement"
+    }
+   ]
+  },
+  {
+   "title": "Character skins",
+   "text": "From The Skindex, worn by characters in the story:",
+   "entries": [
+    {
+     "name": "Cultist",
+     "by": "Jonkkusa",
+     "url": "https://www.minecraftskins.com/skin/22429869/cultist/",
+     "covers": [
+      "customnpcs/assets/jahovas/textures/2024_03_26_cultist-22429869.png"
+     ]
+    },
+    {
+     "name": "Cultist",
+     "by": "musup",
+     "url": "https://www.minecraftskins.com/skin/22483480/cultist/",
+     "covers": [
+      "customnpcs/assets/jahovas/textures/2024_04_19_cultist-22483480.png"
+     ]
+    },
+    {
+     "name": "Cultist Lucky",
+     "by": "LuckyCharmz7651",
+     "url": "https://www.minecraftskins.com/skin/22567023/cultist-lucky/",
+     "covers": [
+      "customnpcs/assets/jahovas/textures/2024_05_29_cultist-lucky-22567023.png"
+     ]
+    },
+    {
+     "name": "Raider",
+     "by": "ARPLKemba",
+     "url": "https://www.minecraftskins.com/skin/22612315/raider/",
+     "covers": [
+      "customnpcs/assets/bandit/textures/2024_06_16_raider-22612315.png",
+      "customnpcs/assets/taken/textures/2024_06_16_raider-22612315.png"
+     ]
+    },
+    {
+     "name": "Raider",
+     "by": "ARPLKemba",
+     "url": "https://www.minecraftskins.com/skin/22612359/raider/",
+     "covers": [
+      "customnpcs/assets/bandit/textures/2024_06_16_raider-22612359.png",
+      "customnpcs/assets/taken/textures/2024_06_16_raider-22612359.png"
+     ]
+    },
+    {
+     "name": "Viking Raider",
+     "by": "Carambo",
+     "url": "https://www.minecraftskins.com/skin/22688616/viking-raider/",
+     "covers": [
+      "customnpcs/assets/bandit/textures/2024_07_12_viking-raider-22688616.png",
+      "customnpcs/assets/taken/textures/2024_07_12_viking-raider-22688616.png"
+     ]
+    },
+    {
+     "name": "Medieval Forest Guard",
+     "by": "Sssimon1041",
+     "url": "https://www.minecraftskins.com/skin/22763454/medieval-forest-guard/",
+     "covers": [
+      "customnpcs/assets/poles/textures/2024_09_12_medieval-forest-guard-22763454.png"
+     ]
+    },
+    {
+     "name": "Medieval",
+     "by": "davidlo472",
+     "url": "https://www.minecraftskins.com/skin/22765106/medieval/",
+     "covers": [
+      "customnpcs/assets/poles/textures/2024_09_13_medieval-22765106.png"
+     ]
+    },
+    {
+     "name": "Nameless Hero edit",
+     "by": "Ansatif",
+     "url": "https://www.minecraftskins.com/skin/22772578/nameless-hero-edit/",
+     "covers": [
+      "customnpcs/assets/poles/textures/2024_09_17_nameless-hero-edit-22772578.png"
+     ]
+    },
+    {
+     "name": "A Medieval Villager",
+     "by": "shadowwolf1223",
+     "url": "https://www.minecraftskins.com/skin/22782955/-a-medieval-villager-/",
+     "covers": [
+      "customnpcs/assets/poles/textures/2024_09_23_-a-medieval-villager--22782955.png"
+     ]
+    },
+    {
+     "name": "Simple Gown",
+     "by": "Trainae",
+     "url": "https://www.minecraftskins.com/skin/22796548/simple-gown/",
+     "covers": [
+      "customnpcs/assets/poles/textures/2024_10_01_simple-gown-22796548.png"
+     ]
+    },
+    {
+     "name": "Medieval 3",
+     "by": "amayajane620",
+     "url": "https://www.minecraftskins.com/skin/22797683/medieval-3/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_01_medieval-3-22797683.png"
+     ]
+    },
+    {
+     "name": "My Medieval Outfit",
+     "by": "RougeAsh",
+     "url": "https://www.minecraftskins.com/skin/22800428/my-medieval-outfit/",
+     "covers": [
+      "customnpcs/assets/poles/textures/2024_10_03_my-medieval-outfit-22800428.png"
+     ]
+    },
+    {
+     "name": "Feradir",
+     "by": "FriendlySoulthief",
+     "url": "https://www.minecraftskins.com/skin/22801074/feradir/",
+     "covers": [
+      "customnpcs/assets/poles/textures/2024_10_03_feradir-22801074.png"
+     ]
+    },
+    {
+     "name": "Keith",
+     "by": "starryvi",
+     "url": "https://www.minecraftskins.com/skin/22801455/keith/",
+     "covers": [
+      "customnpcs/assets/poles/textures/2024_10_04_keith-22801455.png"
+     ]
+    },
+    {
+     "name": "The Blacksmith",
+     "by": "emerald789",
+     "url": "https://www.minecraftskins.com/skin/22801520/the-blacksmith/",
+     "covers": [
+      "customnpcs/assets/poles/textures/2024_10_04_the-blacksmith-22801520.png"
+     ]
+    },
+    {
+     "name": "Other Blacksmith",
+     "by": "emerald789",
+     "url": "https://www.minecraftskins.com/skin/22802085/other-blacksmith/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_04_other-blacksmith-22802085.png"
+     ]
+    },
+    {
+     "name": "Tavern Cow Girl",
+     "by": "RedCreeper1005 (base by alibear321)",
+     "url": "https://www.minecraftskins.com/skin/22807871/tavern-cow-girl/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_07_tavern-cow-girl-22807871.png"
+     ]
+    },
+    {
+     "name": "Medieval Blacksmith",
+     "by": "LidonLaren",
+     "url": "https://www.minecraftskins.com/skin/22816441/medieval-blacksmith/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_12_medieval-blacksmith-22816441.png"
+     ]
+    },
+    {
+     "name": "Village Man",
+     "by": "GrungeOwl14",
+     "url": "https://www.minecraftskins.com/skin/22817710/village-man/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_13_village-man-22817710.png"
+     ]
+    },
+    {
+     "name": "Village Man 2",
+     "by": "GrungeOwl14",
+     "url": "https://www.minecraftskins.com/skin/22817785/village-man-2/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_13_village-man-2-22817785.png"
+     ]
+    },
+    {
+     "name": "Medieval Ryan skin",
+     "by": "Ryanlol237",
+     "url": "https://www.minecraftskins.com/skin/22818068/medieval-ryan-skin/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_13_medieval-ryan-skin-22818068.png"
+     ]
+    },
+    {
+     "name": "Traveler",
+     "by": "WizardDude0011",
+     "url": "https://www.minecraftskins.com/skin/22819712/traveler/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_13_traveler-22819712.png"
+     ]
+    },
+    {
+     "name": "Medieval Skin",
+     "by": "HunterPeterson",
+     "url": "https://www.minecraftskins.com/skin/22823162/medieval-skin/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_15_medieval-skin-22823162.png"
+     ]
+    },
+    {
+     "name": "BJORN",
+     "by": "Mipmipmip",
+     "url": "https://www.minecraftskins.com/skin/22823232/bjorn/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_15_bjorn-22823232.png"
+     ]
+    },
+    {
+     "name": "Sir John Robessart",
+     "by": "juggernuts971",
+     "url": "https://www.minecraftskins.com/skin/22823531/sir-john-robessart/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_16_sir-john-robessart-22823531.png"
+     ]
+    },
+    {
+     "name": "Medieval Peasent",
+     "by": "Mill3r",
+     "url": "https://www.minecraftskins.com/skin/22823533/medieval-peasent/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_16_medieval-peasent-22823533.png"
+     ]
+    },
+    {
+     "name": "Medieval explorer outfit",
+     "by": "DeluxThePlanet",
+     "url": "https://www.minecraftskins.com/skin/22824561/medieval-explorer-outfit/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_16_medieval-explorer-outfit-22824561.png"
+     ]
+    },
+    {
+     "name": "Medieval victoriana",
+     "by": "Mackax",
+     "url": "https://www.minecraftskins.com/skin/22826102/medieval-victoriana/",
+     "covers": [
+      "customnpcs/assets/villagers/textures/2024_10_17_medieval-victoriana-22826102.png"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What our own work builds on",
+   "entries": [
+    {
+     "name": "Citizens' movement",
+     "by": "FreshLX",
+     "url": "https://modrinth.com/resourcepack/fa-player-extension",
+     "note": "Fresh Animations: Player Extension, read by Vatra Colonies"
+    },
+    {
+     "name": "Immersive Interfaces",
+     "by": "Shrimpsnail",
+     "url": "https://modrinth.com/resourcepack/shrimps-immersive-interfaces",
+     "note": "The look Vatra's own menus were modelled on"
+    },
+    {
+     "name": "Kurale",
+     "by": "Eduardo Tunni",
+     "licence": "SIL Open Font License 1.1",
+     "url": "https://fonts.google.com/specimen/Kurale",
+     "note": "The font on the loading screens"
+    },
+    {
+     "name": "Pine log ends",
+     "by": "the Biomes O' Plenty team",
+     "note": "Two textures made larger for thick trees"
+    }
+   ]
+  },
+  {
+   "title": "Made with",
+   "text": "Tools that made some of our pictures and sounds:",
+   "entries": [
+    {
+     "name": "ElevenLabs and Suno",
+     "by": "ElevenLabs and Suno",
+     "note": "Our own songs were generated with them"
+    },
+    {
+     "name": "Gemini",
+     "by": "Google",
+     "note": "Drafts for some interface art"
+    }
+   ]
+  }
+ ],
+ "ours": [
+  "kubejs/",
+  "global_packs/required_resources/vatra_ui/",
+  "global_packs/required_data/vatra_seasonal_crops/",
+  "global_packs/required_resources/vatra_fixes/",
+  "resourcepacks/VatraMusic/",
+  "config/fancymenu/assets/logo",
+  "config/fancymenu/assets/window_icon",
+  "config/fancymenu/assets/tutorial_assets/",
+  "config/fancymenu/assets/222222.png",
+  "config/fancymenu/assets/292d27.png"
+ ],
+ "open": [
+  {
+   "what": "Skin \"The Adventurer\" (Skindex 22806625): deleted there, artist unknown",
+   "covers": [
+    "customnpcs/assets/villagers/textures/2024_10_06_the-adventurer-22806625.png"
+   ]
+  },
+  {
+   "what": "Older sounds and pictures: origin still to be confirmed",
+   "covers": [
+    "config/fancymenu/assets/intro_spalsh.ogg",
+    "config/fancymenu/assets/jumpscares/",
+    "customnpcs/assets/bandit/sounds/",
+    "customnpcs/assets/councils_counsel/sounds/",
+    "customnpcs/assets/intermeeting/sounds/",
+    "customnpcs/assets/intro/sounds/",
+    "customnpcs/assets/jahovas/sounds/",
+    "customnpcs/assets/lost_in_the_in_between/sounds/",
+    "customnpcs/assets/misc/sounds/",
+    "customnpcs/assets/poles/sounds/",
+    "customnpcs/assets/shadows_in_the_archives/sounds/",
+    "customnpcs/assets/shaken_by_the_chains/sounds/",
+    "customnpcs/assets/taken/sounds/",
+    "customnpcs/assets/villagers/sounds/"
+   ]
+  },
+  {
+   "what": "Tutorial data pack \"Epic Fight x Iron's Spells 'n Spellbooks\": author unknown",
+   "covers": [
+    "saves/Tutorial/datapacks/epicfightironsspellbookscompat"
+   ]
+  }
+ ],
+ "files": {
+  "adlods-build": {
+   "name": "Large Ore Deposits",
+   "by": "EnderLanky",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/large-ore-deposits"
+  },
+  "ai-improvements": {
+   "name": "AI Improvements: Performance Tuning",
+   "by": "BuiltBrokenModding",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/ai-improvements"
+  },
+  "alexsdelight": {
+   "name": "Alex's Delight",
+   "by": "NCP Bails",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/alexs-delight"
+  },
+  "alexsmobs": {
+   "name": "Alex's Mobs",
+   "by": "Alexthe668, Carro1001, Paint_Ninja",
+   "licence": "GNU LESSER GENERAL PUBLIC LICENSE",
+   "url": "https://modrinth.com/mod/alexs-mobs"
+  },
+  "alltheleaks-beta-forge": {
+   "name": "All The Leaks",
+   "by": "Uncandango",
+   "licence": "MIT",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/alltheleaks"
+  },
+  "ambientsounds-forge-v-mc": {
+   "name": "AmbientSounds",
+   "by": "CreativeMD",
+   "licence": "LGPL-3.0-only",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ambientsounds"
+  },
+  "architectury-forge": {
+   "name": "Architectury API",
+   "by": "shedaniel",
+   "licence": "GNU LGPLv3",
+   "url": "https://modrinth.com/mod/architectury-api"
+  },
+  "astikorcartsredux": {
+   "name": "AstikorCarts Redux",
+   "by": "jusipat, MennoMax, pau101, talhanation",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/astikorcarts-redux"
+  },
+  "balm-forge-all": {
+   "name": "Balm",
+   "by": "BlayTheNinth",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/balm"
+  },
+  "betterfoliage": {
+   "name": "Better Foliage Renewed",
+   "by": "EERussianguy, PaintNinja",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/better-foliage-renewed"
+  },
+  "biomesoplenty-forge": {
+   "name": "Biomes O' Plenty",
+   "by": "Adubbz, Forstride",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty"
+  },
+  "bliss-shader-main": {
+   "name": "Bliss Shader",
+   "by": "Xonk, based on Chocapic13's shaders",
+   "licence": "",
+   "url": "https://github.com/X0nk/Bliss-Shader"
+  },
+  "blockui-release": {
+   "name": "UI Library Mod",
+   "by": "LDT Team",
+   "licence": "GPL3",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/blockui"
+  },
+  "bomd-forge": {
+   "name": "Bosses of Mass Destruction",
+   "by": "CerbonXD",
+   "licence": "GNU LESSER GENERAL PUBLIC LICENSE",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge"
+  },
+  "bsl-v": {
+   "name": "BSL Shaders",
+   "by": "CaptTatsu",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/shader/bsl-shaders"
+  },
+  "butchercraft": {
+   "name": "Butchercraft",
+   "by": "Lance5057",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/butchercraft"
+  },
+  "caelus-forge": {
+   "name": "Caelus API",
+   "by": "C4",
+   "licence": "LGPL-3.0-or-later",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/caelus"
+  },
+  "canary-mc": {
+   "name": "Canary",
+   "by": "AbdElAziz",
+   "licence": "LGPL-3.0",
+   "url": "https://modrinth.com/mod/canary"
+  },
+  "cerbonsapi-forge": {
+   "name": "CerbonsApi",
+   "by": "CerbonXD",
+   "licence": "LGPL-3.0",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/cerbons-api"
+  },
+  "citadel": {
+   "name": "Citadel",
+   "by": "Alexthe666",
+   "licence": "GNU LESSER GENERAL PUBLIC LICENSE",
+   "url": "https://modrinth.com/mod/citadel"
+  },
+  "cloth-config-forge": {
+   "name": "Cloth Config API",
+   "by": "shedaniel",
+   "licence": "GNU LGPLv3",
+   "url": "https://modrinth.com/mod/cloth-config"
+  },
+  "clumps-forge": {
+   "name": "Clumps",
+   "by": "Jaredlll08",
+   "licence": "MIT",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/clumps"
+  },
+  "cnpc-epicfight-addon": {
+   "name": "CNPC-EpicFight-Addon",
+   "by": "Goodbird",
+   "licence": "CC BY-NC",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/cnpc-epicfight-integration"
+  },
+  "cnpc-epicfight-datapack-x": {
+   "name": "Custom NPCs and Epic Fight data pack",
+   "by": "Goodbird",
+   "licence": "CC BY-NC",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/cnpc-epicfight-integration"
+  },
+  "coldsweat": {
+   "name": "Cold Sweat",
+   "by": "iMikul, chubbymomo, skinnymomo",
+   "licence": "GNU General Public License v3.1",
+   "url": "https://modrinth.com/mod/cold-sweat"
+  },
+  "complementaryunbound-r": {
+   "name": "Complementary Shaders - Unbound",
+   "by": "EminGT",
+   "licence": "own terms",
+   "url": "https://modrinth.com/shader/complementary-unbound"
+  },
+  "configured-forge": {
+   "name": "Configured",
+   "by": "MrCrayfish",
+   "licence": "GNU Lesser General Public License v3.0",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/configured"
+  },
+  "connector-beta": {
+   "name": "Sinytra Connector",
+   "by": "Su5eD and the Sinytra team",
+   "licence": "MIT",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/sinytra-connector"
+  },
+  "corpse-forge": {
+   "name": "Corpse",
+   "by": "Max Henkel",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/corpse"
+  },
+  "create": {
+   "name": "Create",
+   "by": "simibubi",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/create"
+  },
+  "create-power-loader-mc": {
+   "name": "Create: Power Loader",
+   "by": "Lysine",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/create-power-loader"
+  },
+  "createbb": {
+   "name": "Create: Broken Bad",
+   "by": "jetpacker06",
+   "licence": "MIT",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-broken-bad"
+  },
+  "createbigcannons-mc-forge": {
+   "name": "Create Big Cannons",
+   "by": "rbasamoyai",
+   "licence": "MIT and CC BY-NC-SA (see github for details)",
+   "url": "https://modrinth.com/mod/create-big-cannons"
+  },
+  "creativecore-forge-v-mc": {
+   "name": "CreativeCore",
+   "by": "CreativeMD",
+   "licence": "LGPL-3.0-only",
+   "url": "https://modrinth.com/mod/creativecore"
+  },
+  "curios-forge": {
+   "name": "Curios API",
+   "by": "C4",
+   "licence": "LGPL-3.0-or-later",
+   "url": "https://modrinth.com/mod/curios"
+  },
+  "custommodstrings": {
+   "name": "Custom Mod GUI Strings",
+   "by": "Boloto Studio",
+   "licence": "",
+   "url": "",
+   "ours": true
+  },
+  "customnpcs-gbport-unofficial": {
+   "name": "Custom NPCs",
+   "by": "Noppes; 1.20.1 version by Goodbird",
+   "licence": "CC BY-NC",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/customnpcs-unofficial"
+  },
+  "distanthorizons-fabric-forge": {
+   "name": "Distant Horizons",
+   "by": "James Seibel, Leonardo Amato, Cola, coolGi, Ran, Leetom, pshsh, Karnatour",
+   "licence": "LGPL",
+   "url": "https://modrinth.com/mod/distanthorizons"
+  },
+  "domum-ornamentum-snapshot-universal": {
+   "name": "Domum Ornamentum",
+   "by": "LDTTeam, OrionDevelopment",
+   "licence": "LGPLv3",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum"
+  },
+  "drinkbeer-refill": {
+   "name": "Drink Beer Refill",
+   "by": "MarbleGateKeeper",
+   "licence": "AGPL-3.0 license",
+   "url": "https://modrinth.com/mod/drink-beer-refill"
+  },
+  "dungeon-crawl": {
+   "name": "Dungeon Crawl",
+   "by": "xiroc",
+   "licence": "GNU General Public License v3",
+   "url": "https://modrinth.com/mod/dungeoncrawl"
+  },
+  "dungeonsarise-x-release": {
+   "name": "When Dungeons Arise",
+   "by": "Aurelj, DiamondTown and Zephyrusj",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/when-dungeons-arise"
+  },
+  "dynamicsurroundings-r": {
+   "name": "Dynamic Surroundings Sounds",
+   "by": "AS12",
+   "licence": "",
+   "url": "https://www.curseforge.com/minecraft/texture-packs/dynamic-surroundings-remastered"
+  },
+  "dynamictrees": {
+   "name": "Dynamic Trees",
+   "by": "Ferreusveritas",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/dynamictrees"
+  },
+  "dynamictreesbop": {
+   "name": "Dynamic Trees - Biomes O' Plenty",
+   "by": "mangoose, Max Hyper",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/dynamic-trees-biomes-o-plenty"
+  },
+  "dynamictreesterralith": {
+   "name": "Dynamic Trees - Terralith",
+   "by": "DJS, Max Hyper",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/dynamic-trees-terralith"
+  },
+  "efiscompat": {
+   "name": "Epic Fight & Iron's Spellbook animation compat",
+   "by": "Yukami",
+   "licence": "GNU GPLv3",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-x-irons-spells-enhanced-animations"
+  },
+  "efmcompat": {
+   "name": "Epic Fight & Other Mods Weapons Compabilities",
+   "by": "ElC4",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://modrinth.com/mod/efmcompat"
+  },
+  "efmcompat-textures": {
+   "name": "Epic Fight & Other Mods Weapons Compabilities",
+   "by": "ElC4",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://modrinth.com/mod/efmcompat"
+  },
+  "efmxironsv": {
+   "name": "Epic Fight x Iron's Spells Armor Fix",
+   "by": "cash",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/resourcepack/efm-x-irons"
+  },
+  "embeddium-mc": {
+   "name": "Embeddium",
+   "by": "embeddedt",
+   "licence": "LGPL-3.0-only",
+   "url": "https://modrinth.com/mod/embeddium"
+  },
+  "enhanced-boss-bars": {
+   "name": "Enhanced Boss Bars",
+   "by": "Naku",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/resourcepack/enhanced-boss-bars"
+  },
+  "entity-model-features-forge": {
+   "name": "[EMF] Entity Model Features",
+   "by": "Traben",
+   "licence": "LGPL-3.0",
+   "url": "https://modrinth.com/mod/entity-model-features"
+  },
+  "entity-texture-features-forge": {
+   "name": "[ETF] Entity Texture Features",
+   "by": "Traben",
+   "licence": "LGPL-3.0",
+   "url": "https://modrinth.com/mod/entitytexturefeatures"
+  },
+  "epicfight-forge": {
+   "name": "Epic Fight",
+   "by": "Yesman(a.k.a maninthe_home)",
+   "licence": "GNU GENERAL PUBLIC LICENSE",
+   "url": "https://modrinth.com/mod/epic-fight"
+  },
+  "epicrecruits-rewritten": {
+   "name": "Epic Recruits",
+   "by": "qnameed",
+   "licence": "",
+   "url": "https://www.curseforge.com/minecraft/texture-packs/project-861231"
+  },
+  "eureka-beta": {
+   "name": "Eureka! Ships! for Valkyrien Skies (Forge/Fabric)",
+   "by": "Tri0de, ewoudje, millennIumAMbiguity, VS2 Discord Artists",
+   "licence": "Apache-2.0",
+   "url": "https://modrinth.com/mod/eureka"
+  },
+  "fa-player-v": {
+   "name": "Fresh Animations: Player Extension",
+   "by": "FreshLX",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/resourcepack/fa-player-extension"
+  },
+  "fabric-api": {
+   "name": "Forgified Fabric API",
+   "by": "FabricMC, Sinytra",
+   "licence": "Apache-2.0",
+   "url": "https://modrinth.com/mod/forgified-fabric-api"
+  },
+  "factionterritoryconnector": {
+   "name": "Faction Territory Connector",
+   "by": "Boloto Studio",
+   "licence": "",
+   "url": "",
+   "ours": true
+  },
+  "fancymenu-forge-mc": {
+   "name": "FancyMenu",
+   "by": "Keksuccino",
+   "licence": "DSMSLv3.1 (DON'T SNATCH MA STUFF LICENSE v3.1)",
+   "url": "https://modrinth.com/mod/fancymenu"
+  },
+  "farmersdelight": {
+   "name": "Farmer's Delight",
+   "by": "vectorwing",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/farmers-delight"
+  },
+  "ferritecore-forge": {
+   "name": "FerriteCore",
+   "by": "malte0811",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/ferrite-core"
+  },
+  "forge-epic-knights": {
+   "name": "Epic Knights Mod",
+   "by": "Magistu",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/epic-knights-armor-and-weapons"
+  },
+  "forgeendertech-build": {
+   "name": "ForgeEndertech",
+   "by": "EnderLanky",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/forgeendertech"
+  },
+  "freshanimations-v": {
+   "name": "Fresh Animations",
+   "by": "FreshLX",
+   "licence": "own terms",
+   "url": "https://modrinth.com/resourcepack/fresh-animations"
+  },
+  "ftb-library-forge": {
+   "name": "FTB Library",
+   "by": "FTB Team",
+   "licence": "All Rights Reserved",
+   "url": "https://www.feed-the-beast.com/"
+  },
+  "ftb-quests-forge": {
+   "name": "FTB Quests",
+   "by": "FTB Team",
+   "licence": "All Rights Reserved",
+   "url": "https://www.feed-the-beast.com/"
+  },
+  "ftb-teams-forge": {
+   "name": "FTB Teams",
+   "by": "FTB Team",
+   "licence": "All Rights Reserved",
+   "url": "https://www.feed-the-beast.com/"
+  },
+  "geckolib-forge": {
+   "name": "GeckoLib 4",
+   "by": "Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin",
+   "licence": "MIT",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/geckolib"
+  },
+  "giacomos-bookshelf": {
+   "name": "Giacomo's Bookshelf mod",
+   "by": "Zacomat",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/giacomos-bookshelf"
+  },
+  "glitchcore-forge": {
+   "name": "GlitchCore",
+   "by": "Adubbz",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/glitchcore"
+  },
+  "global-packs-forge-forge": {
+   "name": "Global Packs",
+   "by": "JTK222",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/globalpacks"
+  },
+  "iceandfire-beta": {
+   "name": "Ice and Fire",
+   "by": "Alexthe666, TheBv",
+   "licence": "GNU LESSER GENERAL PUBLIC LICENSE",
+   "url": "https://modrinth.com/mod/ice-and-fire-dragons"
+  },
+  "immersive-interfaces": {
+   "name": "Immersive Interfaces",
+   "by": "Shrimpsnail",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/resourcepack/shrimps-immersive-interfaces"
+  },
+  "immersive-melodies-forge": {
+   "name": "Immersive Melodies",
+   "by": "Luke100000",
+   "licence": "GPL-3.0-only",
+   "url": "https://modrinth.com/mod/immersive-melodies"
+  },
+  "immersive-paintings-forge": {
+   "name": "Immersive Paintings",
+   "by": "Luke100000",
+   "licence": "GPL-3.0-only",
+   "url": "https://modrinth.com/mod/immersive-paintings"
+  },
+  "immersivesnow": {
+   "name": "Immersive Snow",
+   "by": "Straywave",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/immersive-snow"
+  },
+  "immersiveui-forge": {
+   "name": "Immersive UI",
+   "by": "OctoStudios",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/immersive-ui"
+  },
+  "impactful": {
+   "name": "impactful",
+   "by": "namelesslk",
+   "licence": "GNU GENERAL PUBLIC LICENSE",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-impactful"
+  },
+  "interiors-forge-mc-local": {
+   "name": "Create: Interiors",
+   "by": "sudolev",
+   "licence": "GPL-3.0",
+   "url": "https://modrinth.com/mod/interiors"
+  },
+  "irons-spellbooks": {
+   "name": "Iron's Spells 'n Spellbooks",
+   "by": "Iron431, Lab3",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/irons-spells-n-spellbooks"
+  },
+  "jei-forge": {
+   "name": "Just Enough Items (JEI)",
+   "by": "mezz",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/jei"
+  },
+  "jeiintegration": {
+   "name": "JEI Integration",
+   "by": "SnowShock35",
+   "licence": "MIT",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/jei-integration"
+  },
+  "kindred": {
+   "name": "Kindred",
+   "by": "Silvertide7",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/kindred"
+  },
+  "kiwi-forge": {
+   "name": "Kiwi 🥝",
+   "by": "Snownee",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/kiwi"
+  },
+  "konkrete-forge-mc": {
+   "name": "Konkrete",
+   "by": "Keksuccino",
+   "licence": "Apache-2.0",
+   "url": "https://modrinth.com/mod/konkrete"
+  },
+  "kotlinforforge-all": {
+   "name": "Kotlin for Forge",
+   "by": "thedarkcolour",
+   "licence": "LGPL-2.1-only",
+   "url": "https://modrinth.com/mod/kotlin-for-forge"
+  },
+  "kubejs-create-forge-build": {
+   "name": "KubeJS Create",
+   "by": "LatvianModder",
+   "licence": "GNU LGPLv3",
+   "url": "https://modrinth.com/mod/kubejs-create"
+  },
+  "kubejs-forge-build": {
+   "name": "KubeJS",
+   "by": "LatvianModder",
+   "licence": "GNU LGPLv3",
+   "url": "https://modrinth.com/mod/kubejs"
+  },
+  "kubejsdelight": {
+   "name": "KubeJSDelight",
+   "by": "QinomeD, Bob Varioa",
+   "licence": "GNU LGPL 3.0",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/kubejs-delight"
+  },
+  "l-enders-cataclysm": {
+   "name": "L_Ender's Cataclysm",
+   "by": "L_Ender",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/l_enders-cataclysm"
+  },
+  "lionfishapi-fix": {
+   "name": "Lionfish API",
+   "by": "mcl_ender",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/lionfish-api"
+  },
+  "loadingbackgrounds-forge-x": {
+   "name": "Loading Backgrounds",
+   "by": "luavixen",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/loading-backgrounds"
+  },
+  "lootjs-forge": {
+   "name": "LootJS: KubeJS Addon",
+   "by": "AlmostReliable",
+   "licence": "GNU Lesser General Public License v3.0",
+   "url": "https://modrinth.com/mod/lootjs"
+  },
+  "mcw-bridges-mc-forge": {
+   "name": "Macaw's Bridges",
+   "by": "Sketch Macaw & Peachy Macaw",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/macaws-bridges"
+  },
+  "melody-forge-mc": {
+   "name": "Melody",
+   "by": "Keksuccino",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/melody"
+  },
+  "minecolonies-compatibility": {
+   "name": "Compatibility addon for MineColonies",
+   "by": "gisellevonbingen, supernova0102",
+   "licence": "GPL 3.0",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility"
+  },
+  "minecolonies-snapshot": {
+   "name": "MineColonies",
+   "by": "LDT Team (Raycoms, someaddon and others)",
+   "licence": "GPL-3.0",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies"
+  },
+  "minecolonies-tweaks": {
+   "name": "Tweaks addon for MineColonies",
+   "by": "gisellevonbingen, supernova0102",
+   "licence": "GPL 3.0",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks"
+  },
+  "modernfix-forge-mc": {
+   "name": "ModernFix",
+   "by": "embeddedt",
+   "licence": "GNU LGPL 3.0",
+   "url": "https://modrinth.com/mod/modernfix"
+  },
+  "multipiston-release": {
+   "name": "Multi-Piston",
+   "by": "Let's Dev Together Team",
+   "licence": "GPL",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/multi-piston"
+  },
+  "octolib-forge": {
+   "name": "ShatterLib | OctoLib",
+   "by": "OctoStudios",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/shatterbyte-lib"
+  },
+  "oculus-dh": {
+   "name": "Oculus",
+   "by": "NanoLive, dima_dencep, coderbot, IMS212, Justsnoopy30, FoundationGames",
+   "licence": "LGPL-3.0-only",
+   "url": "https://modrinth.com/mod/oculus"
+  },
+  "oculus-mc": {
+   "name": "Oculus",
+   "by": "NanoLive, dima_dencep, coderbot, IMS212, Justsnoopy30, FoundationGames",
+   "licence": "LGPL-3.0-only",
+   "url": "https://modrinth.com/mod/oculus"
+  },
+  "packetfixer-forge-to": {
+   "name": "Packet Fixer",
+   "by": "TonimatasDEV",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/packet-fixer"
+  },
+  "player-animation-lib-forge-rc": {
+   "name": "playerAnimator",
+   "by": "KosmX",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/playeranimator"
+  },
+  "pufferfish-unofficial-additions-all": {
+   "name": "Pufferfish's Unofficial Additions",
+   "by": "Cadentem",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/pufferfishs-unofficial-additions"
+  },
+  "puffish-attributes-forge": {
+   "name": "Pufferfish's Attributes",
+   "by": "Pufferfish",
+   "licence": "LGPL-3.0",
+   "url": "https://modrinth.com/mod/attributes"
+  },
+  "puffish-skills-forge": {
+   "name": "Pufferfish's Skills",
+   "by": "Pufferfish",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/skills"
+  },
+  "reactivemusic": {
+   "name": "Reactive Music",
+   "by": "CircuitLord",
+   "licence": "GPLv3",
+   "url": "https://modrinth.com/mod/reactive-music"
+  },
+  "recruits": {
+   "name": "Villager Recruits",
+   "by": "talhanation, kaiserroman",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/villager-recruits"
+  },
+  "rhino-forge-build": {
+   "name": "Rhino",
+   "by": "latvian.dev, Mozilla",
+   "licence": "MPL-2.0",
+   "url": "https://modrinth.com/mod/rhino"
+  },
+  "ritchiesprojectilelib-mc-forge": {
+   "name": "Ritchie's Projectile Library",
+   "by": "rbasamoyai",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/rpl"
+  },
+  "rtscamera": {
+   "name": "RTS Camera",
+   "by": "Boloto Studio",
+   "licence": "",
+   "url": "",
+   "ours": true
+  },
+  "saturn-mc": {
+   "name": "Saturn",
+   "by": "AbdElAziz",
+   "licence": "LGPL-3.0",
+   "url": "https://modrinth.com/mod/saturn"
+  },
+  "sereneseasons-forge": {
+   "name": "Serene Seasons",
+   "by": "Adubbz, Forstride",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/serene-seasons"
+  },
+  "smallships-forge-b": {
+   "name": "Small Ships",
+   "by": "talhanation, metroite",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/small-ships"
+  },
+  "snowrealmagic-forge": {
+   "name": "Snow! Real Magic! ⛄",
+   "by": "Snownee, minzhi, WZD",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/snow-real-magic"
+  },
+  "sparkles-x-v": {
+   "name": "Sparkles: Stardust Labs Resourcepack",
+   "by": "YoannBB, Dat1Mexican, Kuma, TeraBuildsStuff, catter1, ReiTheGoat01",
+   "licence": "BSD-3-Clause",
+   "url": "https://modrinth.com/resourcepack/sparkles"
+  },
+  "steam-rails-beta-forge-mc": {
+   "name": "Create: Steam 'n' Rails",
+   "by": "The Railways Team",
+   "licence": "LGPL v3",
+   "url": "https://modrinth.com/mod/create-steam-n-rails"
+  },
+  "structurize-snapshot": {
+   "name": "Structurize",
+   "by": "LDT Team",
+   "licence": "GPL 3.0",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/structurize"
+  },
+  "terrablender-forge": {
+   "name": "TerraBlender",
+   "by": "Adubbz",
+   "licence": "LGPLv3",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/terrablender"
+  },
+  "terralith-x-v": {
+   "name": "Terralith",
+   "by": "Stardust Labs",
+   "licence": "Stardust Labs License",
+   "url": "https://modrinth.com/mod/terralith"
+  },
+  "towntalk": {
+   "name": "TownTalk",
+   "by": "LDT Team",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/towntalk"
+  },
+  "valhelsia-core-forge": {
+   "name": "Valhelsia Core",
+   "by": "stal111, Khytwel",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/valhelsia-core"
+  },
+  "valhelsia-furniture-forge": {
+   "name": "Valhelsia Furniture",
+   "by": "stal111, Khytwel",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/valhelsia-furniture"
+  },
+  "valhelsia-structures-forge": {
+   "name": "Valhelsia Structures",
+   "by": "Valhelsia Team",
+   "licence": "Attribution-NonCommercial-NoDerivatives 4.0 International",
+   "url": "https://modrinth.com/mod/valhelsia-structures"
+  },
+  "valkyrienskies-beta": {
+   "name": "Valkyrien Skies",
+   "by": "Tri0de, Rubydesic",
+   "licence": "Apache-2.0",
+   "url": "https://modrinth.com/mod/valkyrien-skies"
+  },
+  "vatra-loading-screens": {
+   "name": "Vatra loading screens",
+   "by": "Boloto Studio",
+   "licence": "",
+   "url": "",
+   "ours": true
+  },
+  "vatracolonies": {
+   "name": "Vatra Colonies",
+   "by": "Boloto Studio",
+   "licence": "",
+   "url": "",
+   "ours": true
+  },
+  "voicechat-forge": {
+   "name": "Simple Voice Chat",
+   "by": "Max Henkel",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat"
+  },
+  "waystones-forge": {
+   "name": "Waystones",
+   "by": "BlayTheNinth",
+   "licence": "All Rights Reserved",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/waystones"
+  },
+  "worldedit-mod": {
+   "name": "WorldEdit",
+   "by": "EngineHub",
+   "licence": "GPL",
+   "url": "https://modrinth.com/mod/worldedit"
+  },
+  "worldeditcui": {
+   "name": "WorldEdit CUI (Unofficial Forge Port)",
+   "by": "lahwran, yetanotherx, Mumfrey, TomyLobo, mikroskeem, Zbx1425",
+   "licence": "EPL-1.0",
+   "url": "https://modrinth.com/mod/worldeditcui-forge"
+  },
+  "x-forge-epic-knights-slavic-armory": {
+   "name": "Epic Knights: Slavic Armory",
+   "by": "minucios, Magistu",
+   "licence": "MIT",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/epic-knights-slavic-armory"
+  },
+  "xaerominimap-forge": {
+   "name": "Xaero's Minimap",
+   "by": "xaero96",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/xaeros-minimap"
+  },
+  "xaeroworldmap-forge": {
+   "name": "Xaero's World Map",
+   "by": "xaero96",
+   "licence": "All Rights Reserved",
+   "url": "https://modrinth.com/mod/xaeros-world-map"
+  },
+  "xercapaint": {
+   "name": "Joy of Painting",
+   "by": "xerca",
+   "licence": "GPL-3.0",
+   "url": "https://modrinth.com/mod/joy-of-painting"
+  },
+  "yetanotherconfiglib-fabric": {
+   "name": "YetAnotherConfigLib (YACL)",
+   "by": "isXander",
+   "licence": "LGPL-3.0-or-later",
+   "url": "https://modrinth.com/mod/yacl"
+  },
+  "epicfightironsspellbookscompat": {
+   "name": "Epic Fight x Iron's Spells 'n Spellbooks",
+   "by": "",
+   "licence": "",
+   "url": ""
+  }
+ }
+}

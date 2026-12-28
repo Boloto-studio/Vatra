@@ -167,6 +167,10 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **Loading screens:** 90 pictures with an English and Ukrainian tip in `resourcepacks/vatra-loading-screens.zip`. Don't edit
   the zip: change the tips or pictures in `../../drafts/loading-screens/` (`make_tips.py`, `uk.txt`, `build.py`) and rebuild.
 
+## Credits
+`CREDITS.md` lists everyone whose work is in Vatra. **Whenever a mod, pack, song, sound, skin, font or picture is added, run `python3 tools/credits.py`**: it looks up mods and packs itself; everything else, and
+anything our own work builds on, goes by hand into `tools/credits.json`. `--check` fails when something has no credit, and `dev/smoke.sh` runs it. Its "open" list holds things whose maker isn't known yet.
+
 ## Rules
 - Never modify or delete the original instance in `/home/collert/Documents/curseforge/minecraft/Instances`, or any world save.
   Treat `/home/collert/Games/vatra-new` as read-only too.

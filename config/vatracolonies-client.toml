@@ -31,6 +31,8 @@ showScreenHints = true
 	smoothViewChange = true
 	#The view key only switches between first and third person. With a camera that goes all the way round, the front view isn't needed.
 	skipFrontView = true
+	#Worlds start in third person.
+	startInThirdPerson = false
 
 [fighting]
 	#Battle mode turns on when a weapon is in the hand and off for anything else. Axes never turn it on.
@@ -45,4 +47,14 @@ showScreenHints = true
 	#How far from the top the column of potion effects starts. The default leaves room for the minimap and the text under it. Counted at interface size 3, because the minimap keeps its size when the interface grows or shrinks.
 	#Range: 0 ~ 1000
 	effectsTop = 122
+
+[menus]
+	#Vatra's own pause menu, with the character, the paths and buttons for the pack's screens. Off: the usual one.
+	newPauseMenu = true
+	#Vatra's own settings screen, with everything in plain words. Off: the usual one.
+	newSettings = true
+	#Vatra's own main menu, with the boards on ropes. Off: the usual one with its FancyMenu layout.
+	newMainMenu = true
+	#Set by "Bigger text" in the settings: menus are one size bigger than the player chose.
+	biggerText = false
 

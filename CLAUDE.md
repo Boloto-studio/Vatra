@@ -304,6 +304,8 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
 Main menu, pause menu and settings are Vatra Colonies' own screens (1.28.0, package `menus`), not FancyMenu's. FancyMenu's layouts for them stay as the fallback: `[menus]` in
 `config/vatracolonies-client.toml` has a switch for each, read when the game starts. A menu that fails is logged once ("menu failed") and the old one is used until a restart.
 - Worlds, New game and the quest journal are ours too (1.33.0: `newWorlds`, `newJournal`). The journal (P) shows the Custom NPCs story quests and the FTB first steps in one book; in FTB's editing mode its own window opens.
+- **Story structure** (1.34.0): quest line > quest > objective > task. A Custom NPCs quest is one *objective* and its goals are the *tasks*; the levels above are in the world's `customnpcs/storylines.json`.
+  Write stories in the workshop's Story tab, then `dashboard/to_game.py saves/dev-NAME --write` (disposable copies only). What each task needs (which item, how many) is still set in the game. Players and server need the same version.
   After updating FTB Quests or Custom NPCs, open the journal and take a reward. Story in New game is switched off until the story ships.
 - "All of Minecraft's settings" at the bottom of Interface opens the old options.
 - Settings reach into Oculus, Distant Horizons, Xaero's Minimap, JEI and the voice chat (`OtherMods.java`): after updating one of them, try its rows. The log says `Could not use` when one broke.

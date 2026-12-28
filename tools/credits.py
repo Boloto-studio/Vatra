@@ -70,6 +70,10 @@ art = subprocess.run(['git', '-c', 'core.quotePath=false', 'ls-files', '-z', '-c
                      capture_output=True, text=True).stdout.split('\0')
 covers = [c for s in book['by_hand'] for e in s['entries'] for c in e.get('covers', [])] + book['ours'] + [x for u in book.get('open', []) for x in u['covers']]
 missing += [f for f in art if f.endswith(('.png', '.jpg', '.ogg', '.mp3', '.wav', '.ttf', '.otf', '.gif')) and os.path.exists(f) and not any(f.startswith(c) for c in covers)]
+never = set((ROOT / 'tools/never-ship.txt').read_text().split())
+bad = [f for f in art if f.endswith(('.ogg', '.mp3', '.wav')) and os.path.exists(f) and hashlib.sha1(open(f, 'rb').read()).hexdigest() in never]
+if bad:
+    print('MUST NOT SHIP (from another game):\n  ' + '\n  '.join(bad))
 if missing:
     print('NO CREDIT YET:\n  ' + '\n  '.join(missing))
 
@@ -92,4 +96,4 @@ if not check:
         out += ['## ' + s['title'], ''] + ([s['text'], ''] if s.get('text') else []) + [line(e) for e in s['entries']] + ['']
     (ROOT / 'CREDITS.md').write_text('\n'.join(out).rstrip() + '\n')
     print(f"CREDITS.md: {sum(map(len, here.values()))} mods and packs, {sum(len(s['entries']) for s in book['by_hand'])} by hand")
-sys.exit(bool(missing) and check)
+sys.exit(bool(bad) or bool(missing) and check)

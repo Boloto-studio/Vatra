@@ -170,6 +170,8 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 ## Credits
 `CREDITS.md` lists everyone whose work is in Vatra. **Whenever a mod, pack, song, sound, skin, font or picture is added, run `python3 tools/credits.py`**: it looks up mods and packs itself; everything else, and
 anything our own work builds on, goes by hand into `tools/credits.json`. `--check` fails when something has no credit, and `dev/smoke.sh` runs it. Its "open" list holds things whose maker isn't known yet.
+**Never ship:** `tools/never-ship.txt` lists 303 sounds from another game that were in the first story draft (enemy voices, jumpscares); the check fails if one comes back. The names `taken:*` are kept but silent until we make our own voices:
+brief and private reference copy in `drafts/possessed-voices/` in the workspace.
 
 ## Rules
 - Never modify or delete the original instance in `/home/collert/Documents/curseforge/minecraft/Instances`, or any world save.

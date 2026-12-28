@@ -102,37 +102,6 @@ element {
 }
 
 element {
-  audio_instance_0 = [source:local]/config/fancymenu/assets/jumpscares/jumpscare-01.ogg
-  play_mode = normal
-  looping = false
-  volume = 1.0
-  sound_source = hostile
-  element_type = audio_v2
-  instance_identifier = 2e2e79cf-9122-42f9-a299-1eea14669a38-1735427755974
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in_v2 = no_fading
-  fade_in_speed = 1.0
-  fade_out = no_fading
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1008
-  sticky_anchor = false
-  anchor_point = top-right
-  x = -102
-  y = 2
-  width = 100
-  height = 100
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = 67e49aa4-9bf7-42c7-9fdc-f6e242ee9684-1735427755974
-  [loading_requirement_container_meta:67e49aa4-9bf7-42c7-9fdc-f6e242ee9684-1735427755974] = [groups:][instances:]
-}
-
-element {
   source = [source:local]/config/fancymenu/assets/jumpscares/4.jpg
   repeat_texture = false
   nine_slice_texture = false

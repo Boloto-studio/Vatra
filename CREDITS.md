@@ -193,6 +193,10 @@ From The Skindex, worn by characters in the story:
 - **[Medieval explorer outfit](https://www.minecraftskins.com/skin/22824561/medieval-explorer-outfit/)** by DeluxThePlanet
 - **[Medieval victoriana](https://www.minecraftskins.com/skin/22826102/medieval-victoriana/)** by Mackax
 
+## Voices
+
+- **The story's characters** by Boloto Studio: Recorded by the owner
+
 ## What our own work builds on
 
 - **[Citizens' movement](https://modrinth.com/resourcepack/fa-player-extension)** by FreshLX: Fresh Animations: Player Extension, read by Vatra Colonies

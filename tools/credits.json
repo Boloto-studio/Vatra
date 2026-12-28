@@ -269,6 +269,16 @@
    ]
   },
   {
+   "title": "Voices",
+   "entries": [
+    {
+     "name": "The story's characters",
+     "by": "Boloto Studio",
+     "note": "Recorded by the owner"
+    }
+   ]
+  },
+  {
    "title": "What our own work builds on",
    "entries": [
     {
@@ -324,7 +334,18 @@
   "config/fancymenu/assets/window_icon",
   "config/fancymenu/assets/tutorial_assets/",
   "config/fancymenu/assets/222222.png",
-  "config/fancymenu/assets/292d27.png"
+  "config/fancymenu/assets/292d27.png",
+  "customnpcs/assets/bandit/sounds/",
+  "customnpcs/assets/councils_counsel/sounds/",
+  "customnpcs/assets/intermeeting/sounds/",
+  "customnpcs/assets/intro/sounds/",
+  "customnpcs/assets/jahovas/sounds/",
+  "customnpcs/assets/lost_in_the_in_between/sounds/",
+  "customnpcs/assets/misc/sounds/",
+  "customnpcs/assets/poles/sounds/",
+  "customnpcs/assets/shadows_in_the_archives/sounds/",
+  "customnpcs/assets/shaken_by_the_chains/sounds/",
+  "config/fancymenu/assets/jumpscares/"
  ],
  "open": [
   {
@@ -334,21 +355,9 @@
    ]
   },
   {
-   "what": "Older sounds and pictures: origin still to be confirmed",
+   "what": "Intro sound, tavern sounds and two snores (poles/sounds/sleep1, sleep2): origin still to be confirmed",
    "covers": [
     "config/fancymenu/assets/intro_spalsh.ogg",
-    "config/fancymenu/assets/jumpscares/",
-    "customnpcs/assets/bandit/sounds/",
-    "customnpcs/assets/councils_counsel/sounds/",
-    "customnpcs/assets/intermeeting/sounds/",
-    "customnpcs/assets/intro/sounds/",
-    "customnpcs/assets/jahovas/sounds/",
-    "customnpcs/assets/lost_in_the_in_between/sounds/",
-    "customnpcs/assets/misc/sounds/",
-    "customnpcs/assets/poles/sounds/",
-    "customnpcs/assets/shadows_in_the_archives/sounds/",
-    "customnpcs/assets/shaken_by_the_chains/sounds/",
-    "customnpcs/assets/taken/sounds/",
     "customnpcs/assets/villagers/sounds/"
    ]
   },

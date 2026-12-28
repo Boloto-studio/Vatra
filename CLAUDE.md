@@ -308,7 +308,7 @@ Main menu, pause menu and settings are Vatra Colonies' own screens (1.28.0, pack
   Write stories in the workshop's Story tab, then `dashboard/to_game.py saves/dev-NAME --write` (disposable copies only). What each task needs (which item, how many) is still set in the game. Players and server need the same version.
   After updating FTB Quests or Custom NPCs, open the journal and take a reward. Story in New game is switched off until the story ships.
 - **Inventory tabs, factions and alliances, skill trees** (1.35.0: `newTabs`, `newFactions`, `newSkills`) are ours too. **Alliances** are groups of players (Recruits calls them factions), **factions** are the
-  game's own groups (Custom NPCs). There is no treasury and there are no officers: Recruits has neither. After updating Recruits, Custom NPCs or Pufferfish's Skills, open the book and learn a skill.
+  game's own groups (Custom NPCs). There is no treasury and there are no officers: Recruits has neither. After updating Recruits, Custom NPCs or Pufferfish's Skills, open the book and learn a skill. Each path has its own ink drawing and frame (1.35.1).
 - "All of Minecraft's settings" at the bottom of Interface opens the old options.
 - Settings reach into Oculus, Distant Horizons, Xaero's Minimap, JEI and the voice chat (`OtherMods.java`): after updating one of them, try its rows. The log says `Could not use` when one broke.
 - Titles are picked under the name in the pause menu and decide the pose. Forest Keeper and Master Engineer come from learning every skill of Hutsul or Maister.

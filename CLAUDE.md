@@ -309,6 +309,8 @@ Main menu, pause menu and settings are Vatra Colonies' own screens (1.28.0, pack
   After updating FTB Quests or Custom NPCs, open the journal and take a reward. Story in New game is switched off until the story ships.
 - **Inventory tabs, factions and alliances, skill trees** (1.35.0: `newTabs`, `newFactions`, `newSkills`) are ours too. **Alliances** are groups of players (Recruits calls them factions), **factions** are the
   game's own groups (Custom NPCs). There is no treasury and there are no officers: Recruits has neither. After updating Recruits, Custom NPCs or Pufferfish's Skills, open the book and learn a skill. Each path has its own ink drawing and frame (1.35.1).
+- **Starting or changing an alliance** (1.36.0) is a page in the same book, with a banner maker and nine symbols of our own (`vatra_fire` and others, never rename them). 10 gold coins to start and for each change, at most 5 players: both are
+  Recruits' defaults, and the owner chose to keep the 5. The nine symbols can't be made at a loom.
 - "All of Minecraft's settings" at the bottom of Interface opens the old options.
 - Settings reach into Oculus, Distant Horizons, Xaero's Minimap, JEI and the voice chat (`OtherMods.java`): after updating one of them, try its rows. The log says `Could not use` when one broke.
 - Titles are picked under the name in the pause menu and decide the pose. Forest Keeper and Master Engineer come from learning every skill of Hutsul or Maister.

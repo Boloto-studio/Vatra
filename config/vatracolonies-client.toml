@@ -70,6 +70,12 @@ showScreenHints = true
 	newWorlds = true
 	#One journal for the story's quests and the first steps. Off: the quest mods' own windows. Whoever edits quests gets those anyway.
 	newJournal = true
+	#Leather tabs above the inventory, in place of Custom NPCs' grey ones.
+	newTabs = true
+	#Vatra's own book of factions and alliances. Off: the windows of Custom NPCs and Recruits.
+	newFactions = true
+	#Vatra's own skill trees screen. Off: the one of Pufferfish's Skills.
+	newSkills = true
 
 [citizens]
 	#Livelier movement for the citizens of cities. Only changes how they look, and only for you.

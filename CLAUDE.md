@@ -289,7 +289,7 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
   which players and server need in the same version.
 - **Raiders and recruits:** Epic Fight moves and whole skins. After updating Epic Fight, Recruits or MineColonies, look at a barbarian, a pirate and a recruit.
 - **Spawners, big trees, village chests:** each world's `serverconfig/vatracolonies-server.toml`. A spawner makes 24 to 40 creatures whatever the light, then burns out (`{VatraEndless:1b}`
-  exempts one). Trees over 32 logs take longer for players only. Don't raise Dynamic Trees' `maxTreeHardness`: foresters read it. Emptying village chests makes villagers and guards angry for a day or two.
+  exempts one). Trees over 32 logs take longer for players only, thick trunks far longer: a giant fir is a minute with an iron axe (`thickTrunks`), 45 s with Hutsul's skills. Don't raise Dynamic Trees' `maxTreeHardness`: foresters read it. Emptying village chests makes villagers and guards angry for a day or two.
 - **Water** never makes new sources (`noEndlessWater`, set at every start). **Tin** doesn't exist: `no_tin.js` removes the 27 recipes that need it.
 - **Citizens' food:** any cooked food before house level 3, then variety and proper dishes of any mod.
 - **Carts** in every vanilla and Biomes O' Plenty wood; Terralith has no wood of its own.

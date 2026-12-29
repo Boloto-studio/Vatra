@@ -317,6 +317,7 @@ Main menu, pause menu and settings are Vatra Colonies' own screens (1.28.0, pack
 - "All of Minecraft's settings" at the bottom of Interface opens the old options.
 - Settings reach into Oculus, Distant Horizons, Xaero's Minimap, JEI and the voice chat (`OtherMods.java`): after updating one of them, try its rows. The log says `Could not use` when one broke.
 - **Graphics choices** (1.37.0): Potato, Light, Balanced, Beautiful. The first start picks one from the graphics card; `vatra_graphics.txt` remembers it. Distant Horizons' threads matter most on slow processors.
+  On weak graphics it's the horizon's effects (1.40.2: off on Potato and Light), not its distance. Potato must keep *fancy* graphics, or Better Foliage's leaves turn into green panes. The HP test PC is run with `drafts/test-helpers/hp.sh`.
   Speed test: `drafts/speed-test/run.sh ROUNDS.txt [CORES]` in the workspace (cores `12-15` imitate an old processor); it puts the owner's settings back from `my-settings/`. How it works: Vatra Colonies' README.
 - Titles are picked under the name in the pause menu and decide the pose. Forest Keeper and Master Engineer come from learning every skill of Hutsul or Maister.
 - FancyMenu's editing bar is off (`show_customization_overlay`); Ctrl+Alt+C shows it.

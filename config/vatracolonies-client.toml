@@ -78,6 +78,8 @@ showScreenHints = true
 	newFactions = true
 	#Vatra's own skill trees screen. Off: the one of Pufferfish's Skills.
 	newSkills = true
+	#Vatra's own building window, with styles, variants and woods. Off: Structurize's.
+	newBuildingWindow = true
 
 [citizens]
 	#Livelier movement for the citizens of cities. Only changes how they look, and only for you.

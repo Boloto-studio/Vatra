@@ -210,3 +210,22 @@ Tools that made some of our pictures and sounds:
 
 - **ElevenLabs and Suno** by ElevenLabs and Suno: Our own songs were generated with them
 - **Gemini** by Google: Drafts for some interface art
+
+## City buildings
+
+The building styles come with MineColonies (GPL 3.0). We redecorated some of them and can repaint them in other woods. They were designed by:
+
+- **Original** by the MineColonies team and many contributors
+- **Medieval Oak** by Carlansor
+- **Colonial** by Raycoms, John Reiher, SomeAddons, Thodor12
+- **Shire** by Daddy_P1G, JohnReiher and others
+- **Caledonia** by Thaylar
+- **Fortress** by Aravan
+- **Nordic** by Luna, John Reiher
+- **Pagoda** by Thaylar
+- **Jungle Treehouse** by John Reiher, Raycoms, Pixblockus
+- **Dark Oak Treehouse** by Annie, Cugo
+- **Desert Oasis** by Raycoms, John Reiher, SomeAddons, AravanFox, Moobien
+- **Lost Mesa City** by Raycoms, John Reiher, SomeAddons
+- **Cavern** by LadyShatana
+- **Stalactite Caves** by Luna

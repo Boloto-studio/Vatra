@@ -322,6 +322,68 @@
      "note": "Drafts for some interface art"
     }
    ]
+  },
+  {
+   "title": "City buildings",
+   "text": "The building styles come with MineColonies (GPL 3.0). We redecorated some of them and can repaint them in other woods. They were designed by:",
+   "entries": [
+    {
+     "name": "Original",
+     "by": "the MineColonies team and many contributors"
+    },
+    {
+     "name": "Medieval Oak",
+     "by": "Carlansor"
+    },
+    {
+     "name": "Colonial",
+     "by": "Raycoms, John Reiher, SomeAddons, Thodor12"
+    },
+    {
+     "name": "Shire",
+     "by": "Daddy_P1G, JohnReiher and others"
+    },
+    {
+     "name": "Caledonia",
+     "by": "Thaylar"
+    },
+    {
+     "name": "Fortress",
+     "by": "Aravan"
+    },
+    {
+     "name": "Nordic",
+     "by": "Luna, John Reiher"
+    },
+    {
+     "name": "Pagoda",
+     "by": "Thaylar"
+    },
+    {
+     "name": "Jungle Treehouse",
+     "by": "John Reiher, Raycoms, Pixblockus"
+    },
+    {
+     "name": "Dark Oak Treehouse",
+     "by": "Annie, Cugo"
+    },
+    {
+     "name": "Desert Oasis",
+     "by": "Raycoms, John Reiher, SomeAddons, AravanFox, Moobien"
+    },
+    {
+     "name": "Lost Mesa City",
+     "by": "Raycoms, John Reiher, SomeAddons"
+    },
+    {
+     "name": "Cavern",
+     "by": "LadyShatana"
+    },
+    {
+     "name": "Stalactite Caves",
+     "by": "Luna"
+    }
+   ]
   }
  ],
  "ours": [

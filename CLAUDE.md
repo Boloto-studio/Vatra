@@ -185,6 +185,10 @@ brief and private reference copy in `drafts/possessed-voices/` in the workspace.
 - Keep pack fixes in separate commits from `dev/` tooling, so they can be moved to `release` on their own.
 - Pull before starting and push finished work to `dev`. Never put tokens or passwords in a tracked file.
 - If a step fails twice, stop and say what was tried.
+- **Building window** (issue 21): `vatracolonies`, `BuildMenu`. Style, variant, starting wood (24 woods), city view button. The wood is part of the pack's
+  name (`Medieval Oak (Fir)`), so buildings keep it. The list and the plans' woods are made by `drafts/building-style/{starting_woods,catalogue,list}.py` in
+  the workspace; run them again after updating MineColonies. Empty Workshop, Dams and Ports have no design yet and are greyed out.
+  Our decorated residences and taverns (Original style) are in the mod's `vatra_plans`. Test with a builder: `drafts/test-helpers/zz_build.js`.
 - **RTS camera** (issue 18): `rtscamera`, our own client-only mod, source in `~/Games/vatra-dev/RTSCamera`. It closes and refuses to open during
   raids. For that it needs `vatracolonies` 1.3.1 on the server: MineColonies itself doesn't tell players when a raid becomes active.
   Testing: a raid takes up to about 30 s to start after it is added, and removing one by force breaks that city's ticking (use a new world).

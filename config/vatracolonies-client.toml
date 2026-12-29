@@ -50,6 +50,8 @@ showScreenHints = true
 	#Size of the portrait and its bars, and of the small ones under it, in percent of the interface. Rounded to the nearest size with even pixels: 75 is two thirds at interface size 3.
 	#Range: 25 ~ 200
 	panelSize = 75
+	#Small numbers on the stamina, mana and hunger bars.
+	barNumbers = true
 
 [menus]
 	#Vatra's own pause menu, with the character, the paths and buttons for the pack's screens. Off: the usual one.

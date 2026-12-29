@@ -291,7 +291,8 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
 - **Spawners, big trees, village chests:** each world's `serverconfig/vatracolonies-server.toml`. A spawner makes 24 to 40 creatures whatever the light, then burns out (`{VatraEndless:1b}`
   exempts one). Trees over 32 logs take longer for players only, thick trunks far longer: a giant fir is a minute with an iron axe (`thickTrunks`), 45 s with Hutsul's skills. Don't raise Dynamic Trees' `maxTreeHardness`: foresters read it. Emptying village chests makes villagers and guards angry for a day or two.
 - **Water** never makes new sources (`noEndlessWater`, set at every start). **Tin** doesn't exist: `no_tin.js` removes the 27 recipes that need it.
-- **Citizens' food:** any cooked food before house level 3, then variety and proper dishes of any mod.
+- **Citizens' food:** any cooked food before house level 3, then variety and proper dishes of any mod. A restaurant serves only what's on its menu, and players pick the menu. Hungry cooks used to wait for themselves
+  and starve the city (`EntityAIEatTaskMixin`, 1.40.4). Test city: `drafts/test-helpers/zz_food.js`; in a script-built city restaurants need a menu and stock.
 - **Carts** in every vanilla and Biomes O' Plenty wood; Terralith has no wood of its own.
 - **Maps** show no creatures: `display_radar` and `display_minimap_radar` are off in Xaero's profiles. The skull is the player's last death.
 

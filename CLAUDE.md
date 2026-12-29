@@ -122,6 +122,9 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
   loose stacks to keep (default 2, 0 packs everything) and switch items off. Minimum stock and courier orders are left alone.
   Two MineColonies traps when adding jobs: building modules must be created in the registry event, or client and server number them
   differently and menus come up empty on servers; and a job needs an entry in `ModSoundEvents.CITIZEN_SOUND_EVENTS`.
+- **Shynkar** (issue 21): also in `vatracolonies`, package `tavern/`. From tavern level 1 one citizen brews beer in every DrinkBeer keg inside the
+  tavern, asks for ingredients and empty mugs, and keeps the beer there. Player settings: mugs of each beer to keep (8), which beers to brew;
+  beers needing the Nether, ice, bones or milk start off. Water needs no bucket. Test: `drafts/test-helpers/zz_tavern.js` in the workspace.
 - **City and citizens** (issue 22): the game says "city" and "citizen" where MineColonies says "colony" and "colonist". The texts are
   in `global_packs/required_resources/vatra_names`, always on for every player. `dev/rename-colony.py` writes them; run it again
   after updating MineColonies, its add-ons or RTS Camera. `/mc colony` commands and the mod's name stay as they are. English only.

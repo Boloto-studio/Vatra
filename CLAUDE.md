@@ -285,7 +285,7 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
 - **HUD:** our own (package `hud`), off switch `[hud] newHud` in `config/vatracolonies-client.toml`.
 - **HUD size:** `[hud] panelSize` 75. **Slabs:** the architect's cutter and building plans give the ordinary block where one exists (`PlainShapes`); `dev/plank-names.py` writes the "Plank Slab" names
   into `vatra_names`. **Village guards:** up to 4 come when a village gets angry (`guardsWhenAngry`; worlds made earlier keep 0).
-- **Battle mode** follows the held item; axes that chop only hurt creatures after R. **Stamina:** a minute of sprinting, 5% per jump, recovery after 1 second, full in a new life: `config/vatracolonies-common.toml`,
+- **Battle mode** follows the held item; axes that chop only hurt creatures after R. **Stamina:** 15 seconds of sprinting, 5% per jump, recovery after 1 second, full in a new life: `config/vatracolonies-common.toml`,
   which players and server need in the same version.
 - **Raiders and recruits:** Epic Fight moves and whole skins. After updating Epic Fight, Recruits or MineColonies, look at a barbarian, a pirate and a recruit.
 - **Spawners, big trees, village chests:** each world's `serverconfig/vatracolonies-server.toml`. A spawner makes 24 to 40 creatures whatever the light, then burns out (`{VatraEndless:1b}`

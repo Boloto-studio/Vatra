@@ -2,7 +2,7 @@
 [stamina]
 	#How many seconds a player with normal stamina can sprint without a break. More stamina lasts longer. 0 = sprinting is free.
 	#Range: 0 ~ 3600
-	sprintSeconds = 60
+	sprintSeconds = 15
 	#After running out: the share of full stamina needed before sprinting again.
 	#Range: 0.0 ~ 1.0
 	sprintAgainAt = 0.5

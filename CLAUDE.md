@@ -285,7 +285,7 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
 - **HUD:** our own (package `hud`), off switch `[hud] newHud` in `config/vatracolonies-client.toml`.
 - **HUD size:** `[hud] panelSize` 75. **Slabs:** the architect's cutter and building plans give the ordinary block where one exists (`PlainShapes`); `dev/plank-names.py` writes the "Plank Slab" names
   into `vatra_names`. **Village guards:** up to 4 come when a village gets angry (`guardsWhenAngry`; worlds made earlier keep 0).
-- **Battle mode** follows the held item; axes that chop only hurt creatures after R. **Stamina:** a minute of sprinting, 5% per jump: `config/vatracolonies-common.toml`,
+- **Battle mode** follows the held item; axes that chop only hurt creatures after R. **Stamina:** a minute of sprinting, 5% per jump, recovery after 1 second, full in a new life: `config/vatracolonies-common.toml`,
   which players and server need in the same version.
 - **Raiders and recruits:** Epic Fight moves and whole skins. After updating Epic Fight, Recruits or MineColonies, look at a barbarian, a pirate and a recruit.
 - **Spawners, big trees, village chests:** each world's `serverconfig/vatracolonies-server.toml`. A spawner makes 24 to 40 creatures whatever the light, then burns out (`{VatraEndless:1b}`
@@ -318,4 +318,5 @@ Main menu, pause menu and settings are Vatra Colonies' own screens (1.28.0, pack
 - Titles are picked under the name in the pause menu and decide the pose. Forest Keeper and Master Engineer come from learning every skill of Hutsul or Maister.
 - FancyMenu's editing bar is off (`show_customization_overlay`); Ctrl+Alt+C shows it.
 - Players and server need the same version from 1.28.0 on.
+- The kit's `click` runs as a queued task, a real click doesn't: a screen built twice only shows when opened from a render tick (1.37.1, doubled main menu boards after leaving a world).
 - Test tools: open the pause menu with the Escape key, never with `setScreen` from `run`, which breaks the game. `import` screenshots go stale while the monitor sleeps; use the kit's.

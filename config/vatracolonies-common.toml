@@ -8,7 +8,7 @@
 	sprintAgainAt = 0.5
 	#How long after sprinting stamina starts to come back, in seconds.
 	#Range: 0.0 ~ 60.0
-	restSeconds = 3.0
+	restSeconds = 1.0
 	#Stamina for one jump, as a share of a normal player's full stamina. A tired player can still jump. 0 = free.
 	#Range: 0.0 ~ 1.0
 	jumpCost = 0.05

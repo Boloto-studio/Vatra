@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Install Vatra
+Comment=Installs Vatra and adds it to Steam
+Exec=bash -c "curl -fsSL https://github.com/Boloto-studio/Vatra/releases/download/testers/install.sh -o /tmp/vatra-install.sh && bash /tmp/vatra-install.sh || { echo; echo Something went wrong. Check your internet and try again.; sleep 30; }"
+Icon=applications-games
+Terminal=true

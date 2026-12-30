@@ -313,6 +313,9 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
 - **Temperature:** ice or flames on the strip are the air, the filling face is the body's core. A test player who knows every skill never heats up: that is Hutsul's last skill.
 - **Citizens' movement** (1.32.0) comes from Fresh Animations: Player Extension by FreshLX, read by Vatra Colonies from the unchanged `resourcepacks/FA+Player-v1.1.zip`. Keep that file, but never switch it on
   in the resource packs (it would change real players, who belong to Epic Fight), never edit it, and credit FreshLX in the pack's credits. Off switch: `[citizens] livelyMovement`. To seat a citizen in a test: `SittingEntity.sitDown`.
+- **Chairs of Valhelsia Furniture** seat any creature that steps on them, for good. Vatra Colonies `citizens/Chairs.java` (1.46.1) lets only players and pets sit.
+- **Parties** (issue 65): Vatra Colonies `party/` (1.47.0 on GitHub; goes into the pack once the owner approves the screens). `Parties` = members and rules on the server, `PartyQuests` = Custom NPCs quests kept
+  equal for all members, `mixin/npcs/` = its hooks. To test with one PC, add simulated players: `drafts/test-helpers/party/`.
 - **Crafting guide:** opens from the recipe book button in the inventory and at crafting tables, and as a whole book from the pause menu. JEI does the work behind it, its item list is hidden by default. Tabs at the right edge are the places an item can be made at.
   FTB's corner buttons in the inventory only show in creative mode.
 

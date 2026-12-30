@@ -80,6 +80,10 @@ showScreenHints = true
 	newSkills = true
 	#Vatra's own building window, with styles, variants and woods. Off: Structurize's.
 	newBuildingWindow = true
+	#The city's buildings and town hall as a book with a list of contents. Off: MineColonies' own windows with tabs at the side.
+	newCityBook = true
+	#Racks, building chests, graves, citizens' bags and recipe teaching as drawn furniture. Off: MineColonies' grey ones.
+	newCityStorage = true
 
 [citizens]
 	#Livelier movement for the citizens of cities. Only changes how they look, and only for you.

@@ -83,7 +83,11 @@ APP
 chmod +x "$apps/vatra-game.desktop"
 desk=$(xdg-user-dir DESKTOP 2>/dev/null || echo "$HOME/Desktop"); [ -d "$desk" ] && cp "$apps/vatra-game.desktop" "$desk/Vatra.desktop"
 
-steam=; listed(){ grep -qaF "$HOME_DIR/play.sh" "$HOME"/.local/share/Steam/userdata/*/config/shortcuts.vdf 2>/dev/null; }
+# every Steam account on the computer has its own list: look only at the one that's signed in now
+who(){ python3 -I -c 'import re,sys
+for i,b in re.findall(r"\"(\d{17})\"\s*\{(.*?)\}", open(sys.argv[1], encoding="utf-8", errors="replace").read(), re.S):
+    if re.search(r"\"MostRecent\"\s+\"1\"", b, re.I): print(int(i) - 76561197960265728)' "$HOME/.local/share/Steam/config/loginusers.vdf" 2>/dev/null; }
+steam=; listed(){ local id; id=$(who); grep -qaF "$HOME_DIR/play.sh" "$HOME"/.local/share/Steam/userdata/${id:-*}/config/shortcuts.vdf 2>/dev/null; }
 if listed; then steam=1
 elif command -v steamos-add-to-steam >/dev/null; then
   say "Adding Vatra to Steam"

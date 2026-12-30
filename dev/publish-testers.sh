@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Sends the last pushed commit to the testers: their game fetches it the next time they press Play. A release: only with the owner's OK.
+# Sends the last pushed commit to the testers: their game fetches it the next time they press Play. The owner allows it without asking, once the version is tested.
 #   dev/publish-testers.sh           upload what changed, then switch testers to it
 #   dev/publish-testers.sh --check   only say what would be uploaded
 set -euo pipefail

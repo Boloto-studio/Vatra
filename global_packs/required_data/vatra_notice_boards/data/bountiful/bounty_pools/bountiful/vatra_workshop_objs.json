@@ -1,0 +1,146 @@
+{
+ "content": {
+  "workshop_logs": {
+   "type": "item_tag",
+   "content": "minecraft:logs",
+   "amount": {
+    "min": 8,
+    "max": 64
+   },
+   "unitWorth": 40,
+   "name": "Logs of any wood",
+   "icon": "minecraft:oak_log"
+  },
+  "workshop_wool": {
+   "type": "item_tag",
+   "content": "minecraft:wool",
+   "amount": {
+    "min": 6,
+    "max": 40
+   },
+   "unitWorth": 70,
+   "name": "Wool of any colour",
+   "icon": "minecraft:white_wool"
+  },
+  "workshop_stone": {
+   "type": "item",
+   "content": "minecraft:stone",
+   "amount": {
+    "min": 16,
+    "max": 64
+   },
+   "unitWorth": 30,
+   "rarity": "COMMON"
+  },
+  "workshop_brick": {
+   "type": "item",
+   "content": "minecraft:brick",
+   "amount": {
+    "min": 8,
+    "max": 48
+   },
+   "unitWorth": 80,
+   "rarity": "COMMON"
+  },
+  "workshop_clay_ball": {
+   "type": "item",
+   "content": "minecraft:clay_ball",
+   "amount": {
+    "min": 8,
+    "max": 48
+   },
+   "unitWorth": 70,
+   "rarity": "COMMON"
+  },
+  "workshop_coal": {
+   "type": "item",
+   "content": "minecraft:coal",
+   "amount": {
+    "min": 8,
+    "max": 48
+   },
+   "unitWorth": 80,
+   "rarity": "COMMON"
+  },
+  "workshop_iron_ingot": {
+   "type": "item",
+   "content": "minecraft:iron_ingot",
+   "amount": {
+    "min": 3,
+    "max": 24
+   },
+   "unitWorth": 280,
+   "rarity": "COMMON"
+  },
+  "workshop_copper_ingot": {
+   "type": "item",
+   "content": "minecraft:copper_ingot",
+   "amount": {
+    "min": 6,
+    "max": 40
+   },
+   "unitWorth": 75,
+   "rarity": "COMMON"
+  },
+  "workshop_leather": {
+   "type": "item",
+   "content": "minecraft:leather",
+   "amount": {
+    "min": 3,
+    "max": 20
+   },
+   "unitWorth": 190,
+   "rarity": "COMMON"
+  },
+  "workshop_string": {
+   "type": "item",
+   "content": "minecraft:string",
+   "amount": {
+    "min": 6,
+    "max": 40
+   },
+   "unitWorth": 60,
+   "rarity": "COMMON"
+  },
+  "workshop_glass": {
+   "type": "item",
+   "content": "minecraft:glass",
+   "amount": {
+    "min": 8,
+    "max": 40
+   },
+   "unitWorth": 80,
+   "rarity": "COMMON"
+  },
+  "workshop_paper": {
+   "type": "item",
+   "content": "minecraft:paper",
+   "amount": {
+    "min": 8,
+    "max": 48
+   },
+   "unitWorth": 50,
+   "rarity": "COMMON"
+  },
+  "workshop_arrow": {
+   "type": "item",
+   "content": "minecraft:arrow",
+   "amount": {
+    "min": 8,
+    "max": 48
+   },
+   "unitWorth": 45,
+   "rarity": "COMMON"
+  },
+  "workshop_rope": {
+   "type": "item",
+   "content": "farmersdelight:rope",
+   "amount": {
+    "min": 4,
+    "max": 24
+   },
+   "unitWorth": 70,
+   "rarity": "COMMON"
+  }
+ }
+}

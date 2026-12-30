@@ -1,0 +1,10 @@
+{
+ "name": "The Workshop",
+ "objectives": [
+  "vatra_workshop_objs",
+  "vatra_watch_objs"
+ ],
+ "rewards": [
+  "vatra_pay"
+ ]
+}

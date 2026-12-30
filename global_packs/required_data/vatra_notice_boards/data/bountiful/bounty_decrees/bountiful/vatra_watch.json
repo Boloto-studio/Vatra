@@ -1,0 +1,9 @@
+{
+ "name": "The Watch",
+ "objectives": [
+  "vatra_watch_objs"
+ ],
+ "rewards": [
+  "vatra_pay"
+ ]
+}

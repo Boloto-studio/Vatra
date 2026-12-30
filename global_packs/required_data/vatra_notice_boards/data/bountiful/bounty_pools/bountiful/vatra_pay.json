@@ -1,0 +1,38 @@
+{
+ "content": {
+  "copper": {
+   "type": "item",
+   "content": "kubejs:copper_coin",
+   "amount": {
+    "min": 3,
+    "max": 15
+   },
+   "unitWorth": 100,
+   "rarity": "COMMON"
+  },
+  "silver": {
+   "type": "item",
+   "content": "kubejs:silver_coin",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 1000,
+   "rarity": "UNCOMMON",
+   "weightMult": 0.8
+  },
+  "hero": {
+   "type": "command",
+   "content": "effect give \"%PLAYER_NAME%\" minecraft:hero_of_the_village 1200 0",
+   "name": "Hero of the Village: better prices for 20 minutes",
+   "icon": "minecraft:bell",
+   "amount": {
+    "min": 1,
+    "max": 1
+   },
+   "unitWorth": 2500,
+   "rarity": "RARE",
+   "weightMult": 0.35
+  }
+ }
+}

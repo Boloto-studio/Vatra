@@ -1,0 +1,18 @@
+{
+ "pack": {
+  "pack_format": 15,
+  "description": "Vatra: jobs on the notice boards"
+ },
+ "filter": {
+  "block": [
+   {
+    "namespace": "^bountiful$",
+    "path": "^bounty_(pools|decrees)/.*"
+   },
+   {
+    "namespace": "^bountiful$",
+    "path": "^recipes/.*"
+   }
+  ]
+ }
+}

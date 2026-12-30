@@ -1,0 +1,84 @@
+{
+ "content": {
+  "watch_zombie": {
+   "type": "entity",
+   "content": "minecraft:zombie",
+   "amount": {
+    "min": 3,
+    "max": 20
+   },
+   "unitWorth": 100,
+   "rarity": "COMMON"
+  },
+  "watch_skeleton": {
+   "type": "entity",
+   "content": "minecraft:skeleton",
+   "amount": {
+    "min": 3,
+    "max": 16
+   },
+   "unitWorth": 120,
+   "rarity": "COMMON"
+  },
+  "watch_spider": {
+   "type": "entity",
+   "content": "minecraft:spider",
+   "amount": {
+    "min": 3,
+    "max": 16
+   },
+   "unitWorth": 100,
+   "rarity": "COMMON"
+  },
+  "watch_creeper": {
+   "type": "entity",
+   "content": "minecraft:creeper",
+   "amount": {
+    "min": 2,
+    "max": 10
+   },
+   "unitWorth": 220,
+   "rarity": "COMMON"
+  },
+  "watch_drowned": {
+   "type": "entity",
+   "content": "minecraft:drowned",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 130,
+   "rarity": "COMMON"
+  },
+  "watch_witch": {
+   "type": "entity",
+   "content": "minecraft:witch",
+   "amount": {
+    "min": 1,
+    "max": 4
+   },
+   "unitWorth": 600,
+   "rarity": "UNCOMMON"
+  },
+  "watch_pillager": {
+   "type": "entity",
+   "content": "minecraft:pillager",
+   "amount": {
+    "min": 3,
+    "max": 12
+   },
+   "unitWorth": 350,
+   "rarity": "UNCOMMON"
+  },
+  "watch_vindicator": {
+   "type": "entity",
+   "content": "minecraft:vindicator",
+   "amount": {
+    "min": 1,
+    "max": 6
+   },
+   "unitWorth": 650,
+   "rarity": "RARE"
+  }
+ }
+}

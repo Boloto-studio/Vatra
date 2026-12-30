@@ -515,6 +515,12 @@
    "licence": "GNU LESSER GENERAL PUBLIC LICENSE",
    "url": "https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge"
   },
+  "bountiful-forge": {
+   "name": "Bountiful",
+   "by": "Ejektaflex",
+   "licence": "GPL 3.0",
+   "url": "https://modrinth.com/mod/bountiful"
+  },
   "bsl-v": {
    "name": "BSL Shaders",
    "by": "CaptTatsu",
@@ -948,6 +954,12 @@
    "by": "SnowShock35",
    "licence": "MIT",
    "url": "https://www.curseforge.com/minecraft/mc-mods/jei-integration"
+  },
+  "kambrik-forge": {
+   "name": "Kambrik",
+   "by": "Ejektaflex",
+   "licence": "GPL 3.0",
+   "url": "https://modrinth.com/mod/kambrik"
   },
   "kindred": {
    "name": "Kindred",

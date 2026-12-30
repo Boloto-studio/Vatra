@@ -180,6 +180,7 @@ Testers get `Vatra-Setup.exe` (`tools/install/windows/`): its own Prism, a Vatra
 Before every start `tools/install/src/VatraUpdater.java` compares the game with the list `vatra.txt` and downloads what changed. A file is only replaced when *our* version of it changed, so players' settings, own mods and worlds stay.
 `python3 tools/install/publish.py OUT --base ADDRESS` makes a version from the last commit. Everyone else's mods come from their official addresses, kept in `tools/install/sources.json`; after adding a mod that isn't on
 Modrinth, pass `--curseforge PROFILE/minecraftinstance.json` or write its address there. **Sending a version to testers is a release: only with the owner's OK.**
+`dev/publish-testers.sh` does it: it takes the pushed `dev` commit, uploads what changed to the GitHub pre-release `testers` and switches testers over last (`--check` only looks). Files whose maker isn't known, and leftovers, are on the `skip` list in `sources.json`.
 Try it here: serve OUT with `python3 -m http.server` and use an instance whose pre-launch command is `"$INST_JAVA" -jar "$INST_DIR/vatra-updater.jar" http://127.0.0.1:PORT/vatra.txt` (`~/Games/vatra-dev/vatra-fresh`).
 
 ## Credits

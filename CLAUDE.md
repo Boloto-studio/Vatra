@@ -128,7 +128,7 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **Tavern evenings** (issue 88): `vatracolonies` 1.51.0, `tavern/Evenings.java`. About a third of the adults, never more than the tavern's marked seats, sit there with a mug from dusk and go home at different times. Guards, children, sick,
   hurt and hungry citizens stay out. Share: `tavernEvenings` in each world's `serverconfig/vatracolonies-server.toml` (0 = off). From 3 seated guests on they sing every OGG in `assets/vatra/sounds/tavern/` of any resource pack; there are no recordings yet.
   A tavern built by a test script has no seat marks: write them with `te.readSchematicDataFromNBT`, or nobody comes.
-- **Notice boards** (issue 89): wait for the owner's approval in `drafts/notice-boards/ready/` (Bountiful, Kambrik, jobs, texts, config). The window is already in `vatracolonies` 1.51.0 and does nothing without the mod.
+- **Notice boards** (issue 89): jobs a player carries also show in the quest journal (1.52.0). They wait for the owner's approval in `drafts/notice-boards/ready/` (Bountiful, Kambrik, jobs, texts, config). The window is already in `vatracolonies` 1.51.0 and does nothing without the mod.
 - **City and citizens** (issue 22): the game says "city" and "citizen" where MineColonies says "colony" and "colonist". The texts are
   in `global_packs/required_resources/vatra_names`, always on for every player. `dev/rename-colony.py` writes them; run it again
   after updating MineColonies, its add-ons or RTS Camera. `/mc colony` commands and the mod's name stay as they are. English only.
@@ -174,6 +174,13 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **Loading screens:** 90 pictures with an English and Ukrainian tip in `resourcepacks/vatra-loading-screens.zip`. Don't edit
   the zip: change the tips or pictures in `../../drafts/loading-screens/` (`make_tips.py`, `uk.txt`, `build.py`) and rebuild.
 
+## Installing and updating for players (issue 26)
+Testers get `Vatra-Setup.exe` (`tools/install/windows/`): its own Prism, a Vatra instance, shortcuts, then the sign-in page. GitHub's "Installer" workflow builds it and tries it on a clean Windows; its artifact holds the file and pictures.
+Before every start `tools/install/src/VatraUpdater.java` compares the game with the list `vatra.txt` and downloads what changed. A file is only replaced when *our* version of it changed, so players' settings, own mods and worlds stay.
+`python3 tools/install/publish.py OUT --base ADDRESS` makes a version from the last commit. Everyone else's mods come from their official addresses, kept in `tools/install/sources.json`; after adding a mod that isn't on
+Modrinth, pass `--curseforge PROFILE/minecraftinstance.json` or write its address there. **Sending a version to testers is a release: only with the owner's OK.**
+Try it here: serve OUT with `python3 -m http.server` and use an instance whose pre-launch command is `"$INST_JAVA" -jar "$INST_DIR/vatra-updater.jar" http://127.0.0.1:PORT/vatra.txt` (`~/Games/vatra-dev/vatra-fresh`).
+
 ## Credits
 `CREDITS.md` lists everyone whose work is in Vatra. **Whenever a mod, pack, song, sound, skin, font or picture is added, run `python3 tools/credits.py`**: it looks up mods and packs itself; everything else, and
 anything our own work builds on, goes by hand into `tools/credits.json`. `--check` fails when something has no credit, and `dev/smoke.sh` runs it. Its "open" list holds things whose maker isn't known yet.
@@ -191,7 +198,7 @@ brief and private reference copy in `drafts/possessed-voices/` in the workspace.
 - If a step fails twice, stop and say what was tried.
 - **Building window** (issue 21): `vatracolonies`, `BuildMenu`. Style, variant, starting wood (24 woods), city view button. The wood is part of the pack's
   name (`Medieval Oak (Fir)`), so buildings keep it. The list and the plans' woods are made by `drafts/building-style/{starting_woods,catalogue,list}.py` in
-  the workspace; run them again after updating MineColonies. Empty Workshop, Dams and Ports have no design yet and are greyed out.
+  the workspace; run them again after updating MineColonies. Empty Workshop, Dams and Ports have no design yet and are greyed out. 66 redecorated buildings of the other European styles are in the mod since 1.52.0. Schools use Create's seats for pupils (`BuildingSchoolMixin`); citizens never sit down on a seat by accident (tag `create:ignore_seat`).
   Our decorated residences and taverns (Original style) are in the mod's `vatra_plans`. Test with a builder: `drafts/test-helpers/zz_build.js`.
   Since 1.43.0 every Original plan with an interior is our own redecorated version (281 plans, `vatra_plans/Minecolonies Original`). How to change or check them: `drafts/building-style/README.md` in the workspace.
   Builders place Cold Sweat's hearth as one piece (`plans/Hearths.java`, 1.43.1); before, upgrades lost it. A hearth that kept the data of the block before it crashed the game (`HearthLeftoversMixin`, 1.51.1). `drafts/test-helpers/upgrade-paste.py` pastes each level over the last and compares.

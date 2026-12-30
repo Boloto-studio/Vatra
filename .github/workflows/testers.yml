@@ -1,0 +1,35 @@
+# Installs what testers get right now, from the public download, on a clean Windows: the installer, then the whole pack. Start it by hand after dev/publish-testers.sh.
+name: Tester download
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install the public version and download the pack
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Stop"; $ProgressPreference = "SilentlyContinue"
+          $base = "https://github.com/${{ github.repository }}/releases/download/testers"
+          Invoke-WebRequest "$base/Vatra-Setup.exe" -OutFile Vatra-Setup.exe
+          Invoke-WebRequest "$base/vatra.txt" -OutFile list.txt
+          $h = "$env:RUNNER_TEMP\My Games\Vatra"
+          $p = Start-Process .\Vatra-Setup.exe -ArgumentList '/quiet', '/folder', "`"$h`"" -Wait -PassThru
+          if ($p.ExitCode) { throw "The installer failed" }
+          $i = "$h\prism\instances\Vatra"; $env:INST_MC_DIR = "$i\minecraft"
+          Select-String "PreLaunchCommand|MaxMemAlloc" "$i\instance.cfg" | % Line
+          cmd /c "`"$env:JAVA_HOME_17_X64\bin\java`" -jar `"$i\vatra-updater.jar`" $base/vatra.txt 2>&1"
+          if ($LASTEXITCODE) { throw "The updater failed" }
+          $bad = 0; $n = 0
+          foreach ($l in [IO.File]::ReadAllLines("$pwd\list.txt")) {
+            $c = $l.Split("`t")
+            if ($c[0] -ceq "F" -or $c[0] -ceq "f") {
+              $n++; $f = "$i\minecraft\" + $c[-1]
+              if (-not (Test-Path -LiteralPath $f) -or (Get-FileHash -LiteralPath $f -Algorithm SHA1).Hash -ne $c[1]) { $bad++; "Wrong: " + $c[-1] }
+            }
+          }
+          "$n files checked, $bad wrong"
+          if ($bad -or $n -lt 1000) { exit 1 }

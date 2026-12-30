@@ -1,0 +1,71 @@
+# Builds the Windows installer and tries it on a clean Windows: installs into a folder with spaces, runs the updater against a small made-up pack,
+# opens the launcher as a new player would and takes pictures. Vatra-Setup.exe and the pictures are kept as the run's artifact.
+name: Installer
+on:
+  push:
+    branches: [dev]
+    paths: ["tools/install/windows/**", "tools/install/src/**", "tools/install/logo.png", "prism/mmc-pack.json", ".github/workflows/installer.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "tools\nprism", lfs: false }
+      - name: Build
+        shell: powershell
+        run: |
+          powershell -ExecutionPolicy Bypass -File tools/install/windows/build.ps1
+          if ($LASTEXITCODE) { exit 1 }
+      - name: A small pack on a local server
+        shell: bash
+        run: |
+          mkdir -p web cls shots
+          "$JAVA_HOME_17_X64/bin/javac" --release 17 -encoding UTF-8 -d cls tools/install/src/VatraUpdater.java
+          printf 'Main-Class: VatraUpdater\n' > m.txt && cp tools/install/logo.png cls/
+          "$JAVA_HOME_17_X64/bin/jar" cfm web/u.jar m.txt -C cls .
+          echo hello > web/a.txt
+          s() { sha1sum "web/$1" | cut -c1-40; }; n() { stat -c %s "web/$1"; }
+          printf 'V\ttest\nU\t%s\t%s\thttp://127.0.0.1:8898/u.jar\tupdater\nF\t%s\t%s\thttp://127.0.0.1:8898/a.txt\tmods/a file.txt\n' "$(s u.jar)" "$(n u.jar)" "$(s a.txt)" "$(n a.txt)" > web/vatra.txt
+          cat web/vatra.txt
+      - name: Install and update
+        shell: powershell
+        run: |
+          Start-Process python -ArgumentList "-m http.server 8898 --bind 127.0.0.1 --directory web" -WindowStyle Hidden
+          Start-Sleep 2
+          $home2 = "$env:RUNNER_TEMP\My Games\Vatra"
+          foreach ($round in 1, 2) {
+            $p = Start-Process tools\install\windows\Vatra-Setup.exe -ArgumentList '/quiet', '/folder', "`"$home2`"", '/list', 'http://127.0.0.1:8898/vatra.txt' -Wait -PassThru -RedirectStandardOutput o.txt -RedirectStandardError e.txt
+            Get-Content e.txt
+            if ($p.ExitCode) { throw "The installer failed in round $round" }
+          }
+          $i = "$home2\prism\instances\Vatra"
+          Get-Content "$i\instance.cfg"
+          foreach ($f in "instance.cfg", "mmc-pack.json", "vatra-updater.jar") { if (-not (Test-Path "$i\$f")) { throw "Missing $f" } }
+          $env:INST_MC_DIR = "$i\minecraft"
+          cmd /c "`"$env:JAVA_HOME_17_X64\bin\java`" -jar `"$i\vatra-updater.jar`" http://127.0.0.1:8898/vatra.txt 2>&1"
+          if ($LASTEXITCODE -or -not (Test-Path "$i\minecraft\mods\a file.txt")) { throw "The updater failed" }
+      - name: Pictures of what a new player sees
+        shell: powershell
+        run: |
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          function Shot($name) {
+            $b = [System.Windows.Forms.SystemInformation]::VirtualScreen
+            $m = New-Object System.Drawing.Bitmap $b.Width, $b.Height
+            [System.Drawing.Graphics]::FromImage($m).CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size)
+            $m.Save("$pwd\shots\$name.png")
+          }
+          $s = Start-Process tools\install\windows\Vatra-Setup.exe -ArgumentList '/list', 'http://127.0.0.1:8898/vatra.txt' -PassThru
+          Start-Sleep 5; Shot 1-installer
+          (New-Object -ComObject WScript.Shell).AppActivate($s.Id) | Out-Null; Start-Sleep 1
+          [System.Windows.Forms.SendKeys]::SendWait("{ENTER}")
+          Start-Sleep 3; Shot 2-installing
+          Start-Sleep 22; Shot 3-launcher
+          Get-ChildItem "$env:USERPROFILE\Desktop\*.lnk", "$env:LOCALAPPDATA\Vatra" -ErrorAction SilentlyContinue | Select-Object FullName
+          Get-Process prismlauncher -ErrorAction SilentlyContinue | Select-Object Path, MainWindowTitle
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: Vatra-Setup, path: "tools/install/windows/Vatra-Setup.exe\nshots/*.png" }

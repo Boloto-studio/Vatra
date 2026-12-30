@@ -285,6 +285,9 @@ Vatra's song list is `resourcepacks/VatraMusic/ReactiveMusic.yaml`, its songs go
 folder come from Reactive Music itself, thanks to Vatra Colonies. Names starting with `minecraft/` (`minecraft/game/calm1`)
 play Minecraft's own soundtrack from the player's own game files (Vatra Colonies 1.46.2, `music/SoundtrackPlayer`). **Never copy Mojang's songs into the pack.** The list is read only when the game starts. Main menu: `Vatra-ByTheFire`, `Vatra-StarsOverTheCarpathians` (Suno), `Vatra-TheDreamWalksBy`. Every song needs the owner's OK first.
 
+## Warmth
+`config/coldsweat/world.toml`, `Block Temperatures`. The explorer's tent warms like a small campfire within 3 blocks (checked at night in snow) and stops at a comfortable temperature. Read at game start.
+
 ## Bug reports (issue 28)
 - **Report a bug** in the pause menu opens `ReportScreen` in Vatra Colonies 1.21.0 (package `report`); FancyMenu opens it by class name, so don't rename it.
   After a crash the next main menu offers `CrashScreen`. Both clean names, addresses, chat and tokens out of logs (`LogCleaner`). The picture isn't cleaned.
@@ -297,11 +300,11 @@ play Minecraft's own soundtrack from the player's own game files (Vatra Colonies
 All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from the pack.
 - **HUD:** our own (package `hud`), off switch `[hud] newHud` in `config/vatracolonies-client.toml`.
 - **HUD size:** `[hud] panelSize` 75. **Slabs:** the architect's cutter and building plans give the ordinary block where one exists (`PlainShapes`); `dev/plank-names.py` writes the "Plank Slab" names
-  into `vatra_names`. **Village guards:** up to 4 come when a village gets angry (`guardsWhenAngry`; worlds made earlier keep 0).
+  into `vatra_names`. **Village guards:** after two warnings 4 soldiers come outside plus everyone already there (`guardsWhenAngry`; worlds made earlier keep 0). Soldiers without Epic Fight moves in EFMCompat (noble, captain, patrol leader, scout, messenger) get them from `vatra_npc_epicfight`.
 - **Battle mode** follows the held item; axes that chop only hurt creatures after R. Weapons can't leave battle mode. **Stamina:** a run costs 15% to start, a jump 15%, the rest lasts 15 seconds of running, all in points of the starting maximum (150); recovery after 3 seconds, full in a new life: `config/vatracolonies-common.toml`,
   which players and server need in the same version.
 - **Raiders and recruits:** Epic Fight moves and whole skins. After updating Epic Fight, Recruits or MineColonies, look at a barbarian, a pirate and a recruit.
-- **Spawners, big trees, village chests:** each world's `serverconfig/vatracolonies-server.toml`. A spawner makes 24 to 40 creatures whatever the light, then burns out (`{VatraEndless:1b}`
+- **Spawners, big trees, village chests:** each world's `serverconfig/vatracolonies-server.toml`. A spawner sends 5 to 7 waves whatever the light, then breaks by itself; until then it's half as hard as obsidian (`{VatraEndless:1b}`
   exempts one). Trees over 32 logs take longer for players only, thick trunks far longer: a giant fir is a minute with an iron axe (`thickTrunks`), 45 s with Hutsul's skills. Don't raise Dynamic Trees' `maxTreeHardness`: foresters read it. Emptying village chests makes villagers and guards angry for a day or two.
 - **Water** never makes new sources (`noEndlessWater`, set at every start). **Tin** doesn't exist: `no_tin.js` removes the 27 recipes that need it.
 - **Citizens' food:** any cooked food before house level 3, then variety and proper dishes of any mod. A restaurant serves only what's on its menu, and players pick the menu. Hungry cooks used to wait for themselves

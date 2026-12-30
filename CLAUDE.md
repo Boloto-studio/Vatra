@@ -318,7 +318,7 @@ All in `vatracolonies` since 1.27.1, details in its README. RPG-HUD is gone from
 - **Citizens' movement** (1.32.0) comes from Fresh Animations: Player Extension by FreshLX, read by Vatra Colonies from the unchanged `resourcepacks/FA+Player-v1.1.zip`. Keep that file, but never switch it on
   in the resource packs (it would change real players, who belong to Epic Fight), never edit it, and credit FreshLX in the pack's credits. Off switch: `[citizens] livelyMovement`. To seat a citizen in a test: `SittingEntity.sitDown`.
 - **Chairs of Valhelsia Furniture** seat any creature that steps on them, for good. Vatra Colonies `citizens/Chairs.java` (1.46.1) lets only players and pets sit.
-- **Parties** (issue 65): Vatra Colonies `party/` (1.47.0 on GitHub; goes into the pack once the owner approves the screens). `Parties` = members and rules on the server, `PartyQuests` = Custom NPCs quests kept
+- **Parties** (issue 65): Vatra Colonies `party/` (in the pack since 1.48.0; members can't hurt each other). `Parties` = members and rules on the server, `PartyQuests` = Custom NPCs quests kept
   equal for all members, `mixin/npcs/` = its hooks. To test with one PC, add simulated players: `drafts/test-helpers/party/`.
 - **Crafting guide:** opens from the recipe book button in the inventory and at crafting tables, and as a whole book from the pause menu. JEI does the work behind it, its item list is hidden by default. Tabs at the right edge are the places an item can be made at.
   FTB's corner buttons in the inventory only show in creative mode.
@@ -334,6 +334,8 @@ Main menu, pause menu and settings are Vatra Colonies' own screens (1.28.0, pack
   game's own groups (Custom NPCs). There is no treasury and there are no officers: Recruits has neither. After updating Recruits, Custom NPCs or Pufferfish's Skills, open the book and learn a skill. Each path has its own ink drawing and frame (1.35.1).
 - **Starting or changing an alliance** (1.36.0) is a page in the same book, with a banner maker and nine symbols of our own (`vatra_fire` and others, never rename them). 10 gold coins to start and for each change, at most 5 players: both are
   Recruits' defaults, and the owner chose to keep the 5. The nine symbols can't be made at a loom.
+- **Statistics and the Almanac** (1.49.0) open from the pause menu. The Almanac is one book with a bookmark per part: creatures (Alex's Mobs' own pages, read from its jar) and fighting (Epic Fight's moves, shown by the player's character).
+  How to add a part: Vatra Colonies' README.
 - "All of Minecraft's settings" at the bottom of Interface opens the old options.
 - Settings reach into Oculus, Distant Horizons, Xaero's Minimap, JEI and the voice chat (`OtherMods.java`): after updating one of them, try its rows. The log says `Could not use` when one broke.
 - **Graphics choices** (1.37.0): Potato, Light, Balanced, Beautiful. The first start picks one from the graphics card; `vatra_graphics.txt` remembers it. Distant Horizons' threads matter most on slow processors.

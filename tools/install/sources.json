@@ -6,6 +6,7 @@
   "mods/*.desktop",
   "config/worldedit/schematics/*",
   "servers.default.dat",
+  "config/fancymenu/assets/server.txt",
   "config/fancymenu/assets/intro_spalsh.ogg",
   "customnpcs/assets/villagers/sounds/*",
   "customnpcs/assets/poles/sounds/sleep*",

@@ -45,7 +45,7 @@
 		#Allowed Values: TOP, BOTTOM, CENTER
 		stamina_bar_y_base = "BOTTOM"
 		stamina_bar_y = 338
-		passives_x = 88
+		passives_x = 70
 		#Allowed Values: TOP, BOTTOM, CENTER
 		weapon_innate_y_base = "BOTTOM"
 		#Allowed Values: LEFT, RIGHT, CENTER

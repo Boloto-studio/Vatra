@@ -14,6 +14,10 @@ GAME = Path(__file__).resolve().parent.parent
 PACK = GAME / "global_packs/required_resources/vatra_names"
 MODS = ["minecolonies", "minecolonies_compatibility", "minecolonies_tweaks", "rtscamera"]
 STORIES = "assets/minecolonies/colony/stories/supplies.json"  # The note found in supply camps and ships
+# Texts said in plainer words. The first camp's window also shows a story, and with the original text it ran past its buttons.
+PLAIN = {"com.minecolonies.core.gui.supplies.guide": "This %s is the start of your city. Inside you'll find your first materials, a \u00a72town hall\u00a7r and a \u00a72build tool\u00a7r.",
+         "com.minecolonies.core.gui.supplycamp.guide": "It needs flat, open land.", "com.minecolonies.core.gui.supplyship.guide": "It needs open water, wide enough for a ship.",
+         "com.minecolonies.core.gui.supplies.selectstyle": "Choose a style"}
 WORDS = {"colony": "city", "colonies": "cities", "colonist": "citizen", "colonists": "citizens"}
 # Leaves the mod's name and commands such as /mc colony info alone
 PATTERN = re.compile(r"(?<!/mc )(?<![\w/.:-])(colony|colonies|colonists?)(?![\w/])", re.IGNORECASE)
@@ -54,6 +58,7 @@ for jar in sorted((GAME / "mods").glob("*.jar")):
                 continue
             texts = json.loads(z.read(lang).decode("utf-8-sig"), strict=False)
             changed = {k: rename(v) for k, v in texts.items() if isinstance(v, str) and rename(v) != v}
+            changed.update({k: v for k, v in PLAIN.items() if k in texts})
             save(lang, changed)
             found.add(mod)
             print(f"{mod}: {len(changed)} texts")

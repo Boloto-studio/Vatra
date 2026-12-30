@@ -216,7 +216,7 @@
   "com.minecolonies.coremod.building.missingcolony": "This building seems to belong to a long abandoned city, try to locate the townhall to find out what happened here.",
   "com.minecolonies.coremod.progress.colony_founded": "News spreads swiftly of the newly founded settlement. Before long, pioneers from distant lands will flock to join the ranks of your burgeoning city.",
   "com.minecolonies.coremod.gui.reactivate.message": "This building was abandoned together with this city a long time ago. You can reactivate this building to allow citizens to live or work here. Let a builder repair it to restore it to its initial state.",
-  "com.minecolonies.core.gui.supplies.guide": "Use these supplies to assemble a %s to serve as a foundation for your own city. Within it, aside from §2ample resources§r, you shall find\na salvaged §2townhall block§r and §2build tool§r to lay the groundworks of the new city. Founding a city demands resilience; beyond the basic necessities of shelter, sustenance, and healing, lies the imperative to fortify against the looming threats of piracy and barbarism. Yet, should you endure these trials, the potential for growth knows no bounds. From artisans to scholars, miners to alchemists, your settlement holds the promise of evolving into a §2self-sustaining bastion of prosperity and knowledge§r.",
+  "com.minecolonies.core.gui.supplies.guide": "This %s is the start of your city. Inside you'll find your first materials, a §2town hall§r and a §2build tool§r.",
   "com.minecolonies.core.crop.cantplant": "You do not possess the necessary knowledge to plant this crop. You should ask a City's Farmer to plant this for you!",
   "minecolonies.quests.guides.clipboard.obj0": "Hey there! Have you heard of the clipboard? It's a tool that can help you keep track of all the requests in our city. If you could bring me one, I would be forever grateful!",
   "minecolonies.quests.guides.clipboard.obj2": "Great, you found a clipboard! To use it, simply shift-right click it on any hut block. This will give you an overview of all the requests in the city. It's super handy, and I am so grateful that you were able to get one for me. Thank you!",
@@ -243,5 +243,8 @@
   "minecolonies.quests.tutorial.welcome.obj0.answer2": "I'm a City Master! You underestimate my power!",
   "minecolonies.quests.tutorial.welcome.obj1": "Hi! Did you choose a city style already?",
   "minecolonies.quests.tutorial.welcome.obj1.answer0.reply": "No Problem! You can pick a unique style for your city by going to your Town Hall and right clicking the block. This is the main page. Now, on the right hand side, click the button next to 'City Pack' to select your city style.",
-  "minecolonies.quests.tutorial.welcome.obj5": "Perfect! The building is placed, and a worker will start working there soon. Take this quest log and shift+right-click it on any of the hut blocks in the city to stay updated with the next steps!"
+  "minecolonies.quests.tutorial.welcome.obj5": "Perfect! The building is placed, and a worker will start working there soon. Take this quest log and shift+right-click it on any of the hut blocks in the city to stay updated with the next steps!",
+  "com.minecolonies.core.gui.supplycamp.guide": "It needs flat, open land.",
+  "com.minecolonies.core.gui.supplyship.guide": "It needs open water, wide enough for a ship.",
+  "com.minecolonies.core.gui.supplies.selectstyle": "Choose a style"
 }

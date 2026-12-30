@@ -828,7 +828,7 @@ element {
 
 element {
   interactable = false
-  source = {"placeholder":"serverplayercount","values":{"ip":"192.168.1.74:25565"}}
+  source = {"placeholder":"serverplayercount","values":{"ip":"127.0.0.1:25565"}}
   source_mode = direct
   shadow = true
   enable_scrolling = true

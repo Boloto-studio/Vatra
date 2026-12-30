@@ -273,6 +273,13 @@ Butchercraft: a normal kill gives scraps, its butcher's knife gives a carcass to
 sheep and goat 10, chicken 6, rabbit 4. The amounts are the data pack `global_packs/required_data/vatra_butchering`, written by `drafts/butchering.py` in the workspace: change them there and run it again.
 Its two breeding settings do nothing (the code never reads them). Not tested yet: the Butcher citizen, and whether cities still get enough meat.
 
+## Villager Recruits 1.15.2 (30 December)
+- Checked: claims (also ones saved by 1.14), sieges (9 attackers start nothing, 10 do, defenders slow it), alliances, prices in gold, soldiers' looks and moves, village guards, both maps, an older world, the server. To go back: tag `before-recruits-1.15`.
+- Soldiers and workers never keep land loaded (`soldiersLoadNoLand` in each world's `serverconfig/vatracolonies-server.toml`).
+- After updating Recruits: the connector hooks into its siege tick and claim messages, `vatra_names` renames "faction" to "alliance" (compare the new texts), and every new kind of soldier needs a file in `vatra_npc_epicfight/data/recruits`.
+- Villager Workers is not in the pack: miner and builder get stuck, and outposts (issue 35) aren't designed yet.
+- After `/reload` in single player Epic Fight used to crash on the next hit on a soldier; Vatra Colonies 1.49.2 prevents it.
+
 ## Starter quests (FTB Quests)
 32 quests in 7 lines plus a root, for players without the story. **Never edit the results by hand:** change
 `drafts/player-guide/quests.py` (texts, picture) or `build_quests.py` (goals, rewards) in the workspace, then run both. They write

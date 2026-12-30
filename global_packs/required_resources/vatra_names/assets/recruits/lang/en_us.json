@@ -36,5 +36,21 @@
   "gui.recruits.team.tooltip.remove": "Remove a Player from your Alliance",
   "gui.recruits.team.select_leader_tooltip_leaving": "Select a new leader before leaving this Alliance",
   "gui.recruits.claim.faction": "Alliance",
-  "description.recruits.messenger": "The Messenger is a companion of peace.\nHe can send messages to faraway players or alliances and, if needed, carry a gift in his hand.\nThough skilled with sword and bow, he cannot be harmed while on a mission, for his duty to diplomacy is protected."
+  "description.recruits.messenger": "The Messenger is a companion of peace.\nHe can take messages and treaties to faraway players and alliances",
+  "key.recruits.u_key": "Opens the alliance screen",
+  "chat.recruits.team_creation.addedPlayerLeader": "%s joined your alliance.",
+  "chat.recruits.team_creation.teamname_to_long": "The name of your alliance is too long!",
+  "chat.recruits.team_creation.warnVanillaCommand": "Minecraft's own team commands break alliances!",
+  "chat.recruits.team_creation.isDisabledInConfig": "This team command is switched off, use the alliance screen instead!",
+  "gui.recruits.inv.tooltip.keepTeam": "Should soldiers stay in the alliance after disbanding?",
+  "gui.recruits.messenger.select_faction": "Choose an alliance",
+  "gui.recruits.messenger.select_faction_title": "Choose an alliance",
+  "gui.recruits.messenger.text_faction": "Alliance:",
+  "gui.recruits.map.claim_preview.no_faction": "You need an alliance",
+  "gui.recruits.map.claim_preview.wrong_faction": "Must touch your alliance's land",
+  "gui.recruits.map.claim_info.faction": "Alliance:",
+  "description.recruits.peaceTreaty": "While this treaty runs, the two alliances can't attack each other.",
+  "gui.recruits.embargo.button_faction": "Alliance",
+  "gui.recruits.select_faction_screen.title": "Choose an alliance",
+  "chat.recruits.text.embargoBlocked": "%s: I can't trade with you. Our alliance has an embargo on yours!"
 }

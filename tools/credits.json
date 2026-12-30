@@ -672,6 +672,12 @@
    "licence": "AGPL-3.0 license",
    "url": "https://modrinth.com/mod/drink-beer-refill"
   },
+  "dummmmmmy-forge": {
+   "name": "MmmMmmMmmMmm",
+   "by": "MehVahdJukaar, Bonusboni, Plantkillable",
+   "licence": "Supplementaries Team License v.1.5",
+   "url": "https://modrinth.com/mod/mmmmmmmmmmmm"
+  },
   "dungeon-crawl": {
    "name": "Dungeon Crawl",
    "by": "xiroc",
@@ -761,6 +767,12 @@
    "by": "Yesman(a.k.a maninthe_home)",
    "licence": "GNU GENERAL PUBLIC LICENSE",
    "url": "https://modrinth.com/mod/epic-fight"
+  },
+  "epicfightironsspellbookscompat": {
+   "name": "Epic Fight x Iron's Spells 'n Spellbooks",
+   "by": "",
+   "licence": "",
+   "url": ""
   },
   "epicrecruits-rewritten": {
    "name": "Epic Recruits",
@@ -1039,6 +1051,12 @@
    "licence": "GNU LGPL 3.0",
    "url": "https://modrinth.com/mod/modernfix"
   },
+  "moonlight-forge": {
+   "name": "Moonlight Lib",
+   "by": "MehVahdJukaar",
+   "licence": "Supplementaries Team License v1.6",
+   "url": "https://modrinth.com/mod/moonlight"
+  },
   "multipiston-release": {
    "name": "Multi-Piston",
    "by": "Let's Dev Together Team",
@@ -1275,12 +1293,6 @@
    "by": "isXander",
    "licence": "LGPL-3.0-or-later",
    "url": "https://modrinth.com/mod/yacl"
-  },
-  "epicfightironsspellbookscompat": {
-   "name": "Epic Fight x Iron's Spells 'n Spellbooks",
-   "by": "",
-   "licence": "",
-   "url": ""
   }
  }
 }

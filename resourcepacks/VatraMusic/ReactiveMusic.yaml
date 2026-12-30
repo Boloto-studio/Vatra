@@ -1,4 +1,5 @@
 # Which songs play when. Songs are in music/; names not found there come from Reactive Music itself.
+# Names starting with minecraft/ are Minecraft's own soundtrack, played from the player's own game files (never copy those songs into the pack).
 name: "Vatra"
 version: "1.0"
 
@@ -20,6 +21,13 @@ entries:
       - "KeeperOfTheForest"
       - "CastleInTheSky"
       - "CircleOfLife"
+     # Minecraft's own soundtrack
+      - "minecraft/game/calm3"
+      - "minecraft/game/hal3"
+      - "minecraft/game/piano1"
+      - "minecraft/game/piano2"
+      - "minecraft/game/comforting_memories"
+      - "minecraft/game/a_familiar_room"
 
 
 
@@ -28,11 +36,22 @@ entries:
   - events: [ "UNDERWATER" ]
     songs:
       - "Eventide"
+     # Minecraft's own soundtrack
+      - "minecraft/game/water/axolotl"
+      - "minecraft/game/water/dragon_fish"
+      - "minecraft/game/water/shuniji"
 
   - events: [ "UNDERGROUND" ]
     songs:
       - "WintersBreath"
       - "IntoSilenceP1"
+     # Minecraft's own soundtrack
+      - "minecraft/game/infinite_amethyst"
+      - "minecraft/game/wending"
+      - "minecraft/game/an_ordinary_day"
+      - "minecraft/game/ancestry"
+      - "minecraft/game/hal1"
+      - "minecraft/game/nuance1"
 
 
 
@@ -47,6 +66,14 @@ entries:
       - "DuNock-Street-TitleEdit"
       - "CrystalForest"
       - "FrozenInTime"
+     # Minecraft's own soundtrack
+      - "minecraft/game/piano3"
+      - "minecraft/game/hal4"
+      - "minecraft/game/calm2"
+      - "minecraft/game/creative/creative5"
+      - "minecraft/game/swamp/aerie"
+      - "minecraft/game/swamp/firebugs"
+      - "minecraft/game/swamp/labyrinthine"
 
   # Sunset songs
   - events: ["SUNSET"]
@@ -55,6 +82,11 @@ entries:
       - "SiochainShuthain"
       - "Sombre"
       - "FallOfTheLeaf"
+     # Minecraft's own soundtrack
+      - "minecraft/game/calm3"
+      - "minecraft/game/piano2"
+      - "minecraft/game/one_more_day"
+      - "minecraft/game/creative/creative6"
 
   # Sunrise songs
   - events: ["SUNRISE"]
@@ -62,6 +94,10 @@ entries:
       - "Alvae"
       - "SiochainShuthain"
       - "Sombre"
+     # Minecraft's own soundtrack
+      - "minecraft/game/calm1"
+      - "minecraft/game/hal1"
+      - "minecraft/game/a_familiar_room"
 
 
 
@@ -81,6 +117,14 @@ entries:
       - "Storm"
       - "CrannNaBeatha"
       - "WorldUnbound"
+     # Minecraft's own soundtrack
+      - "minecraft/game/nether/nether1"
+      - "minecraft/game/nether/nether2"
+      - "minecraft/game/nether/nether3"
+      - "minecraft/game/nether/nether4"
+      - "minecraft/game/nether/crimson_forest/chrysopoeia"
+      - "minecraft/game/nether/nether_wastes/rubedo"
+      - "minecraft/game/nether/soulsand_valley/so_below"
 
 
   - events: [ "END" ]
@@ -91,6 +135,8 @@ entries:
       - "TheShapersRealm"
       - "WintersBreath"
       - "WorldUnbound"
+     # Minecraft's own soundtrack
+      - "minecraft/game/end/end"
 
 
 
@@ -105,11 +151,21 @@ entries:
       - "IntoTheUnknown"
       - "Mourning"
       - "Myth"
+     # Minecraft's own soundtrack
+      - "minecraft/game/stand_tall"
+      - "minecraft/game/wending"
+      - "minecraft/game/floating_dream"
+      - "minecraft/game/hal2"
+      - "minecraft/game/piano3"
 
 
   - events: ["BEACH"]
     songs:
       - "CliffsOfMoher"
+     # Minecraft's own soundtrack
+      - "minecraft/game/hal2"
+      - "minecraft/game/floating_dream"
+      - "minecraft/game/crescent_dunes"
 
 
   # Day songs
@@ -141,6 +197,31 @@ entries:
      # new
       - "LastLight"
       - "SpringMorning"
+     # Minecraft's own soundtrack
+      - "minecraft/game/calm1"
+      - "minecraft/game/calm2"
+      - "minecraft/game/calm3"
+      - "minecraft/game/hal1"
+      - "minecraft/game/hal2"
+      - "minecraft/game/hal3"
+      - "minecraft/game/hal4"
+      - "minecraft/game/piano1"
+      - "minecraft/game/piano2"
+      - "minecraft/game/piano3"
+      - "minecraft/game/a_familiar_room"
+      - "minecraft/game/bromeliad"
+      - "minecraft/game/comforting_memories"
+      - "minecraft/game/crescent_dunes"
+      - "minecraft/game/echo_in_the_wind"
+      - "minecraft/game/floating_dream"
+      - "minecraft/game/left_to_bloom"
+      - "minecraft/game/one_more_day"
+      - "minecraft/game/creative/creative1"
+      - "minecraft/game/creative/creative2"
+      - "minecraft/game/creative/creative3"
+      - "minecraft/game/creative/creative4"
+      - "minecraft/game/creative/creative5"
+      - "minecraft/game/creative/creative6"
 
 
   # Night songs
@@ -158,6 +239,18 @@ entries:
       - "Sleeper"
       - "Sombre"
       - "TheShapersRealm"
+     # Minecraft's own soundtrack
+      - "minecraft/game/hal1"
+      - "minecraft/game/hal2"
+      - "minecraft/game/hal4"
+      - "minecraft/game/calm2"
+      - "minecraft/game/piano1"
+      - "minecraft/game/piano3"
+      - "minecraft/game/nuance1"
+      - "minecraft/game/nuance2"
+      - "minecraft/game/creative/creative5"
+      - "minecraft/game/swamp/aerie"
+      - "minecraft/game/echo_in_the_wind"
 
 
 

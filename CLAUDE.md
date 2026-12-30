@@ -282,7 +282,8 @@ FTB Quests, Library and Teams are "All Rights Reserved": check permission before
 
 ## Music
 Vatra's song list is `resourcepacks/VatraMusic/ReactiveMusic.yaml`, its songs go in `music/` there (names without `.mp3`). Songs not in that
-folder come from Reactive Music itself, thanks to Vatra Colonies. Main menu: `Vatra-ByTheFire`, `Vatra-StarsOverTheCarpathians` (Suno), `Vatra-TheDreamWalksBy`. Every song needs the owner's OK first.
+folder come from Reactive Music itself, thanks to Vatra Colonies. Names starting with `minecraft/` (`minecraft/game/calm1`)
+play Minecraft's own soundtrack from the player's own game files (Vatra Colonies 1.46.2, `music/SoundtrackPlayer`). **Never copy Mojang's songs into the pack.** The list is read only when the game starts. Main menu: `Vatra-ByTheFire`, `Vatra-StarsOverTheCarpathians` (Suno), `Vatra-TheDreamWalksBy`. Every song needs the owner's OK first.
 
 ## Bug reports (issue 28)
 - **Report a bug** in the pause menu opens `ReportScreen` in Vatra Colonies 1.21.0 (package `report`); FancyMenu opens it by class name, so don't rename it.

@@ -125,6 +125,10 @@ wait for `Done (`, then join with `dev/launch.sh 127.0.0.1:PORT`. Its world is d
 - **Shynkar** (issue 21): also in `vatracolonies`, package `tavern/`. From tavern level 1 one citizen brews beer in every DrinkBeer keg inside the
   tavern, asks for ingredients and empty mugs, and keeps the beer there. Player settings: mugs of each beer to keep (8), which beers to brew;
   beers needing the Nether, ice, bones or milk start off. Water needs no bucket. Test: `drafts/test-helpers/zz_tavern.js` in the workspace.
+- **Tavern evenings** (issue 88): `vatracolonies` 1.51.0, `tavern/Evenings.java`. About a third of the adults, never more than the tavern's marked seats, sit there with a mug from dusk and go home at different times. Guards, children, sick,
+  hurt and hungry citizens stay out. Share: `tavernEvenings` in each world's `serverconfig/vatracolonies-server.toml` (0 = off). From 3 seated guests on they sing every OGG in `assets/vatra/sounds/tavern/` of any resource pack; there are no recordings yet.
+  A tavern built by a test script has no seat marks: write them with `te.readSchematicDataFromNBT`, or nobody comes.
+- **Notice boards** (issue 89): wait for the owner's approval in `drafts/notice-boards/ready/` (Bountiful, Kambrik, jobs, texts, config). The window is already in `vatracolonies` 1.51.0 and does nothing without the mod.
 - **City and citizens** (issue 22): the game says "city" and "citizen" where MineColonies says "colony" and "colonist". The texts are
   in `global_packs/required_resources/vatra_names`, always on for every player. `dev/rename-colony.py` writes them; run it again
   after updating MineColonies, its add-ons or RTS Camera. `/mc colony` commands and the mod's name stay as they are. English only.

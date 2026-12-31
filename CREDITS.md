@@ -125,6 +125,7 @@ This file is written by `tools/credits.py`. Don't edit it by hand: change `tools
 - **[Valkyrien Skies](https://modrinth.com/mod/valkyrien-skies)** by Tri0de, Rubydesic (Apache-2.0)
 - **[Villager Recruits](https://modrinth.com/mod/villager-recruits)** by talhanation, kaiserroman (All Rights Reserved)
 - **[Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones)** by BlayTheNinth (All Rights Reserved)
+- **[Weather Glass (moved to Forge 1.20.1 by us)](https://modrinth.com/mod/weather-glass)** by DuffoPuffo (MIT)
 - **[When Dungeons Arise](https://modrinth.com/mod/when-dungeons-arise)** by Aurelj, DiamondTown and Zephyrusj (All Rights Reserved)
 - **[WorldEdit](https://modrinth.com/mod/worldedit)** by EngineHub (GPL)
 - **[WorldEdit CUI (Unofficial Forge Port)](https://modrinth.com/mod/worldeditcui-forge)** by lahwran, yetanotherx, Mumfrey, TomyLobo, mikroskeem, Zbx1425 (EPL-1.0)

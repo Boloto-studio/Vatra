@@ -1277,6 +1277,12 @@
    "licence": "All Rights Reserved",
    "url": "https://www.curseforge.com/minecraft/mc-mods/waystones"
   },
+  "weatherglass-vatra-forge": {
+   "name": "Weather Glass (moved to Forge 1.20.1 by us)",
+   "by": "DuffoPuffo",
+   "licence": "MIT",
+   "url": "https://modrinth.com/mod/weather-glass"
+  },
   "worldedit-mod": {
    "name": "WorldEdit",
    "by": "EngineHub",

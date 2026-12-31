@@ -1,8 +1,23 @@
 {
-  "battle": ["Vatra-SteppeThunder"],
-  "siege": [],
-  "duel": [],
-  "sea": [],
-  "boss": [],
+  "battle": [
+    "Vatra-SteppeThunder",
+    "Vatra-WolvesAtTheDoor",
+    "Vatra-RidersOfTheSich",
+    "Vatra-TheLastBridge",
+    "Vatra-BacksToTheFire"
+  ],
+  "siege": [
+    "Vatra-RingTheBells"
+  ],
+  "duel": [
+    "Vatra-TwoSabres"
+  ],
+  "sea": [
+    "Vatra-ChaikaInTheStorm"
+  ],
+  "boss": [
+    "Vatra-TheOldOneWakes",
+    "Vatra-Chornobog"
+  ],
   "bosses": {}
 }

@@ -18,6 +18,7 @@ entries:
 
   - events: ["HOME"]
     songs:
+      - "Vatra-SmokeFromTheChimneys"
       - "KeeperOfTheForest"
       - "CastleInTheSky"
       - "CircleOfLife"
@@ -57,6 +58,8 @@ entries:
 
   - events: ["RAIN"]
     songs:
+      - "Vatra-RainOnTheThatch"
+      - "Vatra-RainOnTheThatch2"
       - "WorldUnbound"
       - "Storm"
       - "Mufaya-DarkAscension"
@@ -112,6 +115,7 @@ entries:
 
   - events: [ "NETHER" ]
     songs:
+      - "Vatra-Peklo"
       - "Mufaya-DarkAscension"
       - "TheShapersRealm"
       - "Storm"
@@ -129,6 +133,7 @@ entries:
 
   - events: [ "END" ]
     songs:
+      - "Vatra-BeyondTheLastStar"
       - "DuNock-Street-TitleEdit"
       - "Mufaya-DarkAscension"
       - "Storm"
@@ -141,6 +146,31 @@ entries:
 
 
 # --- BIOME SPECIFIC AND TIME GENERIC ---
+
+  # Snow on the ground, by day (Vatra Colonies tells Reactive Music about snow, deserts and rivers)
+  - events: [ "DAY", "SNOW" ]
+    songs:
+      - "Vatra-FirstSnow"
+      - "WintersBreath"
+      - "FrozenInTime"
+      - "CrystalForest"
+      - "Reverie"
+      - "minecraft/game/stand_tall"
+      - "minecraft/game/calm2"
+      - "minecraft/game/piano3"
+      - "minecraft/game/floating_dream"
+
+  # Desert and badlands by day
+  - events: [ "DAY", "DESERT" ]
+    songs:
+      - "Vatra-SaltRoad"
+      - "Vatra-SaltRoad2"
+      - "Wanderer"
+      - "WhatLiesBeyond"
+      - "IntoTheUnknown"
+      - "minecraft/game/crescent_dunes"
+      - "minecraft/game/echo_in_the_wind"
+      - "minecraft/game/hal2"
 
   # Mountainous songs
   - events: [ "DAY", "MOUNTAIN" ]
@@ -168,9 +198,39 @@ entries:
       - "minecraft/game/crescent_dunes"
 
 
+  # Rivers and boats by day
+  - events: [ "DAY", "BOAT" ]
+    songs:
+      - "Vatra-DownTheDnipro"
+      - "CliffsOfMoher"
+      - "Freedom"
+      - "WhereIBelong"
+      - "minecraft/game/hal2"
+      - "minecraft/game/floating_dream"
+      - "minecraft/game/crescent_dunes"
+
+  # Forest by day
+  - events: [ "DAY", "FOREST" ]
+    songs:
+      - "Vatra-UnderTheOldPines"
+      - "Vatra-RainOnTheThatch"
+      - "BreathOfTheForest"
+      - "WoodlandTales"
+      - "KeeperOfTheForest"
+      - "SacredEarth"
+      - "CelticLore"
+      - "SpringMorning"
+      - "minecraft/game/calm1"
+      - "minecraft/game/hal1"
+      - "minecraft/game/left_to_bloom"
+      - "minecraft/game/bromeliad"
+      - "minecraft/game/one_more_day"
+
   # Day songs
   - events: ["DAY"]
     songs:
+      - "Vatra-RainOnTheThatch"
+      - "Vatra-RainOnTheThatch2"
       - "ACelticTale"
       - "Alpha"
       - "ASongFromTheDeep"
@@ -227,6 +287,7 @@ entries:
   # Night songs
   - events: [ "NIGHT" ]
     songs:
+      - "Vatra-MoonOverTheSteppe"
       - "IntoSilenceP1"
       - "Moonsong"
       - "CrystalForest"

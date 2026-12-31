@@ -1,4 +1,5 @@
-# Which songs play when. Songs are in music/; names not found there come from Reactive Music itself.
+# Which songs play when, for Reactive Music 1.3.5 (guide: docs/MAKING_SONGPACKS.md in its GitHub). The first entry that fits wins.
+# Songs are in music/; names not found there come from Reactive Music itself.
 # Names starting with minecraft/ are Minecraft's own soundtrack, played from the player's own game files (never copy those songs into the pack).
 name: "Vatra"
 version: "1.0"
@@ -8,8 +9,8 @@ entries:
 
   # --- Outside game state/special songs ---
   - events: [ "MAIN_MENU" ]
-    alwaysPlay: true
-    alwaysStop: true
+    forceStopMusicOnChanged: true
+    forceStartMusicOnValid: true
     songs:
       - "Vatra-ByTheFire"
       - "Vatra-StarsOverTheCarpathians"
@@ -31,9 +32,6 @@ entries:
       - "minecraft/game/a_familiar_room"
 
 
-
-
-
   - events: [ "UNDERWATER" ]
     songs:
       - "Eventide"
@@ -53,7 +51,6 @@ entries:
       - "minecraft/game/ancestry"
       - "minecraft/game/hal1"
       - "minecraft/game/nuance1"
-
 
 
   - events: ["RAIN"]
@@ -103,17 +100,8 @@ entries:
       - "minecraft/game/a_familiar_room"
 
 
-
-
-
-#TODO highup
-
-
-
-
-
-
-  - events: [ "NETHER" ]
+  - events: [ "DIM=THE_NETHER" ]
+    forceStopMusicOnChanged: true
     songs:
       - "Vatra-Peklo"
       - "Mufaya-DarkAscension"
@@ -131,7 +119,8 @@ entries:
       - "minecraft/game/nether/soulsand_valley/so_below"
 
 
-  - events: [ "END" ]
+  - events: [ "DIM=THE_END" ]
+    forceStopMusicOnChanged: true
     songs:
       - "Vatra-BeyondTheLastStar"
       - "DuNock-Street-TitleEdit"
@@ -144,10 +133,9 @@ entries:
       - "minecraft/game/end/end"
 
 
-
 # --- BIOME SPECIFIC AND TIME GENERIC ---
 
-  # Snow on the ground, by day (Vatra Colonies tells Reactive Music about snow, deserts and rivers)
+  # Snow falling or on the ground, by day (Vatra Colonies adds the ground, and Minecraft's own biome groups for BIOMETAG)
   - events: [ "DAY", "SNOW" ]
     songs:
       - "Vatra-FirstSnow"
@@ -161,7 +149,7 @@ entries:
       - "minecraft/game/floating_dream"
 
   # Desert and badlands by day
-  - events: [ "DAY", "DESERT" ]
+  - events: [ "DAY", "BIOMETAG=IS_DESERT || BIOMETAG=IS_BADLANDS" ]
     songs:
       - "Vatra-SaltRoad"
       - "Vatra-SaltRoad2"
@@ -173,7 +161,7 @@ entries:
       - "minecraft/game/hal2"
 
   # Mountainous songs
-  - events: [ "DAY", "MOUNTAIN" ]
+  - events: [ "DAY", "BIOMETAG=IS_MOUNTAIN" ]
     songs:
       - "ForTheKing"
       - "Freedom"
@@ -189,7 +177,7 @@ entries:
       - "minecraft/game/piano3"
 
 
-  - events: ["BEACH"]
+  - events: [ "BIOMETAG=IS_BEACH" ]
     songs:
       - "CliffsOfMoher"
      # Minecraft's own soundtrack
@@ -199,7 +187,7 @@ entries:
 
 
   # Rivers and boats by day
-  - events: [ "DAY", "BOAT" ]
+  - events: [ "DAY", "BOAT || BIOMETAG=IS_RIVER" ]
     songs:
       - "Vatra-DownTheDnipro"
       - "CliffsOfMoher"
@@ -210,7 +198,7 @@ entries:
       - "minecraft/game/crescent_dunes"
 
   # Forest by day
-  - events: [ "DAY", "FOREST" ]
+  - events: [ "DAY", "BIOMETAG=IS_FOREST" ]
     songs:
       - "Vatra-UnderTheOldPines"
       - "Vatra-RainOnTheThatch"
@@ -312,9 +300,6 @@ entries:
       - "minecraft/game/creative/creative5"
       - "minecraft/game/swamp/aerie"
       - "minecraft/game/echo_in_the_wind"
-
-
-
 
 
   # Boss songs

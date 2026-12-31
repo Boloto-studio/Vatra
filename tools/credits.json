@@ -1136,6 +1136,12 @@
    "licence": "GPLv3",
    "url": "https://modrinth.com/mod/reactive-music"
   },
+  "reactivemusic-forge": {
+   "name": "Reactive Music",
+   "by": "CircuitLord",
+   "licence": "GPLv3",
+   "url": "https://modrinth.com/mod/reactive-music"
+  },
   "recruits": {
    "name": "Villager Recruits",
    "by": "talhanation, kaiserroman",

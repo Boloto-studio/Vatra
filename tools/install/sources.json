@@ -17,7 +17,8 @@
   "mods/factionterritoryconnector-*",
   "mods/rtscamera-*",
   "resourcepacks/vatra-loading-screens.zip",
-  "resourcepacks/CustomModStrings.zip"
+  "resourcepacks/CustomModStrings.zip",
+  "shaderpacks/Mellow-Vatra.zip"
  ],
  "urls": {
   "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar",

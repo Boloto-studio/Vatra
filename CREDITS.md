@@ -149,6 +149,7 @@ This file is written by `tools/credits.py`. Don't edit it by hand: change `tools
 - **[Bliss Shader](https://github.com/X0nk/Bliss-Shader)** by Xonk, based on Chocapic13's shaders
 - **[BSL Shaders](https://modrinth.com/shader/bsl-shaders)** by CaptTatsu (All Rights Reserved)
 - **[Complementary Shaders - Unbound](https://modrinth.com/shader/complementary-unbound)** by EminGT (own terms)
+- **[Mellow](https://modrinth.com/shader/mellow)** by TheCMK (MIT): used on the Steam Deck, with our changes to the water and the evening light
 
 ## Data packs
 

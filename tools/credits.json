@@ -1033,6 +1033,13 @@
    "licence": "All Rights Reserved",
    "url": "https://modrinth.com/mod/macaws-bridges"
   },
+  "mellow-vatra": {
+   "name": "Mellow",
+   "by": "TheCMK",
+   "licence": "MIT",
+   "url": "https://modrinth.com/shader/mellow",
+   "note": "used on the Steam Deck, with our changes to the water and the evening light"
+  },
   "melody-forge-mc": {
    "name": "Melody",
    "by": "Keksuccino",

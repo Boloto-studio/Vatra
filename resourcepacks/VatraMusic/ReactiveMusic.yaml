@@ -3,6 +3,8 @@
 # Names starting with minecraft/ are Minecraft's own soundtrack, played from the player's own game files (never copy those songs into the pack).
 name: "Vatra"
 version: "1.0"
+# A song only fades out after 2 minutes in another kind of place (NORMAL is 45 seconds)
+musicSwitchSpeed: "LONG"
 
 entries:
 
@@ -148,19 +150,7 @@ entries:
       - "minecraft/game/piano3"
       - "minecraft/game/floating_dream"
 
-  # Desert and badlands by day
-  - events: [ "DAY", "BIOMETAG=IS_DESERT || BIOMETAG=IS_BADLANDS" ]
-    songs:
-      - "Vatra-SaltRoad"
-      - "Vatra-SaltRoad2"
-      - "Wanderer"
-      - "WhatLiesBeyond"
-      - "IntoTheUnknown"
-      - "minecraft/game/crescent_dunes"
-      - "minecraft/game/echo_in_the_wind"
-      - "minecraft/game/hal2"
-
-  # Mountainous songs
+  # Mountain biomes by day
   - events: [ "DAY", "BIOMETAG=IS_MOUNTAIN" ]
     songs:
       - "ForTheKing"
@@ -175,6 +165,31 @@ entries:
       - "minecraft/game/floating_dream"
       - "minecraft/game/hal2"
       - "minecraft/game/piano3"
+
+  # Every cold biome by day, the same songs as snow
+  - events: [ "DAY", "BIOMETAG=IS_COLD" ]
+    songs:
+      - "Vatra-FirstSnow"
+      - "WintersBreath"
+      - "FrozenInTime"
+      - "CrystalForest"
+      - "Reverie"
+      - "minecraft/game/stand_tall"
+      - "minecraft/game/calm2"
+      - "minecraft/game/piano3"
+      - "minecraft/game/floating_dream"
+
+  # Every dry biome by day: deserts, badlands, savannas, dry steppe
+  - events: [ "DAY", "BIOMETAG=IS_DRY || BIOMETAG=IS_DESERT || BIOMETAG=IS_BADLANDS || BIOMETAG=IS_SAVANNA" ]
+    songs:
+      - "Vatra-SaltRoad"
+      - "Vatra-SaltRoad2"
+      - "Wanderer"
+      - "WhatLiesBeyond"
+      - "IntoTheUnknown"
+      - "minecraft/game/crescent_dunes"
+      - "minecraft/game/echo_in_the_wind"
+      - "minecraft/game/hal2"
 
 
   - events: [ "BIOMETAG=IS_BEACH" ]

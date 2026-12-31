@@ -304,6 +304,7 @@ FTB Quests, Library and Teams are "All Rights Reserved": check permission before
 Vatra's song list is `resourcepacks/VatraMusic/ReactiveMusic.yaml`, its songs go in `music/` there (names without `.mp3`). Songs not in that
 folder come from Reactive Music itself, thanks to Vatra Colonies. Names starting with `minecraft/` (`minecraft/game/calm1`)
 play Minecraft's own soundtrack from the player's own game files (Vatra Colonies 1.46.2, `music/SoundtrackPlayer`). **Never copy Mojang's songs into the pack.** The list is read only when the game starts. Main menu: `Vatra-ByTheFire`, `Vatra-StarsOverTheCarpathians` (Suno), `Vatra-TheDreamWalksBy`. Every song needs the owner's OK first.
+Battle songs are listed in `resourcepacks/VatraMusic/battle.json` by kind of battle and by boss (Vatra Colonies 1.55.0, see its README). Songs go in at -16.5 LUFS, MP3 192 kbit/s without tags.
 
 ## Warmth
 `config/coldsweat/world.toml`, `Block Temperatures`. The explorer's tent warms like a small campfire within 3 blocks (checked at night in snow) and stops at a comfortable temperature. Read at game start.

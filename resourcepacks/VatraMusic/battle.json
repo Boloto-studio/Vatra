@@ -4,7 +4,8 @@
     "Vatra-WolvesAtTheDoor",
     "Vatra-RidersOfTheSich",
     "Vatra-TheLastBridge",
-    "Vatra-BacksToTheFire"
+    "Vatra-BacksToTheFire",
+    "Myth"
   ],
   "siege": [
     "Vatra-RingTheBells"
@@ -17,7 +18,9 @@
   ],
   "boss": [
     "Vatra-TheOldOneWakes",
-    "Vatra-Chornobog"
+    "Vatra-Chornobog",
+    "LastStand",
+    "Ruthless"
   ],
   "bosses": {}
 }

@@ -21,6 +21,7 @@ entries:
 
   - events: ["HOME"]
     songs:
+      - "TheGateToAvalon"
       - "Vatra-SmokeFromTheChimneys"
       - "KeeperOfTheForest"
       - "CastleInTheSky"
@@ -36,7 +37,6 @@ entries:
 
   - events: [ "UNDERWATER" ]
     songs:
-      - "Eventide"
      # Minecraft's own soundtrack
       - "minecraft/game/water/axolotl"
       - "minecraft/game/water/dragon_fish"
@@ -59,13 +59,9 @@ entries:
     songs:
       - "Vatra-RainOnTheThatch"
       - "Vatra-RainOnTheThatch2"
-      - "WorldUnbound"
-      - "Storm"
-      - "Mufaya-DarkAscension"
       - "Moonsong"
       - "KeeperOfTheForest"
       - "IntoSilenceP1"
-      - "DuNock-Street-TitleEdit"
       - "CrystalForest"
       - "FrozenInTime"
      # Minecraft's own soundtrack
@@ -82,7 +78,6 @@ entries:
     songs:
       - "Alvae"
       - "SiochainShuthain"
-      - "Sombre"
       - "FallOfTheLeaf"
      # Minecraft's own soundtrack
       - "minecraft/game/calm3"
@@ -95,7 +90,6 @@ entries:
     songs:
       - "Alvae"
       - "SiochainShuthain"
-      - "Sombre"
      # Minecraft's own soundtrack
       - "minecraft/game/calm1"
       - "minecraft/game/hal1"
@@ -106,11 +100,8 @@ entries:
     forceStopMusicOnChanged: true
     songs:
       - "Vatra-Peklo"
-      - "Mufaya-DarkAscension"
       - "TheShapersRealm"
-      - "Storm"
       - "CrannNaBeatha"
-      - "WorldUnbound"
      # Minecraft's own soundtrack
       - "minecraft/game/nether/nether1"
       - "minecraft/game/nether/nether2"
@@ -125,14 +116,26 @@ entries:
     forceStopMusicOnChanged: true
     songs:
       - "Vatra-BeyondTheLastStar"
-      - "DuNock-Street-TitleEdit"
       - "Mufaya-DarkAscension"
-      - "Storm"
       - "TheShapersRealm"
       - "WintersBreath"
-      - "WorldUnbound"
      # Minecraft's own soundtrack
       - "minecraft/game/end/end"
+
+
+  # Inside a city, by its main building style (Vatra Colonies). allowFallback: other music plays in between, so one song doesn't repeat.
+  - events: [ "DAY", "BIOMETAG=IS_CITY_MINECOLONIES_ORIGINAL || BIOMETAG=IS_CITY_MEDIEVAL_OAK || BIOMETAG=IS_CITY_MEDIEVAL_DARK_OAK || BIOMETAG=IS_CITY_MEDIEVAL_SPRUCE || BIOMETAG=IS_CITY_MEDIEVAL_BIRCH" ]
+    allowFallback: true
+    songs:
+      - "FairyTale"
+  - events: [ "DAY", "BIOMETAG=IS_CITY_FORTRESS" ]
+    allowFallback: true
+    songs:
+      - "QuestsEnd"
+  - events: [ "DAY", "BIOMETAG=IS_CITY_PAGODA" ]
+    allowFallback: true
+    songs:
+      - "Clarity"
 
 
 # --- BIOME SPECIFIC AND TIME GENERIC ---
@@ -141,7 +144,6 @@ entries:
   - events: [ "DAY", "SNOW" ]
     songs:
       - "Vatra-FirstSnow"
-      - "WintersBreath"
       - "FrozenInTime"
       - "CrystalForest"
       - "Reverie"
@@ -156,7 +158,6 @@ entries:
       - "ForTheKing"
       - "Freedom"
       - "BreathOfTheForest"
-      - "IntoTheUnknown"
       - "Mourning"
       - "Myth"
      # Minecraft's own soundtrack
@@ -170,7 +171,6 @@ entries:
   - events: [ "DAY", "BIOMETAG=IS_COLD" ]
     songs:
       - "Vatra-FirstSnow"
-      - "WintersBreath"
       - "FrozenInTime"
       - "CrystalForest"
       - "Reverie"
@@ -184,9 +184,7 @@ entries:
     songs:
       - "Vatra-SaltRoad"
       - "Vatra-SaltRoad2"
-      - "Wanderer"
       - "WhatLiesBeyond"
-      - "IntoTheUnknown"
       - "minecraft/game/crescent_dunes"
       - "minecraft/game/echo_in_the_wind"
       - "minecraft/game/hal2"
@@ -207,7 +205,6 @@ entries:
       - "Vatra-DownTheDnipro"
       - "CliffsOfMoher"
       - "Freedom"
-      - "WhereIBelong"
       - "minecraft/game/hal2"
       - "minecraft/game/floating_dream"
       - "minecraft/game/crescent_dunes"
@@ -215,13 +212,13 @@ entries:
   # Forest by day
   - events: [ "DAY", "BIOMETAG=IS_FOREST" ]
     songs:
+      - "FairyTale"
       - "Vatra-UnderTheOldPines"
       - "Vatra-RainOnTheThatch"
       - "BreathOfTheForest"
       - "WoodlandTales"
       - "KeeperOfTheForest"
       - "SacredEarth"
-      - "CelticLore"
       - "SpringMorning"
       - "minecraft/game/calm1"
       - "minecraft/game/hal1"
@@ -232,15 +229,11 @@ entries:
   # Day songs
   - events: ["DAY"]
     songs:
+      - "ShimmeringInTheShallows"
+      - "WandererP2"
       - "Vatra-RainOnTheThatch"
       - "Vatra-RainOnTheThatch2"
-      - "ACelticTale"
       - "Alpha"
-      - "ASongFromTheDeep"
-      - "BeautifulDreams"
-      - "CelticLore"
-      - "Deliverance"
-      - "IntoTheUnknown"
       - "KeeperOfTheForest"
       - "KingdomOfBards"
       - "Mourning"
@@ -249,9 +242,7 @@ entries:
       - "Reverie"
       - "SacredEarth"
       - "WoodlandTales"
-      - "WhereIBelong"
       - "WhatLiesBeyond"
-      - "Wanderer"
       - "UnsungHeroes"
       - "Mirrormere"
       - "NightAtTheEolian"
@@ -287,21 +278,25 @@ entries:
       - "minecraft/game/creative/creative6"
 
 
+  # Forest at night: one slow, mysterious song, with the night songs in between
+  - events: [ "NIGHT", "BIOMETAG=IS_FOREST" ]
+    allowFallback: true
+    songs:
+      - "MufayaSong1"
+
   # Night songs
   - events: [ "NIGHT" ]
     songs:
+      - "WintersNight"
       - "Vatra-MoonOverTheSteppe"
       - "IntoSilenceP1"
       - "Moonsong"
       - "CrystalForest"
-      - "Storm"
       - "Alvae"
-      - "CelticLore"
       - "FallOfTheLeaf"
       - "IntoSilenceP2"
       - "OdeToTheFallen"
       - "Sleeper"
-      - "Sombre"
       - "TheShapersRealm"
      # Minecraft's own soundtrack
       - "minecraft/game/hal1"
@@ -315,16 +310,3 @@ entries:
       - "minecraft/game/creative/creative5"
       - "minecraft/game/swamp/aerie"
       - "minecraft/game/echo_in_the_wind"
-
-
-  # Boss songs
-  #- events: ["Boss"]
-  #  songs:
-  #    - "LastStand"
-  #    - "Ruthless"
-
-  # Home songs
-  #- events: ["Home-Snow-Night"]
-  #  songs:
-  #    - "WintersNight"
-

@@ -235,3 +235,8 @@ The building styles come with MineColonies (GPL 3.0). We redecorated some of the
 - **Lost Mesa City** by Raycoms, John Reiher, SomeAddons
 - **Cavern** by LadyShatana
 - **Stalactite Caves** by Luna
+- **Ancient Athens** by John Reiher, Pixblockus, _Raycoms_, Thodor12: some wells, statues, markets and workshop parts
+- **Urban Savanna** by John Reiher: some wells, statues, markets and workshop parts
+- **Urban Birch** by Raycoms, Aravan, Cugo: some wells, statues, markets and workshop parts
+- **Space Wars** by JohnReiher, Raycoms: some wells, statues, markets and workshop parts
+- **Single pieces inside these styles** by SadHorizion77210 (moats), leagris (gatehouse), H3roDude, Thomahawk (statue), GrabCraft (statue), Dendroth (mine), DMan: named on signs in the original plans

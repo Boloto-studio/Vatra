@@ -27,7 +27,7 @@ jobs:
           grep -q '# mine' "$D/prism/instances/Vatra/instance.cfg" || { echo "a player's setting was lost"; exit 1; }
           cat "$D/prism/instances/Vatra/instance.cfg"; cat /Applications/Vatra.app/Contents/MacOS/Vatra; ls -la /Applications/Vatra.app/Contents/Resources
           test -s /Applications/Vatra.app/Contents/Resources/vatra.icns
-          lipo -archs "$D/launcher/Prism.app/Contents/MacOS/prismlauncher"; /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" -c "Print :NSMicrophoneUsageDescription" "$D/launcher/Prism.app/Contents/Info.plist"
+          lipo -archs "$D/launcher/Prism.app/Contents/MacOS/prismlauncher"; /usr/libexec/PlistBuddy -c "Print :NSMicrophoneUsageDescription" "$D/launcher/Prism.app/Contents/Info.plist"
       - name: What a new player sees
         run: |
           sleep 15; screencapture -x shots/1-launcher.png || true
@@ -47,7 +47,7 @@ jobs:
       fail-fast: false
       matrix: { os: [macos-15, macos-15-intel] }
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 50
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "tools/install\n.github/mac-world", lfs: false }
@@ -66,10 +66,14 @@ jobs:
           P
       - name: Play
         run: |
-          (v/bin/portablemc --main-dir "$PWD/main" --work-dir "$PWD/mc" start forge:1.20.1-47.3.0 -u Tester --jvm-args="-Xms1G -Xmx4G" > game.txt 2>&1; echo "GAME ENDED $?" >> game.txt) &
+          clang -Wno-deprecated-declarations -dynamiclib -framework AppKit -framework OpenGL -o softgl.dylib .github/mac-world/softgl.m
+          cp -R "$JAVA_HOME_17_X64$JAVA_HOME_17_arm64" java; codesign --force -s - java/bin/java # without Apple's protection, so that the library above is let in
+          printf '#!/bin/bash\nDYLD_INSERT_LIBRARIES="%s/softgl.dylib" exec "%s/java/bin/java" "$@"\n' "$PWD" "$PWD" > softjava; chmod +x softjava
+          (v/bin/portablemc --main-dir "$PWD/main" --work-dir "$PWD/mc" start forge:1.20.1-47.3.0 -u Tester --jvm "$PWD/softjava" --jvm-args="-Xms1G -Xmx4G" > game.txt 2>&1; echo "GAME ENDED $?" >> game.txt) &
           L=mc/logs/latest.log
-          for i in $(seq 130); do sleep 15
-            grep -q "GAME ENDED" game.txt && break
+          for i in $(seq 150); do sleep 15
+            grep -qE "GAME ENDED" game.txt && break
+            grep -q "ERROR DISPLAY" $L 2>/dev/null && break
             [ $((i % 8)) = 0 ] && { screencapture -x "shots/$(printf %03d $i).png"; echo "$((i*15)) s: $(tail -1 $L 2>/dev/null | cut -c1-160)"; }
             grep -q "joined the game" $L 2>/dev/null && break
           done

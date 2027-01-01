@@ -369,3 +369,6 @@ Main menu, pause menu and settings are Vatra Colonies' own screens (1.28.0, pack
 - Players and server need the same version from 1.28.0 on.
 - The kit's `click` runs as a queued task, a real click doesn't: a screen built twice only shows when opened from a render tick (1.37.1, doubled main menu boards after leaving a world).
 - Test tools: open the pause menu with the Escape key, never with `setScreen` from `run`, which breaks the game. `import` screenshots go stale while the monitor sleeps; use the kit's.
+- **Macs** (1.66.1): `install-mac.sh` on the `testers` release, tested by `.github/workflows/mac.yml` on Apple chip and Intel without a graphics card, so shaders there can't be judged. `menus/MacShaders` turns shaders off after a start that got stuck with them on.
+- **Steam Deck controls** (1.67.0): our own, no mapping in Steam needed. Code and testing without hands: "Steam Deck controls" in the vatra-colonies README.
+- **Windmills and mill dams** (1.68.0): every plan has an outlet shaft at the edge, at the same spot on each level. Test: `drafts/test-helpers/zz_mill_server.js`, `zz_dam_server.js`; every plan in the mod: `zz_plans_server.js` (workspace, not in Git).

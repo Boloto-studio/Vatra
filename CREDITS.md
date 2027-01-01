@@ -233,7 +233,7 @@ The building styles come with MineColonies (GPL 3.0). We redecorated some of the
 - **Dark Oak Treehouse** by Annie, Cugo
 - **Desert Oasis** by Raycoms, John Reiher, SomeAddons, AravanFox, Moobien
 - **Lost Mesa City** by Raycoms, John Reiher, SomeAddons
-- **Cavern** by LadyShatana
+- **Cavern** by LadyShatana, with Shindria, Wissi and Moobien named on its signs
 - **Stalactite Caves** by Luna
 - **Ancient Athens** by John Reiher, Pixblockus, _Raycoms_, Thodor12: some wells, statues, markets and workshop parts
 - **Urban Savanna** by John Reiher: some wells, statues, markets and workshop parts

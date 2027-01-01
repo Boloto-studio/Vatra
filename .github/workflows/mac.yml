@@ -1,0 +1,43 @@
+# Tries the Mac installer on real Macs, one with an Apple chip and one with an Intel chip: installs twice (the second time must repair, not break), runs the updater
+# with the real list of Vatra's files and opens the app as a new player would. The pictures are kept as the run's artifact.
+name: Mac installer
+on:
+  push:
+    branches: [dev]
+    paths: ["tools/install/mac/**", ".github/workflows/mac.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix: { os: [macos-15, macos-15-intel] }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "tools/install", lfs: false }
+      - name: Install twice, the way players do
+        run: |
+          mkdir -p shots; uname -m; sw_vers; sysctl -n hw.memsize
+          cat tools/install/mac/install-mac.sh | /bin/bash -s -- --quiet
+          D="$HOME/Library/Application Support/Vatra"; echo "# mine" >> "$D/prism/instances/Vatra/instance.cfg"
+          cat tools/install/mac/install-mac.sh | /bin/bash
+          grep -q '# mine' "$D/prism/instances/Vatra/instance.cfg" || { echo "a player's setting was lost"; exit 1; }
+          cat "$D/prism/instances/Vatra/instance.cfg"; cat /Applications/Vatra.app/Contents/MacOS/Vatra; ls -la /Applications/Vatra.app/Contents/Resources
+          test -s /Applications/Vatra.app/Contents/Resources/vatra.icns
+          lipo -archs "$D/launcher/Prism.app/Contents/MacOS/"*; /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" -c "Print :NSMicrophoneUsageDescription" "$D/launcher/Prism.app/Contents/Info.plist"
+      - name: What a new player sees
+        run: |
+          sleep 15; screencapture -x shots/1-launcher.png || true
+          ps -axo command= | grep -F "/launcher/Prism.app/" | grep -v grep
+          pkill -f /launcher/Prism.app/ || true
+      - name: Download Vatra with the updater
+        run: |
+          D="$HOME/Library/Application Support/Vatra/prism/instances/Vatra"
+          for i in 1 2; do time INST_MC_DIR="$D/minecraft" "$JAVA_HOME_17_X64$JAVA_HOME_17_arm64/bin/java" -Djava.awt.headless=true -jar "$D/vatra-updater.jar" https://github.com/Boloto-studio/Vatra/releases/download/testers/vatra.txt 2>&1 | tail -5; done
+          ls "$D/minecraft/mods" | wc -l; du -sh "$D/minecraft"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "mac-${{ matrix.os }}", path: "shots/*.png" }

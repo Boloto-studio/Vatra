@@ -4,7 +4,7 @@ name: Mac installer
 on:
   push:
     branches: [dev]
-    paths: ["tools/install/mac/**", ".github/workflows/mac.yml"]
+    paths: ["tools/install/mac/**", ".github/workflows/mac.yml", ".github/mac-world/**"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,7 +27,7 @@ jobs:
           grep -q '# mine' "$D/prism/instances/Vatra/instance.cfg" || { echo "a player's setting was lost"; exit 1; }
           cat "$D/prism/instances/Vatra/instance.cfg"; cat /Applications/Vatra.app/Contents/MacOS/Vatra; ls -la /Applications/Vatra.app/Contents/Resources
           test -s /Applications/Vatra.app/Contents/Resources/vatra.icns
-          lipo -archs "$D/launcher/Prism.app/Contents/MacOS/"*; /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" -c "Print :NSMicrophoneUsageDescription" "$D/launcher/Prism.app/Contents/Info.plist"
+          lipo -archs "$D/launcher/Prism.app/Contents/MacOS/prismlauncher"; /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" -c "Print :NSMicrophoneUsageDescription" "$D/launcher/Prism.app/Contents/Info.plist"
       - name: What a new player sees
         run: |
           sleep 15; screencapture -x shots/1-launcher.png || true
@@ -41,3 +41,42 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "mac-${{ matrix.os }}", path: "shots/*.png" }
+  # Starts the whole game without an account (nothing but this test can use that) and goes into a fresh world, to see whether the mods and shaders work on a Mac
+  game:
+    strategy:
+      fail-fast: false
+      matrix: { os: [macos-15, macos-15-intel] }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "tools/install\n.github/mac-world", lfs: false }
+      - name: Get Vatra
+        run: |
+          mkdir -p shots; cat tools/install/mac/install-mac.sh | /bin/bash -s -- --quiet >/dev/null 2>&1
+          D="$HOME/Library/Application Support/Vatra/prism/instances/Vatra"; ln -s "$D/minecraft" mc
+          INST_MC_DIR="$D/minecraft" "$JAVA_HOME_17_X64$JAVA_HOME_17_arm64/bin/java" -Djava.awt.headless=true -jar "$D/vatra-updater.jar" https://github.com/Boloto-studio/Vatra/releases/download/testers/vatra.txt 2>&1 | tail -3
+          mkdir -p mc/saves/mac-test; cp .github/mac-world/level.dat mc/saves/mac-test/
+          python3 -m venv v && v/bin/pip -q install 'portablemc==4.4.1'
+          v/bin/portablemc --main-dir "$PWD/main" --work-dir "$PWD/mc" start forge:1.20.1-47.3.0 --dry -u Tester | tail -5
+          python3 - <<'P'
+          import glob,json
+          for f in glob.glob('main/versions/*orge*/*.json'):
+              j=json.load(open(f)); j.setdefault('arguments',{}).setdefault('game',[]); j['arguments']['game']+=['--quickPlaySingleplayer','mac-test']; json.dump(j,open(f,'w')); print(f)
+          P
+      - name: Play
+        run: |
+          (v/bin/portablemc --main-dir "$PWD/main" --work-dir "$PWD/mc" start forge:1.20.1-47.3.0 -u Tester --jvm-args="-Xms1G -Xmx4G" > game.txt 2>&1; echo "GAME ENDED $?" >> game.txt) &
+          L=mc/logs/latest.log
+          for i in $(seq 130); do sleep 15
+            grep -q "GAME ENDED" game.txt && break
+            [ $((i % 8)) = 0 ] && { screencapture -x "shots/$(printf %03d $i).png"; echo "$((i*15)) s: $(tail -1 $L 2>/dev/null | cut -c1-160)"; }
+            grep -q "joined the game" $L 2>/dev/null && break
+          done
+          for i in 1 2 3 4; do sleep 25; screencapture -x "shots/world-$i.png"; done
+          grep -iE "OpenGL|renderer:|First start|shader|joined the game" $L | cut -c1-260 | head -60
+          tail -5 game.txt; ls mc/crash-reports 2>/dev/null && head -60 mc/crash-reports/*.txt; mkdir -p shots/logs; cp $L game.txt mc/crash-reports/*.txt shots/logs/ 2>/dev/null
+          grep -q "joined the game" $L
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "mac-game-${{ matrix.os }}", path: "shots" }

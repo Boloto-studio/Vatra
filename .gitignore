@@ -96,3 +96,9 @@ vatra_hints_seen.txt
 # Files the ForgeEndertech library writes by itself
 /config/forgeendertech/
 vatra-reports/
+
+# Old versions nothing uses, kept only on the PC that has them
+resourcepacks/§6Immersive§8_§6Interfaces§8.zip
+shaderpacks/BSL_v8.2.09.zip*
+shaderpacks/ComplementaryUnbound_r5.2.2.zip*
+resourcepacks/FreshAnimations_v1.9.2.zip.disabled

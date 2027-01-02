@@ -121,7 +121,7 @@ key_key.hotbar.9:key.keyboard.9
 key_key.puffish_skills.open:key.keyboard.k
 key_key.dragon_fireAttack:key.keyboard.g
 key_key.dragon_strike:key.keyboard.h
-key_key.dragon_down:key.keyboard.left.control
+key_key.dragon_down:key.keyboard.left.alt
 key_key.dragon_change_view:key.keyboard.f7
 key_key.corpse.death_history:key.keyboard.unknown
 key_key.curios.open.desc:key.keyboard.unknown
